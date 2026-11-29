@@ -9,6 +9,18 @@
     "geom:bbox":"21.174694,68.554592,31.168147,71.185515",
     "geom:latitude":69.952488,
     "geom:longitude":25.847603,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Finnmark Fylke",
+    "gn:country_code":"NO",
+    "gn:dem":26,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":780166,
+    "gn:latitude":70.0815,
+    "gn:longitude":29.7358,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Finnmark Fylke",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "label:eng_x_preferred_longname":[
         "Finnmark County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First localadmin records Tana (1159296751), Karasjok (1159296871), Alta (1159296893), Hasvik (1159296899), S\u00f8r-Varanger (1159296947), Kautokeino (1159297043), Vard\u00f8 (1159297127), Lebesby (1159297143), Loppa (1159297177), Nesseby (1159297285), Nordkapp (1159297287), B\u00e5tsfjord (1159297303), Vads\u00f8 (1159297387), Gamvik (1159297403), Berlev\u00e5g (1159297427), Porsanger (1159297563), M\u00e5s\u00f8y (1159297565), Hammerfest (1527971095). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26. Every municipality has at least 80% of those places in one county.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 780166: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/780166"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008356,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1795933007,
     "wof:name":"Finnmark",
     "wof:parent_id":85633341,
     "wof:placetype":"region",

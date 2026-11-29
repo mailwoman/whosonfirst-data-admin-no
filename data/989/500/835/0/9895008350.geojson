@@ -9,6 +9,18 @@
     "geom:bbox":"10.576312,58.876895,11.829796,59.770266",
     "geom:latitude":59.354282,
     "geom:longitude":11.287151,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Ostfold fylke",
+    "gn:country_code":"NO",
+    "gn:dem":46,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":3143188,
+    "gn:latitude":59.2752,
+    "gn:longitude":11.1058,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"\u00d8stfold fylke",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "label:eng_x_preferred_longname":[
         "\u00d8stfold County"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First localadmin records Halden (1159296713), Rakkestad (1159296869), Aremark (1159296973), Skiptvet (1159297141), Marker (1159297239), R\u00e5de (1159297257), Fredrikstad (1159297385), Hvaler (1159297477), V\u00e5ler (1159297541), Sarpsborg (1159297543), Moss (1527971111), Indre \u00d8stfold (1527971113). Each member is assigned to the county that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26. Every municipality has at least 80% of those places in one county.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 3143188: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3143188"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008350,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1795933007,
     "wof:name":"\u00d8stfold",
     "wof:parent_id":85633341,
     "wof:placetype":"region",
