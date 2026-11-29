@@ -9,6 +9,19 @@
     "geom:bbox":"10.40912,59.15415,10.40912,59.15415",
     "geom:latitude":59.15415,
     "geom:longitude":10.40912,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3911",
+    "gn:asciiname":"Gallisbakken",
+    "gn:country_code":"NO",
+    "gn:dem":49,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12080692,
+    "gn:latitude":59.15415,
+    "gn:longitude":10.40912,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Gallisbakken",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297071 (F\u00e6rder), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12080692: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12080692"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051845,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Gallisbakken",
     "wof:parent_id":1159297071,
     "wof:placetype":"locality",

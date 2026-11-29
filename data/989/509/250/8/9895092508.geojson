@@ -9,6 +9,19 @@
     "geom:bbox":"10.33798,59.69053,10.33798,59.69053",
     "geom:latitude":59.69053,
     "geom:longitude":10.33798,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"3301",
+    "gn:asciiname":"Stoa",
+    "gn:country_code":"NO",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11845411,
+    "gn:latitude":59.69053,
+    "gn:longitude":10.33798,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"St\u00f8a",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 9895008352 (Buskerud), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11845411: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11845411"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092508,
-    "wof:lastmodified":1795746161,
+    "wof:lastmodified":1795933007,
     "wof:name":"St\u00f8a",
     "wof:parent_id":9895008352,
     "wof:placetype":"locality",

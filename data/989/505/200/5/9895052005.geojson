@@ -9,6 +9,18 @@
     "geom:bbox":"10.42216,59.25716,10.42216,59.25716",
     "geom:latitude":59.25716,
     "geom:longitude":10.42216,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Orsnes",
+    "gn:country_code":"NO",
+    "gn:dem":5,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12176594,
+    "gn:latitude":59.25716,
+    "gn:longitude":10.42216,
+    "gn:modification_date":"2024-01-28",
+    "gn:name":"\u00d8rsnes",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297071 (F\u00e6rder), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12176594: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12176594"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895052005,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"\u00d8rsnes",
     "wof:parent_id":1159297071,
     "wof:placetype":"locality",

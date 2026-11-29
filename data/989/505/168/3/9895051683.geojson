@@ -9,6 +9,19 @@
     "geom:bbox":"10.27008,59.12495,10.27008,59.12495",
     "geom:latitude":59.12495,
     "geom:longitude":10.27008,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3907",
+    "gn:asciiname":"Busk",
+    "gn:country_code":"NO",
+    "gn:dem":37,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12078132,
+    "gn:latitude":59.12495,
+    "gn:longitude":10.27008,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Busk",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297193 (Sandefjord), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12078132: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12078132"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051683,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Busk",
     "wof:parent_id":1159297193,
     "wof:placetype":"locality",

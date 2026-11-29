@@ -9,6 +9,18 @@
     "geom:bbox":"10.31007,59.23676,10.31007,59.23676",
     "geom:latitude":59.23676,
     "geom:longitude":10.31007,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Lagerodtoppen",
+    "gn:country_code":"NO",
+    "gn:dem":64,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12176814,
+    "gn:latitude":59.23676,
+    "gn:longitude":10.31007,
+    "gn:modification_date":"2024-01-28",
+    "gn:name":"L\u00e5ger\u00f8dtoppen",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297193 (Sandefjord), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12176814: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12176814"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895052035,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"L\u00e5ger\u00f8dtoppen",
     "wof:parent_id":1159297193,
     "wof:placetype":"locality",

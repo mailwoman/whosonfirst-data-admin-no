@@ -9,6 +9,19 @@
     "geom:bbox":"11.72379,59.82797,11.72379,59.82797",
     "geom:latitude":59.82797,
     "geom:longitude":11.72379,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"3226",
+    "gn:asciiname":"Setskog",
+    "gn:country_code":"NO",
+    "gn:dem":221,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11748654,
+    "gn:latitude":59.82797,
+    "gn:longitude":11.72379,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Setskog",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1528041085 (Aurskog-H\u00f8land), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11748654: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11748654"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050784,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Setskog",
     "wof:parent_id":1528041085,
     "wof:placetype":"locality",

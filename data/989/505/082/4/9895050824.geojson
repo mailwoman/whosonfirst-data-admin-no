@@ -9,6 +9,19 @@
     "geom:bbox":"10.75845,59.90454,10.75845,59.90454",
     "geom:latitude":59.90454,
     "geom:longitude":10.75845,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0301",
+    "gn:asciiname":"Sorenga",
+    "gn:country_code":"NO",
+    "gn:dem":4,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11817651,
+    "gn:latitude":59.90454,
+    "gn:longitude":10.75845,
+    "gn:modification_date":"2018-05-11",
+    "gn:name":"S\u00f8renga",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297167 (Oslo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11817651: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11817651"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050824,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"S\u00f8renga",
     "wof:parent_id":1159297167,
     "wof:placetype":"locality",

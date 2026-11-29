@@ -9,6 +9,19 @@
     "geom:bbox":"10.01478,59.01708,10.01478,59.01708",
     "geom:latitude":59.01708,
     "geom:longitude":10.01478,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3909",
+    "gn:asciiname":"Solli",
+    "gn:country_code":"NO",
+    "gn:dem":43,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11871237,
+    "gn:latitude":59.01708,
+    "gn:longitude":10.01478,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Solli",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296779 (Larvik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11871237: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11871237"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051140,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Solli",
     "wof:parent_id":1159296779,
     "wof:placetype":"locality",

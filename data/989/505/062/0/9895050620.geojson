@@ -9,6 +9,19 @@
     "geom:bbox":"6.27197,62.42203,6.27197,62.42203",
     "geom:latitude":62.42203,
     "geom:longitude":6.27197,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"1531",
+    "gn:asciiname":"Mauseidvag",
+    "gn:country_code":"NO",
+    "gn:dem":76,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3146256,
+    "gn:latitude":62.42203,
+    "gn:longitude":6.27197,
+    "gn:modification_date":"2017-11-19",
+    "gn:name":"Mauseidv\u00e5g",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296721 (Sula), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3146256: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3146256"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050620,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Mauseidv\u00e5g",
     "wof:parent_id":1159296721,
     "wof:placetype":"locality",

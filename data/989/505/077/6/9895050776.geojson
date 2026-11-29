@@ -9,6 +9,19 @@
     "geom:bbox":"5.47853,60.62393,5.47853,60.62393",
     "geom:latitude":60.62393,
     "geom:longitude":5.47853,
+    "gn:admin1_code":"46",
+    "gn:admin2_code":"4631",
+    "gn:asciiname":"Ostereidet",
+    "gn:country_code":"NO",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11747863,
+    "gn:latitude":60.62393,
+    "gn:longitude":5.47853,
+    "gn:modification_date":"2019-12-12",
+    "gn:name":"Ostereidet",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971033 (Alver), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11747863: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11747863"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050776,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Ostereidet",
     "wof:parent_id":1527971033,
     "wof:placetype":"locality",

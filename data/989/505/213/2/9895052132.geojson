@@ -9,7 +9,21 @@
     "geom:bbox":"5.88706,62.25309,5.88706,62.25309",
     "geom:latitude":62.25309,
     "geom:longitude":5.88706,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"1516",
+    "gn:asciiname":"Bokely",
+    "gn:country_code":"NO",
+    "gn:dem":-9999,
+    "gn:elevation":33,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13535552,
+    "gn:latitude":62.25309,
+    "gn:longitude":5.88706,
+    "gn:modification_date":"2025-12-18",
+    "gn:name":"B\u00f8kely",
     "gn:population":19,
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297271 (Ulstein), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13535552: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13535552"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +75,7 @@
         }
     ],
     "wof:id":9895052132,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"B\u00f8kely",
     "wof:parent_id":1159297271,
     "wof:placetype":"locality",

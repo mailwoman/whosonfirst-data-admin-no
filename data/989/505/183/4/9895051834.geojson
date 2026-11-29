@@ -9,6 +9,19 @@
     "geom:bbox":"10.38937,59.16428,10.38937,59.16428",
     "geom:latitude":59.16428,
     "geom:longitude":10.38937,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3911",
+    "gn:asciiname":"Hagan",
+    "gn:country_code":"NO",
+    "gn:dem":13,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12080657,
+    "gn:latitude":59.16428,
+    "gn:longitude":10.38937,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Hagan",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297071 (F\u00e6rder), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12080657: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12080657"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051834,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Hagan",
     "wof:parent_id":1159297071,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"10.19833,59.66804,10.19833,59.66804",
     "geom:latitude":59.66804,
     "geom:longitude":10.19833,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3903",
+    "gn:asciiname":"Trollsrud",
+    "gn:country_code":"NO",
+    "gn:dem":93,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11845447,
+    "gn:latitude":59.66804,
+    "gn:longitude":10.19833,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Trollsrud",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971075 (Holmestrand), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11845447: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11845447"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051026,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Trollsrud",
     "wof:parent_id":1527971075,
     "wof:placetype":"locality",

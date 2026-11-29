@@ -9,6 +9,19 @@
     "geom:bbox":"29.4872,69.6505,29.4872,69.6505",
     "geom:latitude":69.6505,
     "geom:longitude":29.4872,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"5605",
+    "gn:asciiname":"Munkefjord",
+    "gn:country_code":"NO",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":778642,
+    "gn:latitude":69.6505,
+    "gn:longitude":29.4872,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Munkefjord",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296947 (S\u00f8r-Varanger), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 778642: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/778642"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050606,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Munkefjord",
     "wof:parent_id":1159296947,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"10.80535,59.88773,10.80535,59.88773",
     "geom:latitude":59.88773,
     "geom:longitude":10.80535,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0301",
+    "gn:asciiname":"Ostli",
+    "gn:country_code":"NO",
+    "gn:dem":155,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11817693,
+    "gn:latitude":59.88773,
+    "gn:longitude":10.80535,
+    "gn:modification_date":"2018-05-11",
+    "gn:name":"\u00d8stli",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297167 (Oslo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11817693: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11817693"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050836,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"\u00d8stli",
     "wof:parent_id":1159297167,
     "wof:placetype":"locality",

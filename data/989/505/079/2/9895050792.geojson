@@ -9,6 +9,19 @@
     "geom:bbox":"16.50687,69.07356,16.50687,69.07356",
     "geom:latitude":69.07356,
     "geom:longitude":16.50687,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"5503",
+    "gn:asciiname":"Meloyvaer",
+    "gn:country_code":"NO",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11776688,
+    "gn:latitude":69.07356,
+    "gn:longitude":16.50687,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Mel\u00f8yv\u00e6r",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297451 (Harstad), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11776688: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11776688"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050792,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Mel\u00f8yv\u00e6r",
     "wof:parent_id":1159297451,
     "wof:placetype":"locality",

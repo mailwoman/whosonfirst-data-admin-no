@@ -9,6 +9,19 @@
     "geom:bbox":"29.38244,69.68703,29.38244,69.68703",
     "geom:latitude":69.68703,
     "geom:longitude":29.38244,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"5605",
+    "gn:asciiname":"Indre Neiden",
+    "gn:country_code":"NO",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13494835,
+    "gn:latitude":69.68703,
+    "gn:longitude":29.38244,
+    "gn:modification_date":"2025-08-09",
+    "gn:name":"Indre Neiden",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296947 (S\u00f8r-Varanger), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13494835: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13494835"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895052128,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Indre Neiden",
     "wof:parent_id":1159296947,
     "wof:placetype":"locality",

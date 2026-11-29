@@ -9,6 +9,19 @@
     "geom:bbox":"9.9435,59.0606,9.9435,59.0606",
     "geom:latitude":59.0606,
     "geom:longitude":9.9435,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3909",
+    "gn:asciiname":"Brekkeseter",
+    "gn:country_code":"NO",
+    "gn:dem":99,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12078148,
+    "gn:latitude":59.0606,
+    "gn:longitude":9.9435,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Brekkeseter",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296779 (Larvik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12078148: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12078148"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051690,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Brekkeseter",
     "wof:parent_id":1159296779,
     "wof:placetype":"locality",

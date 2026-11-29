@@ -9,6 +9,19 @@
     "geom:bbox":"11.2708,60.57958,11.2708,60.57958",
     "geom:latitude":60.57958,
     "geom:longitude":11.2708,
+    "gn:admin1_code":"34",
+    "gn:admin2_code":"3413",
+    "gn:asciiname":"Espa",
+    "gn:country_code":"NO",
+    "gn:dem":240,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":9404440,
+    "gn:latitude":60.57958,
+    "gn:longitude":11.2708,
+    "gn:modification_date":"2019-12-12",
+    "gn:name":"Espa",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297493 (Stange), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 9404440: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/9404440"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050649,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Espa",
     "wof:parent_id":1159297493,
     "wof:placetype":"locality",

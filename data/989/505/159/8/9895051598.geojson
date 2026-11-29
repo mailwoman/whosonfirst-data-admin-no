@@ -9,6 +9,19 @@
     "geom:bbox":"10.21829,59.11074,10.21829,59.11074",
     "geom:latitude":59.11074,
     "geom:longitude":10.21829,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3907",
+    "gn:asciiname":"Lystadskogen",
+    "gn:country_code":"NO",
+    "gn:dem":36,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12077715,
+    "gn:latitude":59.11074,
+    "gn:longitude":10.21829,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Lystadskogen",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297193 (Sandefjord), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12077715: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12077715"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051598,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Lystadskogen",
     "wof:parent_id":1159297193,
     "wof:placetype":"locality",

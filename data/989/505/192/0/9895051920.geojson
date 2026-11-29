@@ -9,6 +9,19 @@
     "geom:bbox":"10.1617,59.30472,10.1617,59.30472",
     "geom:latitude":59.30472,
     "geom:longitude":10.1617,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3907",
+    "gn:asciiname":"Dovlehamna",
+    "gn:country_code":"NO",
+    "gn:dem":70,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12089783,
+    "gn:latitude":59.30472,
+    "gn:longitude":10.1617,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"D\u00f8vlehamna",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297193 (Sandefjord), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12089783: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12089783"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051920,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"D\u00f8vlehamna",
     "wof:parent_id":1159297193,
     "wof:placetype":"locality",

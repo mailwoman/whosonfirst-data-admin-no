@@ -9,6 +9,19 @@
     "geom:bbox":"8.23563,59.49064,8.23563,59.49064",
     "geom:latitude":59.49064,
     "geom:longitude":8.23563,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"4034",
+    "gn:asciiname":"Hoydalsmo",
+    "gn:country_code":"NO",
+    "gn:dem":557,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11746989,
+    "gn:latitude":59.49064,
+    "gn:longitude":8.23563,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"H\u00f8ydalsmo",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971071 (Tokke), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746989: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746989"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050770,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"H\u00f8ydalsmo",
     "wof:parent_id":1527971071,
     "wof:placetype":"locality",

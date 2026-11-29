@@ -9,6 +9,19 @@
     "geom:bbox":"10.34563,59.68811,10.34563,59.68811",
     "geom:latitude":59.68811,
     "geom:longitude":10.34563,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"3301",
+    "gn:asciiname":"Nordli",
+    "gn:country_code":"NO",
+    "gn:dem":17,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11845415,
+    "gn:latitude":59.68811,
+    "gn:longitude":10.34563,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Nordli",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971109 (Drammen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11845415: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11845415"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051004,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Nordli",
     "wof:parent_id":1527971109,
     "wof:placetype":"locality",

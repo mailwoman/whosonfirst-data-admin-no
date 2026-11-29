@@ -9,6 +9,19 @@
     "geom:bbox":"10.81672,59.84274,10.81672,59.84274",
     "geom:latitude":59.84274,
     "geom:longitude":10.81672,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0301",
+    "gn:asciiname":"Bjornerud",
+    "gn:country_code":"NO",
+    "gn:dem":120,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11693811,
+    "gn:latitude":59.84274,
+    "gn:longitude":10.81672,
+    "gn:modification_date":"2017-09-23",
+    "gn:name":"Bj\u00f8rnerud",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297167 (Oslo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11693811: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11693811"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050694,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Bj\u00f8rnerud",
     "wof:parent_id":1159297167,
     "wof:placetype":"locality",

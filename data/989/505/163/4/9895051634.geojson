@@ -9,6 +9,19 @@
     "geom:bbox":"10.21984,59.16346,10.21984,59.16346",
     "geom:latitude":59.16346,
     "geom:longitude":10.21984,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3907",
+    "gn:asciiname":"Hjertas",
+    "gn:country_code":"NO",
+    "gn:dem":86,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12077918,
+    "gn:latitude":59.16346,
+    "gn:longitude":10.21984,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Hjert\u00e5s",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297193 (Sandefjord), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12077918: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12077918"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051634,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Hjert\u00e5s",
     "wof:parent_id":1159297193,
     "wof:placetype":"locality",

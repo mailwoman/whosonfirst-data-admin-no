@@ -9,6 +9,20 @@
     "geom:bbox":"6.69553,58.09724,6.69553,58.09724",
     "geom:latitude":58.09724,
     "geom:longitude":6.69553,
+    "gn:admin1_code":"42",
+    "gn:admin2_code":"4206",
+    "gn:asciiname":"Bryne",
+    "gn:country_code":"NO",
+    "gn:dem":18,
+    "gn:elevation":26,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11695334,
+    "gn:latitude":58.09724,
+    "gn:longitude":6.69553,
+    "gn:modification_date":"2019-12-12",
+    "gn:name":"Bryne",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297123 (Farsund), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695334: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695334"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +74,7 @@
         }
     ],
     "wof:id":9895050737,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Bryne",
     "wof:parent_id":1159297123,
     "wof:placetype":"locality",

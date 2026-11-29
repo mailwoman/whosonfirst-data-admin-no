@@ -9,6 +9,19 @@
     "geom:bbox":"10.33084,59.81978,10.33084,59.81978",
     "geom:latitude":59.81978,
     "geom:longitude":10.33084,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"3312",
+    "gn:asciiname":"Lierskogen",
+    "gn:country_code":"NO",
+    "gn:dem":201,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11746985,
+    "gn:latitude":59.81978,
+    "gn:longitude":10.33084,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Lierskogen",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296937 (Lier), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746985: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746985"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050767,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Lierskogen",
     "wof:parent_id":1159296937,
     "wof:placetype":"locality",

@@ -9,6 +9,20 @@
     "geom:bbox":"11.02463,60.6407,11.02463,60.6407",
     "geom:latitude":60.6407,
     "geom:longitude":11.02463,
+    "gn:admin1_code":"34",
+    "gn:admin2_code":"3442",
+    "gn:asciiname":"Lykkjeskauen",
+    "gn:country_code":"NO",
+    "gn:dem":200,
+    "gn:elevation":175,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11906229,
+    "gn:latitude":60.6407,
+    "gn:longitude":11.02463,
+    "gn:modification_date":"2019-12-12",
+    "gn:name":"Lykkjeskauen",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296841 (\u00d8stre Toten), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11906229: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11906229"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +74,7 @@
         }
     ],
     "wof:id":9895051306,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Lykkjeskauen",
     "wof:parent_id":1159296841,
     "wof:placetype":"locality",

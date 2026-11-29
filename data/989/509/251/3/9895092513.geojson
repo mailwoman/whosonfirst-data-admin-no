@@ -9,6 +9,19 @@
     "geom:bbox":"9.85164,58.99321,9.85164,58.99321",
     "geom:latitude":58.99321,
     "geom:longitude":9.85164,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3909",
+    "gn:asciiname":"Ubbeskjaer",
+    "gn:country_code":"NO",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11846130,
+    "gn:latitude":58.99321,
+    "gn:longitude":9.85164,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Ubbeskj\u00e6r",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 9895008353 (Vestfold), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11846130: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11846130"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092513,
-    "wof:lastmodified":1795746161,
+    "wof:lastmodified":1795933007,
     "wof:name":"Ubbeskj\u00e6r",
     "wof:parent_id":9895008353,
     "wof:placetype":"locality",

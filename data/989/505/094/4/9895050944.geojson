@@ -9,6 +9,19 @@
     "geom:bbox":"10.7467,59.9323,10.7467,59.9323",
     "geom:latitude":59.9323,
     "geom:longitude":10.7467,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0301",
+    "gn:asciiname":"Diakonissehuset",
+    "gn:country_code":"NO",
+    "gn:dem":80,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11844536,
+    "gn:latitude":59.9323,
+    "gn:longitude":10.7467,
+    "gn:modification_date":"2018-05-11",
+    "gn:name":"Diakonissehuset",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297167 (Oslo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11844536: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11844536"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050944,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Diakonissehuset",
     "wof:parent_id":1159297167,
     "wof:placetype":"locality",

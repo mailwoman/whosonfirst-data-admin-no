@@ -9,6 +9,19 @@
     "geom:bbox":"10.8761,59.93762,10.8761,59.93762",
     "geom:latitude":59.93762,
     "geom:longitude":10.8761,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0301",
+    "gn:asciiname":"Leirdal",
+    "gn:country_code":"NO",
+    "gn:dem":130,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11844472,
+    "gn:latitude":59.93762,
+    "gn:longitude":10.8761,
+    "gn:modification_date":"2018-05-11",
+    "gn:name":"Leirdal",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297167 (Oslo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11844472: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11844472"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050918,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Leirdal",
     "wof:parent_id":1159297167,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"10.41505,59.19969,10.41505,59.19969",
     "geom:latitude":59.19969,
     "geom:longitude":10.41505,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3911",
+    "gn:asciiname":"Anildrod",
+    "gn:country_code":"NO",
+    "gn:dem":35,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12078296,
+    "gn:latitude":59.19969,
+    "gn:longitude":10.41505,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Anildr\u00f8d",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297071 (F\u00e6rder), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12078296: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12078296"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051728,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Anildr\u00f8d",
     "wof:parent_id":1159297071,
     "wof:placetype":"locality",

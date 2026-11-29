@@ -9,6 +9,19 @@
     "geom:bbox":"7.88654,62.54595,7.88654,62.54595",
     "geom:latitude":62.54595,
     "geom:longitude":7.88654,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"1539",
+    "gn:asciiname":"Dalsbygda",
+    "gn:country_code":"NO",
+    "gn:dem":220,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118443,
+    "gn:latitude":62.54595,
+    "gn:longitude":7.88654,
+    "gn:modification_date":"2024-10-28",
+    "gn:name":"Dalsbygda",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971081 (Rauma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118443: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118443"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895052124,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Dalsbygda",
     "wof:parent_id":1527971081,
     "wof:placetype":"locality",

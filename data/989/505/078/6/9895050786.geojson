@@ -9,6 +9,19 @@
     "geom:bbox":"11.06718,63.39327,11.06718,63.39327",
     "geom:latitude":63.39327,
     "geom:longitude":11.06718,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"5035",
+    "gn:asciiname":"Elvran",
+    "gn:country_code":"NO",
+    "gn:dem":230,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11748708,
+    "gn:latitude":63.39327,
+    "gn:longitude":11.06718,
+    "gn:modification_date":"2019-01-04",
+    "gn:name":"Elvran",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296711 (Stj\u00f8rdal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11748708: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11748708"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050786,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Elvran",
     "wof:parent_id":1159296711,
     "wof:placetype":"locality",

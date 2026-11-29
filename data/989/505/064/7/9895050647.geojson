@@ -9,6 +9,19 @@
     "geom:bbox":"5.72618,58.77067,5.72618,58.77067",
     "geom:latitude":58.77067,
     "geom:longitude":5.72618,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"1121",
+    "gn:asciiname":"Kvernaland",
+    "gn:country_code":"NO",
+    "gn:dem":36,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":9403958,
+    "gn:latitude":58.77067,
+    "gn:longitude":5.72618,
+    "gn:modification_date":"2014-08-19",
+    "gn:name":"Kvernaland",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296707 (Time), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 9403958: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/9403958"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050647,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Kvernaland",
     "wof:parent_id":1159296707,
     "wof:placetype":"locality",

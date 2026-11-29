@@ -9,6 +9,19 @@
     "geom:bbox":"9.9857,59.57596,9.9857,59.57596",
     "geom:latitude":59.57596,
     "geom:longitude":9.9857,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3903",
+    "gn:asciiname":"Gausesetra",
+    "gn:country_code":"NO",
+    "gn:dem":481,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11998950,
+    "gn:latitude":59.57596,
+    "gn:longitude":9.9857,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Gausesetra",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971075 (Holmestrand), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11998950: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11998950"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051475,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Gausesetra",
     "wof:parent_id":1527971075,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"6.57333,61.74511,6.57333,61.74511",
     "geom:latitude":61.74511,
     "geom:longitude":6.57333,
+    "gn:admin1_code":"46",
+    "gn:admin2_code":"4650",
+    "gn:asciiname":"Sanddal",
+    "gn:country_code":"NO",
+    "gn:dem":330,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":9535967,
+    "gn:latitude":61.74511,
+    "gn:longitude":6.57333,
+    "gn:modification_date":"2019-12-12",
+    "gn:name":"Sanddal",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296787 (Gloppen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 9535967: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/9535967"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050656,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Sanddal",
     "wof:parent_id":1159296787,
     "wof:placetype":"locality",

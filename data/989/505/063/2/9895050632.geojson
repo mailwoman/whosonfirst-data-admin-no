@@ -9,6 +9,19 @@
     "geom:bbox":"5.74862,60.14703,5.74862,60.14703",
     "geom:latitude":60.14703,
     "geom:longitude":5.74862,
+    "gn:admin1_code":"46",
+    "gn:admin2_code":"4624",
+    "gn:asciiname":"Baldersheim",
+    "gn:country_code":"NO",
+    "gn:dem":160,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3206601,
+    "gn:latitude":60.14703,
+    "gn:longitude":5.74862,
+    "gn:modification_date":"2019-12-12",
+    "gn:name":"Baldersheim",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971045 (Bj\u00f8rnafjorden), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3206601: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3206601"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050632,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Baldersheim",
     "wof:parent_id":1527971045,
     "wof:placetype":"locality",

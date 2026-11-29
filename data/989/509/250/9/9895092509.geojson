@@ -9,6 +9,19 @@
     "geom:bbox":"10.34106,59.69009,10.34106,59.69009",
     "geom:latitude":59.69009,
     "geom:longitude":10.34106,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"3301",
+    "gn:asciiname":"Nesbygda",
+    "gn:country_code":"NO",
+    "gn:dem":10,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11845413,
+    "gn:latitude":59.69009,
+    "gn:longitude":10.34106,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Nesbygda",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 9895008352 (Buskerud), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11845413: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11845413"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092509,
-    "wof:lastmodified":1795746161,
+    "wof:lastmodified":1795933007,
     "wof:name":"Nesbygda",
     "wof:parent_id":9895008352,
     "wof:placetype":"locality",

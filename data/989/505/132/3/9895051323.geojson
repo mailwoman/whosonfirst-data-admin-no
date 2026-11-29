@@ -9,6 +9,19 @@
     "geom:bbox":"10.06634,59.58654,10.06634,59.58654",
     "geom:latitude":59.58654,
     "geom:longitude":10.06634,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3903",
+    "gn:asciiname":"Bjorke",
+    "gn:country_code":"NO",
+    "gn:dem":57,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11909082,
+    "gn:latitude":59.58654,
+    "gn:longitude":10.06634,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Bj\u00f8rke",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971075 (Holmestrand), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11909082: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11909082"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051323,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Bj\u00f8rke",
     "wof:parent_id":1527971075,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"11.64788,63.4433,11.64788,63.4433",
     "geom:latitude":63.4433,
     "geom:longitude":11.64788,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"5034",
+    "gn:asciiname":"Kjorkbyen",
+    "gn:country_code":"NO",
+    "gn:dem":130,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":9536127,
+    "gn:latitude":63.4433,
+    "gn:longitude":11.64788,
+    "gn:modification_date":"2018-05-08",
+    "gn:name":"Kj\u00f8rkbyen",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297383 (Mer\u00e5ker), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 9536127: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/9536127"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050657,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Kj\u00f8rkbyen",
     "wof:parent_id":1159297383,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"29.29557,70.11705,29.29557,70.11705",
     "geom:latitude":70.11705,
     "geom:longitude":29.29557,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"5607",
+    "gn:asciiname":"Skittenelv",
+    "gn:country_code":"NO",
+    "gn:dem":21,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13645421,
+    "gn:latitude":70.11705,
+    "gn:longitude":29.29557,
+    "gn:modification_date":"2026-05-28",
+    "gn:name":"Skittenelv",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297387 (Vads\u00f8), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13645421: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13645421"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895052133,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Skittenelv",
     "wof:parent_id":1159297387,
     "wof:placetype":"locality",

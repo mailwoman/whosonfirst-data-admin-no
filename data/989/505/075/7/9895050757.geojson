@@ -9,6 +9,19 @@
     "geom:bbox":"10.75436,59.99867,10.75436,59.99867",
     "geom:latitude":59.99867,
     "geom:longitude":10.75436,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0301",
+    "gn:asciiname":"Blasas",
+    "gn:country_code":"NO",
+    "gn:dem":196,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11745760,
+    "gn:latitude":59.99867,
+    "gn:longitude":10.75436,
+    "gn:modification_date":"2018-05-11",
+    "gn:name":"Bl\u00e5s\u00e5s",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297167 (Oslo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11745760: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11745760"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050757,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Bl\u00e5s\u00e5s",
     "wof:parent_id":1159297167,
     "wof:placetype":"locality",

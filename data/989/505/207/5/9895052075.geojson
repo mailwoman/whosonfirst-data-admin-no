@@ -9,6 +9,18 @@
     "geom:bbox":"10.35085,59.37127,10.35085,59.37127",
     "geom:latitude":59.37127,
     "geom:longitude":10.35085,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Gretteasen",
+    "gn:country_code":"NO",
+    "gn:dem":79,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12177147,
+    "gn:latitude":59.37127,
+    "gn:longitude":10.35085,
+    "gn:modification_date":"2024-01-28",
+    "gn:name":"Grette\u00e5sen",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971073 (T\u00f8nsberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12177147: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12177147"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895052075,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Grette\u00e5sen",
     "wof:parent_id":1527971073,
     "wof:placetype":"locality",

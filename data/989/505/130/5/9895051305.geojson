@@ -9,6 +9,19 @@
     "geom:bbox":"6.7759,58.84242,6.7759,58.84242",
     "geom:latitude":58.84242,
     "geom:longitude":6.7759,
+    "gn:admin1_code":"42",
+    "gn:admin2_code":"4228",
+    "gn:asciiname":"Amli",
+    "gn:country_code":"NO",
+    "gn:dem":331,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11876350,
+    "gn:latitude":58.84242,
+    "gn:longitude":6.7759,
+    "gn:modification_date":"2019-12-12",
+    "gn:name":"\u00c5mli",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971059 (Sirdal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11876350: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11876350"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051305,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"\u00c5mli",
     "wof:parent_id":1527971059,
     "wof:placetype":"locality",

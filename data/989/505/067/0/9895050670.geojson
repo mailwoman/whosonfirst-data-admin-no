@@ -9,6 +9,19 @@
     "geom:bbox":"10.7925,59.8669,10.7925,59.8669",
     "geom:latitude":59.8669,
     "geom:longitude":10.7925,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0301",
+    "gn:asciiname":"Braten",
+    "gn:country_code":"NO",
+    "gn:dem":122,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11686341,
+    "gn:latitude":59.8669,
+    "gn:longitude":10.7925,
+    "gn:modification_date":"2017-09-23",
+    "gn:name":"Br\u00e5ten",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297167 (Oslo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11686341: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11686341"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050670,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Br\u00e5ten",
     "wof:parent_id":1159297167,
     "wof:placetype":"locality",

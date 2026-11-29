@@ -9,6 +9,19 @@
     "geom:bbox":"10.69492,60.07664,10.69492,60.07664",
     "geom:latitude":60.07664,
     "geom:longitude":10.69492,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0301",
+    "gn:asciiname":"Fortjernbratan",
+    "gn:country_code":"NO",
+    "gn:dem":358,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11693775,
+    "gn:latitude":60.07664,
+    "gn:longitude":10.69492,
+    "gn:modification_date":"2017-09-23",
+    "gn:name":"Fortjernbr\u00e5tan",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297167 (Oslo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11693775: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11693775"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050679,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Fortjernbr\u00e5tan",
     "wof:parent_id":1159297167,
     "wof:placetype":"locality",

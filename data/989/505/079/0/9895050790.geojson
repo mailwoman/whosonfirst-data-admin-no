@@ -9,6 +9,19 @@
     "geom:bbox":"4.63134,61.28483,4.63134,61.28483",
     "geom:latitude":61.28483,
     "geom:longitude":4.63134,
+    "gn:admin1_code":"46",
+    "gn:admin2_code":"4645",
+    "gn:asciiname":"Bulandet",
+    "gn:country_code":"NO",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11776686,
+    "gn:latitude":61.28483,
+    "gn:longitude":4.63134,
+    "gn:modification_date":"2019-12-12",
+    "gn:name":"Bulandet",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971039 (Askvoll), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11776686: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11776686"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050790,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Bulandet",
     "wof:parent_id":1527971039,
     "wof:placetype":"locality",

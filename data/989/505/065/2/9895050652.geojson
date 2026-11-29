@@ -9,6 +9,19 @@
     "geom:bbox":"5.3723,59.38633,5.3723,59.38633",
     "geom:latitude":59.38633,
     "geom:longitude":5.3723,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"1149",
+    "gn:asciiname":"Kolnes",
+    "gn:country_code":"NO",
+    "gn:dem":29,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":9444773,
+    "gn:latitude":59.38633,
+    "gn:longitude":5.3723,
+    "gn:modification_date":"2017-10-23",
+    "gn:name":"Kolnes",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297005 (Karm\u00f8y), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 9444773: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/9444773"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050652,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Kolnes",
     "wof:parent_id":1159297005,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"10.42248,59.12113,10.42248,59.12113",
     "geom:latitude":59.12113,
     "geom:longitude":10.42248,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3911",
+    "gn:asciiname":"Engobrygga",
+    "gn:country_code":"NO",
+    "gn:dem":8,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12077304,
+    "gn:latitude":59.12113,
+    "gn:longitude":10.42248,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Eng\u00f8brygga",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297071 (F\u00e6rder), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12077304: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12077304"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051510,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Eng\u00f8brygga",
     "wof:parent_id":1159297071,
     "wof:placetype":"locality",

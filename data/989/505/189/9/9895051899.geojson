@@ -9,6 +9,19 @@
     "geom:bbox":"10.47529,59.38602,10.47529,59.38602",
     "geom:latitude":59.38602,
     "geom:longitude":10.47529,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3901",
+    "gn:asciiname":"Birkely",
+    "gn:country_code":"NO",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12089590,
+    "gn:latitude":59.38602,
+    "gn:longitude":10.47529,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Birkely",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971077 (Horten), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12089590: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12089590"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051899,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Birkely",
     "wof:parent_id":1527971077,
     "wof:placetype":"locality",

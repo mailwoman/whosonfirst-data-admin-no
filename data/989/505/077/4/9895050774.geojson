@@ -9,6 +9,19 @@
     "geom:bbox":"5.42892,60.269,5.42892,60.269",
     "geom:latitude":60.269,
     "geom:longitude":5.42892,
+    "gn:admin1_code":"46",
+    "gn:admin2_code":"4601",
+    "gn:asciiname":"Kalandseidet",
+    "gn:country_code":"NO",
+    "gn:dem":140,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11747275,
+    "gn:latitude":60.269,
+    "gn:longitude":5.42892,
+    "gn:modification_date":"2019-12-12",
+    "gn:name":"Kalandseidet",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297617 (Bergen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11747275: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11747275"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050774,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Kalandseidet",
     "wof:parent_id":1159297617,
     "wof:placetype":"locality",

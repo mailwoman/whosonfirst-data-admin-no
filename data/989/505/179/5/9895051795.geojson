@@ -9,6 +9,19 @@
     "geom:bbox":"9.97921,59.19001,9.97921,59.19001",
     "geom:latitude":59.19001,
     "geom:longitude":9.97921,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3909",
+    "gn:asciiname":"Nordre Brattas",
+    "gn:country_code":"NO",
+    "gn:dem":52,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12080462,
+    "gn:latitude":59.19001,
+    "gn:longitude":9.97921,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Nordre Bratt\u00e5s",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296779 (Larvik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12080462: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12080462"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051795,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Nordre Bratt\u00e5s",
     "wof:parent_id":1159296779,
     "wof:placetype":"locality",

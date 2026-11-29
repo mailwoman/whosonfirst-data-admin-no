@@ -9,6 +9,19 @@
     "geom:bbox":"10.63917,60.07362,10.63917,60.07362",
     "geom:latitude":60.07362,
     "geom:longitude":10.63917,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0301",
+    "gn:asciiname":"Fyllingen",
+    "gn:country_code":"NO",
+    "gn:dem":349,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11693773,
+    "gn:latitude":60.07362,
+    "gn:longitude":10.63917,
+    "gn:modification_date":"2017-09-23",
+    "gn:name":"Fyllingen",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297167 (Oslo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11693773: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11693773"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050677,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Fyllingen",
     "wof:parent_id":1159297167,
     "wof:placetype":"locality",

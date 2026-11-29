@@ -9,6 +9,19 @@
     "geom:bbox":"10.04927,58.99583,10.04927,58.99583",
     "geom:latitude":58.99583,
     "geom:longitude":10.04927,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3909",
+    "gn:asciiname":"Citadelloya",
+    "gn:country_code":"NO",
+    "gn:dem":4,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11846121,
+    "gn:latitude":58.99583,
+    "gn:longitude":10.04927,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Citadell\u00f8ya",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 9895008353 (Vestfold), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11846121: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11846121"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092512,
-    "wof:lastmodified":1795746161,
+    "wof:lastmodified":1795933007,
     "wof:name":"Citadell\u00f8ya",
     "wof:parent_id":9895008353,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"10.28024,59.55261,10.28024,59.55261",
     "geom:latitude":59.55261,
     "geom:longitude":10.28024,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3903",
+    "gn:asciiname":"Odegardsodden",
+    "gn:country_code":"NO",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11998595,
+    "gn:latitude":59.55261,
+    "gn:longitude":10.28024,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"\u00d8deg\u00e5rdsodden",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971075 (Holmestrand), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11998595: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11998595"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051407,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"\u00d8deg\u00e5rdsodden",
     "wof:parent_id":1527971075,
     "wof:placetype":"locality",

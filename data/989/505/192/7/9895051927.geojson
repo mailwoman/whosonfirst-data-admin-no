@@ -9,6 +9,18 @@
     "geom:bbox":"10.44049,59.28177,10.44049,59.28177",
     "geom:latitude":59.28177,
     "geom:longitude":10.44049,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Sundekilden",
+    "gn:country_code":"NO",
+    "gn:dem":34,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12176151,
+    "gn:latitude":59.28177,
+    "gn:longitude":10.44049,
+    "gn:modification_date":"2024-01-28",
+    "gn:name":"Sundekilden",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971073 (T\u00f8nsberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12176151: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12176151"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895051927,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Sundekilden",
     "wof:parent_id":1527971073,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"10.47832,59.40577,10.47832,59.40577",
     "geom:latitude":59.40577,
     "geom:longitude":10.47832,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Horten Bryggeri",
+    "gn:country_code":"NO",
+    "gn:dem":21,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12176981,
+    "gn:latitude":59.40577,
+    "gn:longitude":10.47832,
+    "gn:modification_date":"2024-01-28",
+    "gn:name":"Horten Bryggeri",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971077 (Horten), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12176981: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12176981"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895052053,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Horten Bryggeri",
     "wof:parent_id":1527971077,
     "wof:placetype":"locality",
