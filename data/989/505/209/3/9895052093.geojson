@@ -9,6 +9,18 @@
     "geom:bbox":"10.08071,59.21513,10.08071,59.21513",
     "geom:latitude":59.21513,
     "geom:longitude":10.08071,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Frampatra",
+    "gn:country_code":"NO",
+    "gn:dem":85,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12177252,
+    "gn:latitude":59.21513,
+    "gn:longitude":10.08071,
+    "gn:modification_date":"2024-01-28",
+    "gn:name":"Framp\u00e5tra",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297193 (Sandefjord), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12177252: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12177252"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895052093,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Framp\u00e5tra",
     "wof:parent_id":1159297193,
     "wof:placetype":"locality",

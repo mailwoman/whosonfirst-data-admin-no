@@ -9,6 +9,18 @@
     "geom:bbox":"10.11168,59.39311,10.11168,59.39311",
     "geom:latitude":59.39311,
     "geom:longitude":10.11168,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Spellemannslokka",
+    "gn:country_code":"NO",
+    "gn:dem":123,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12176217,
+    "gn:latitude":59.39311,
+    "gn:longitude":10.11168,
+    "gn:modification_date":"2024-01-28",
+    "gn:name":"Spellemannsl\u00f8kka",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971073 (T\u00f8nsberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12176217: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12176217"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895051935,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Spellemannsl\u00f8kka",
     "wof:parent_id":1527971073,
     "wof:placetype":"locality",

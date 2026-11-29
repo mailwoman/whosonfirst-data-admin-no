@@ -9,6 +9,19 @@
     "geom:bbox":"10.07474,59.03377,10.07474,59.03377",
     "geom:latitude":59.03377,
     "geom:longitude":10.07474,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3909",
+    "gn:asciiname":"Bergslien",
+    "gn:country_code":"NO",
+    "gn:dem":31,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11872559,
+    "gn:latitude":59.03377,
+    "gn:longitude":10.07474,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Bergslien",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296779 (Larvik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11872559: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11872559"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051240,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Bergslien",
     "wof:parent_id":1159296779,
     "wof:placetype":"locality",

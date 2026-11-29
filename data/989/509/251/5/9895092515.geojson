@@ -9,6 +9,19 @@
     "geom:bbox":"10.09481,59.02361,10.09481,59.02361",
     "geom:latitude":59.02361,
     "geom:longitude":10.09481,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3909",
+    "gn:asciiname":"Holmen",
+    "gn:country_code":"NO",
+    "gn:dem":3,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11872100,
+    "gn:latitude":59.02361,
+    "gn:longitude":10.09481,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Holmen",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 9895008353 (Vestfold), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11872100: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11872100"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092515,
-    "wof:lastmodified":1795746161,
+    "wof:lastmodified":1795933007,
     "wof:name":"Holmen",
     "wof:parent_id":9895008353,
     "wof:placetype":"locality",

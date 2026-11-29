@@ -9,6 +9,19 @@
     "geom:bbox":"12.02638,60.6795,12.02638,60.6795",
     "geom:latitude":60.6795,
     "geom:longitude":12.02638,
+    "gn:admin1_code":"34",
+    "gn:admin2_code":"3418",
+    "gn:asciiname":"Gjesasen",
+    "gn:country_code":"NO",
+    "gn:dem":270,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11746987,
+    "gn:latitude":60.6795,
+    "gn:longitude":12.02638,
+    "gn:modification_date":"2019-12-12",
+    "gn:name":"Gjes\u00e5sen",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297037 (\u00c5snes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746987: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746987"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050768,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Gjes\u00e5sen",
     "wof:parent_id":1159297037,
     "wof:placetype":"locality",

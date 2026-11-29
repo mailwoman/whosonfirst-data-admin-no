@@ -9,6 +9,18 @@
     "geom:bbox":"10.09234,59.25121,10.09234,59.25121",
     "geom:latitude":59.25121,
     "geom:longitude":10.09234,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Enga",
+    "gn:country_code":"NO",
+    "gn:dem":91,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12177316,
+    "gn:latitude":59.25121,
+    "gn:longitude":10.09234,
+    "gn:modification_date":"2024-01-28",
+    "gn:name":"Enga",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297193 (Sandefjord), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12177316: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12177316"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895052102,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Enga",
     "wof:parent_id":1159297193,
     "wof:placetype":"locality",

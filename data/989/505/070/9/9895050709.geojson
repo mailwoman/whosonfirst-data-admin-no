@@ -9,6 +9,19 @@
     "geom:bbox":"10.83023,59.92906,10.83023,59.92906",
     "geom:latitude":59.92906,
     "geom:longitude":10.83023,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0301",
+    "gn:asciiname":"Alna",
+    "gn:country_code":"NO",
+    "gn:dem":115,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11693836,
+    "gn:latitude":59.92906,
+    "gn:longitude":10.83023,
+    "gn:modification_date":"2017-09-23",
+    "gn:name":"Alna",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297167 (Oslo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11693836: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11693836"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050709,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Alna",
     "wof:parent_id":1159297167,
     "wof:placetype":"locality",

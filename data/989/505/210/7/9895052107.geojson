@@ -9,6 +9,18 @@
     "geom:bbox":"10.43339,59.23201,10.43339,59.23201",
     "geom:latitude":59.23201,
     "geom:longitude":10.43339,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Ekenes",
+    "gn:country_code":"NO",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12177334,
+    "gn:latitude":59.23201,
+    "gn:longitude":10.43339,
+    "gn:modification_date":"2024-01-28",
+    "gn:name":"Ekenes",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297071 (F\u00e6rder), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12177334: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12177334"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895052107,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Ekenes",
     "wof:parent_id":1159297071,
     "wof:placetype":"locality",

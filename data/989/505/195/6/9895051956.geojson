@@ -9,6 +9,18 @@
     "geom:bbox":"10.36716,59.26552,10.36716,59.26552",
     "geom:latitude":59.26552,
     "geom:longitude":10.36716,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Smorbergronningen",
+    "gn:country_code":"NO",
+    "gn:dem":51,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12176284,
+    "gn:latitude":59.26552,
+    "gn:longitude":10.36716,
+    "gn:modification_date":"2024-01-28",
+    "gn:name":"Sm\u00f8rbergr\u00f8nningen",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971073 (T\u00f8nsberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12176284: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12176284"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895051956,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Sm\u00f8rbergr\u00f8nningen",
     "wof:parent_id":1527971073,
     "wof:placetype":"locality",

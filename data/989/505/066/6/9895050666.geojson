@@ -9,6 +9,19 @@
     "geom:bbox":"5.68484,62.36102,5.68484,62.36102",
     "geom:latitude":62.36102,
     "geom:longitude":5.68484,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"1515",
+    "gn:asciiname":"Voldsund",
+    "gn:country_code":"NO",
+    "gn:dem":60,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":9825211,
+    "gn:latitude":62.36102,
+    "gn:longitude":5.68484,
+    "gn:modification_date":"2018-02-28",
+    "gn:name":"Voldsund",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297413 (Her\u00f8y), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 9825211: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/9825211"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050666,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Voldsund",
     "wof:parent_id":1159297413,
     "wof:placetype":"locality",

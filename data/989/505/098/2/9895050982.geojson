@@ -9,6 +9,19 @@
     "geom:bbox":"9.88927,58.97226,9.88927,58.97226",
     "geom:latitude":58.97226,
     "geom:longitude":9.88927,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3909",
+    "gn:asciiname":"Skutebakken",
+    "gn:country_code":"NO",
+    "gn:dem":5,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11844894,
+    "gn:latitude":58.97226,
+    "gn:longitude":9.88927,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Skutebakken",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296779 (Larvik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11844894: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11844894"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050982,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Skutebakken",
     "wof:parent_id":1159296779,
     "wof:placetype":"locality",

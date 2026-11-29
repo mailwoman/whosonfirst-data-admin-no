@@ -9,6 +9,19 @@
     "geom:bbox":"10.10262,59.02895,10.10262,59.02895",
     "geom:latitude":59.02895,
     "geom:longitude":10.10262,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3909",
+    "gn:asciiname":"Kaupangholmen",
+    "gn:country_code":"NO",
+    "gn:dem":5,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11872193,
+    "gn:latitude":59.02895,
+    "gn:longitude":10.10262,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Kaupangholmen",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296779 (Larvik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11872193: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11872193"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051208,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Kaupangholmen",
     "wof:parent_id":1159296779,
     "wof:placetype":"locality",

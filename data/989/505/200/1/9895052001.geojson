@@ -9,6 +9,18 @@
     "geom:bbox":"10.36504,59.40614,10.36504,59.40614",
     "geom:latitude":59.40614,
     "geom:longitude":10.36504,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Pauli",
+    "gn:country_code":"NO",
+    "gn:dem":87,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12176570,
+    "gn:latitude":59.40614,
+    "gn:longitude":10.36504,
+    "gn:modification_date":"2024-01-28",
+    "gn:name":"Pauli",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971077 (Horten), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12176570: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12176570"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895052001,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Pauli",
     "wof:parent_id":1527971077,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"10.43567,59.07611,10.43567,59.07611",
     "geom:latitude":59.07611,
     "geom:longitude":10.43567,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3911",
+    "gn:asciiname":"Tjonnasbakken",
+    "gn:country_code":"NO",
+    "gn:dem":22,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12077464,
+    "gn:latitude":59.07611,
+    "gn:longitude":10.43567,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Tj\u00f8nn\u00e5sbakken",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297071 (F\u00e6rder), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12077464: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12077464"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051548,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Tj\u00f8nn\u00e5sbakken",
     "wof:parent_id":1159297071,
     "wof:placetype":"locality",

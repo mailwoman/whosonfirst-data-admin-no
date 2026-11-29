@@ -9,6 +9,19 @@
     "geom:bbox":"10.20072,59.62623,10.20072,59.62623",
     "geom:latitude":59.62623,
     "geom:longitude":10.20072,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3903",
+    "gn:asciiname":"Ruud Nordre",
+    "gn:country_code":"NO",
+    "gn:dem":80,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11873288,
+    "gn:latitude":59.62623,
+    "gn:longitude":10.20072,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Ruud Nordre",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971075 (Holmestrand), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11873288: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11873288"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051251,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Ruud Nordre",
     "wof:parent_id":1527971075,
     "wof:placetype":"locality",

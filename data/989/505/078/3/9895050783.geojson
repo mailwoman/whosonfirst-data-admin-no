@@ -9,6 +9,19 @@
     "geom:bbox":"18.30816,69.36347,18.30816,69.36347",
     "geom:latitude":69.36347,
     "geom:longitude":18.30816,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"5530",
+    "gn:asciiname":"Rossfjordstraumen",
+    "gn:country_code":"NO",
+    "gn:dem":7,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11748587,
+    "gn:latitude":69.36347,
+    "gn:longitude":18.30816,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Rossfjordstraumen",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971089 (Senja), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11748587: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11748587"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050783,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Rossfjordstraumen",
     "wof:parent_id":1527971089,
     "wof:placetype":"locality",

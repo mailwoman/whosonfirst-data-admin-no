@@ -9,6 +9,19 @@
     "geom:bbox":"10.19711,59.62016,10.19711,59.62016",
     "geom:latitude":59.62016,
     "geom:longitude":10.19711,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3903",
+    "gn:asciiname":"Tollerud",
+    "gn:country_code":"NO",
+    "gn:dem":73,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11873486,
+    "gn:latitude":59.62016,
+    "gn:longitude":10.19711,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Tollerud",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971075 (Holmestrand), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11873486: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11873486"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051273,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Tollerud",
     "wof:parent_id":1527971075,
     "wof:placetype":"locality",

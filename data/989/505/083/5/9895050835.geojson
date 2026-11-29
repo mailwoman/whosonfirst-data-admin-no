@@ -9,6 +9,19 @@
     "geom:bbox":"10.83408,59.88804,10.83408,59.88804",
     "geom:latitude":59.88804,
     "geom:longitude":10.83408,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0301",
+    "gn:asciiname":"Nordre Ostensjo",
+    "gn:country_code":"NO",
+    "gn:dem":132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11817692,
+    "gn:latitude":59.88804,
+    "gn:longitude":10.83408,
+    "gn:modification_date":"2018-05-11",
+    "gn:name":"Nordre \u00d8stensj\u00f8",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297167 (Oslo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11817692: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11817692"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050835,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Nordre \u00d8stensj\u00f8",
     "wof:parent_id":1159297167,
     "wof:placetype":"locality",

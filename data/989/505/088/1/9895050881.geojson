@@ -9,6 +9,19 @@
     "geom:bbox":"10.74501,59.99919,10.74501,59.99919",
     "geom:latitude":59.99919,
     "geom:longitude":10.74501,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0301",
+    "gn:asciiname":"Steinsrud",
+    "gn:country_code":"NO",
+    "gn:dem":198,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11844383,
+    "gn:latitude":59.99919,
+    "gn:longitude":10.74501,
+    "gn:modification_date":"2018-05-11",
+    "gn:name":"Steinsrud",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297167 (Oslo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11844383: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11844383"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050881,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Steinsrud",
     "wof:parent_id":1159297167,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"10.26114,59.57732,10.26114,59.57732",
     "geom:latitude":59.57732,
     "geom:longitude":10.26114,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3903",
+    "gn:asciiname":"Bjornstadfeltet",
+    "gn:country_code":"NO",
+    "gn:dem":38,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11909081,
+    "gn:latitude":59.57732,
+    "gn:longitude":10.26114,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Bj\u00f8rnstadfeltet",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971075 (Holmestrand), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11909081: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11909081"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051322,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Bj\u00f8rnstadfeltet",
     "wof:parent_id":1527971075,
     "wof:placetype":"locality",

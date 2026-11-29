@@ -9,6 +9,18 @@
     "geom:bbox":"9.96747,59.25669,9.96747,59.25669",
     "geom:latitude":59.25669,
     "geom:longitude":9.96747,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Osti",
+    "gn:country_code":"NO",
+    "gn:dem":32,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12176585,
+    "gn:latitude":59.25669,
+    "gn:longitude":9.96747,
+    "gn:modification_date":"2024-01-28",
+    "gn:name":"\u00d8sti",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296779 (Larvik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12176585: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12176585"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895052004,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"\u00d8sti",
     "wof:parent_id":1159296779,
     "wof:placetype":"locality",

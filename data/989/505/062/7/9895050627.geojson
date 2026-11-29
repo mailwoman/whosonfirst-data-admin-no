@@ -9,6 +9,19 @@
     "geom:bbox":"14.80429,68.81756,14.80429,68.81756",
     "geom:latitude":68.81756,
     "geom:longitude":14.80429,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1868",
+    "gn:asciiname":"Barkestad",
+    "gn:country_code":"NO",
+    "gn:dem":160,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3162028,
+    "gn:latitude":68.81756,
+    "gn:longitude":14.80429,
+    "gn:modification_date":"2017-10-22",
+    "gn:name":"Barkestad",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296769 (\u00d8ksnes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3162028: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3162028"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050627,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Barkestad",
     "wof:parent_id":1159296769,
     "wof:placetype":"locality",

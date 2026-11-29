@@ -9,6 +9,19 @@
     "geom:bbox":"10.42268,59.82278,10.42268,59.82278",
     "geom:latitude":59.82278,
     "geom:longitude":10.42268,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"3203",
+    "gn:asciiname":"Borgen",
+    "gn:country_code":"NO",
+    "gn:dem":192,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":9495214,
+    "gn:latitude":59.82278,
+    "gn:longitude":10.42268,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"B\u00f8rgen",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971021 (Asker), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 9495214: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/9495214"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050655,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"B\u00f8rgen",
     "wof:parent_id":1527971021,
     "wof:placetype":"locality",

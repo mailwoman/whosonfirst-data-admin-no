@@ -9,6 +9,18 @@
     "geom:bbox":"10.14242,59.36154,10.14242,59.36154",
     "geom:latitude":59.36154,
     "geom:longitude":10.14242,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Heimdalsasen",
+    "gn:country_code":"NO",
+    "gn:dem":99,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12177062,
+    "gn:latitude":59.36154,
+    "gn:longitude":10.14242,
+    "gn:modification_date":"2024-01-28",
+    "gn:name":"Heimdals\u00e5sen",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297193 (Sandefjord), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12177062: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12177062"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895052062,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Heimdals\u00e5sen",
     "wof:parent_id":1159297193,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"10.38758,59.14233,10.38758,59.14233",
     "geom:latitude":59.14233,
     "geom:longitude":10.38758,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3911",
+    "gn:asciiname":"Holme",
+    "gn:country_code":"NO",
+    "gn:dem":3,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12080622,
+    "gn:latitude":59.14233,
+    "gn:longitude":10.38758,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Holme",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297071 (F\u00e6rder), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12080622: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12080622"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051823,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Holme",
     "wof:parent_id":1159297071,
     "wof:placetype":"locality",

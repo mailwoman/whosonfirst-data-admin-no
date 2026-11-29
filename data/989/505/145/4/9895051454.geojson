@@ -9,6 +9,19 @@
     "geom:bbox":"10.19411,59.57623,10.19411,59.57623",
     "geom:latitude":59.57623,
     "geom:longitude":10.19411,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3903",
+    "gn:asciiname":"Hauen-Teien",
+    "gn:country_code":"NO",
+    "gn:dem":16,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11998854,
+    "gn:latitude":59.57623,
+    "gn:longitude":10.19411,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Hauen-Teien",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971075 (Holmestrand), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11998854: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11998854"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051454,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Hauen-Teien",
     "wof:parent_id":1527971075,
     "wof:placetype":"locality",

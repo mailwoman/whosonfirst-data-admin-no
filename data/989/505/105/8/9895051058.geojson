@@ -9,6 +9,19 @@
     "geom:bbox":"9.88883,58.99321,9.88883,58.99321",
     "geom:latitude":58.99321,
     "geom:longitude":9.88883,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3909",
+    "gn:asciiname":"Jonne",
+    "gn:country_code":"NO",
+    "gn:dem":66,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11846132,
+    "gn:latitude":58.99321,
+    "gn:longitude":9.88883,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"J\u00f8nne",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296779 (Larvik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11846132: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11846132"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051058,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"J\u00f8nne",
     "wof:parent_id":1159296779,
     "wof:placetype":"locality",

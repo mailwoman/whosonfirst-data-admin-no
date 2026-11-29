@@ -9,6 +9,19 @@
     "geom:bbox":"8.22837,63.06902,8.22837,63.06902",
     "geom:latitude":63.06902,
     "geom:longitude":8.22837,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"5055",
+    "gn:asciiname":"Halsanaustan",
+    "gn:country_code":"NO",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11748733,
+    "gn:latitude":63.06902,
+    "gn:longitude":8.22837,
+    "gn:modification_date":"2019-12-12",
+    "gn:name":"Halsanaustan",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971127 (Heim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11748733: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11748733"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050787,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Halsanaustan",
     "wof:parent_id":1527971127,
     "wof:placetype":"locality",

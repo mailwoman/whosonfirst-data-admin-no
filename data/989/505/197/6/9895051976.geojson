@@ -9,6 +9,18 @@
     "geom:bbox":"10.4245,59.33317,10.4245,59.33317",
     "geom:latitude":59.33317,
     "geom:longitude":10.4245,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Sanderod",
+    "gn:country_code":"NO",
+    "gn:dem":93,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12176417,
+    "gn:latitude":59.33317,
+    "gn:longitude":10.4245,
+    "gn:modification_date":"2024-01-28",
+    "gn:name":"Sander\u00f8d",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971073 (T\u00f8nsberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12176417: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12176417"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895051976,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Sander\u00f8d",
     "wof:parent_id":1527971073,
     "wof:placetype":"locality",

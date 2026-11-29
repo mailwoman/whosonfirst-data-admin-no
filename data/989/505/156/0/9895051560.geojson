@@ -9,6 +9,19 @@
     "geom:bbox":"9.86981,59.07734,9.86981,59.07734",
     "geom:latitude":59.07734,
     "geom:longitude":9.86981,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3909",
+    "gn:asciiname":"Solum",
+    "gn:country_code":"NO",
+    "gn:dem":68,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12077525,
+    "gn:latitude":59.07734,
+    "gn:longitude":9.86981,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Solum",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296779 (Larvik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12077525: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12077525"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895051560,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Solum",
     "wof:parent_id":1159296779,
     "wof:placetype":"locality",

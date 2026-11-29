@@ -9,6 +9,19 @@
     "geom:bbox":"5.53546,62.03381,5.53546,62.03381",
     "geom:latitude":62.03381,
     "geom:longitude":5.53546,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"1511",
+    "gn:asciiname":"Aheim",
+    "gn:country_code":"NO",
+    "gn:dem":260,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3163502,
+    "gn:latitude":62.03381,
+    "gn:longitude":5.53546,
+    "gn:modification_date":"2019-01-10",
+    "gn:name":"\u00c5heim",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297537 (Vanylven), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3163502: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3163502"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050630,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"\u00c5heim",
     "wof:parent_id":1159297537,
     "wof:placetype":"locality",

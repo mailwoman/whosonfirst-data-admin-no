@@ -9,6 +9,19 @@
     "geom:bbox":"30.20834,69.66076,30.20834,69.66076",
     "geom:latitude":69.66076,
     "geom:longitude":30.20834,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"5605",
+    "gn:asciiname":"Storskog",
+    "gn:country_code":"NO",
+    "gn:dem":60,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13192126,
+    "gn:latitude":69.66076,
+    "gn:longitude":30.20834,
+    "gn:modification_date":"2025-01-18",
+    "gn:name":"Storskog",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296947 (S\u00f8r-Varanger), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13192126: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13192126"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895052125,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Storskog",
     "wof:parent_id":1159296947,
     "wof:placetype":"locality",

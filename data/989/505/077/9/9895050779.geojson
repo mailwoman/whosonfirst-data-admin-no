@@ -9,6 +9,19 @@
     "geom:bbox":"10.57408,63.38856,10.57408,63.38856",
     "geom:latitude":63.38856,
     "geom:longitude":10.57408,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"5001",
+    "gn:asciiname":"Jonsvatnet",
+    "gn:country_code":"NO",
+    "gn:dem":180,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11747881,
+    "gn:latitude":63.38856,
+    "gn:longitude":10.57408,
+    "gn:modification_date":"2018-05-08",
+    "gn:name":"Jonsvatnet",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971011 (Trondheim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11747881: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11747881"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050779,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Jonsvatnet",
     "wof:parent_id":1527971011,
     "wof:placetype":"locality",

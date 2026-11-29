@@ -9,6 +9,19 @@
     "geom:bbox":"14.27294,68.25538,14.27294,68.25538",
     "geom:latitude":68.25538,
     "geom:longitude":14.27294,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1865",
+    "gn:asciiname":"Klepstad",
+    "gn:country_code":"NO",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":9474844,
+    "gn:latitude":68.25538,
+    "gn:longitude":14.27294,
+    "gn:modification_date":"2017-10-22",
+    "gn:name":"Klepstad",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296883 (V\u00e5gan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 9474844: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/9474844"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050653,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Klepstad",
     "wof:parent_id":1159296883,
     "wof:placetype":"locality",

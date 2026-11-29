@@ -9,6 +9,19 @@
     "geom:bbox":"12.23122,65.12719,12.23122,65.12719",
     "geom:latitude":65.12719,
     "geom:longitude":12.23122,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1811",
+    "gn:asciiname":"Bindalseidet",
+    "gn:country_code":"NO",
+    "gn:dem":80,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11748656,
+    "gn:latitude":65.12719,
+    "gn:longitude":12.23122,
+    "gn:modification_date":"2017-10-27",
+    "gn:name":"Bindalseidet",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296909 (Bindal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11748656: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11748656"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050785,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Bindalseidet",
     "wof:parent_id":1159296909,
     "wof:placetype":"locality",

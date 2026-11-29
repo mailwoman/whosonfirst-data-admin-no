@@ -9,6 +9,19 @@
     "geom:bbox":"6.98211,61.50536,6.98211,61.50536",
     "geom:latitude":61.50536,
     "geom:longitude":6.98211,
+    "gn:admin1_code":"46",
+    "gn:admin2_code":"4644",
+    "gn:asciiname":"Veitastrond",
+    "gn:country_code":"NO",
+    "gn:dem":194,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11746984,
+    "gn:latitude":61.50536,
+    "gn:longitude":6.98211,
+    "gn:modification_date":"2019-12-12",
+    "gn:name":"Veitastrond",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297283 (Luster), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746984: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746984"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050766,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Veitastrond",
     "wof:parent_id":1159297283,
     "wof:placetype":"locality",

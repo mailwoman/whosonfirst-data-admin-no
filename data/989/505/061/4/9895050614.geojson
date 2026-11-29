@@ -9,6 +9,19 @@
     "geom:bbox":"24.06169,70.50313,24.06169,70.50313",
     "geom:latitude":70.50313,
     "geom:longitude":24.06169,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"5603",
+    "gn:asciiname":"Slettelv",
+    "gn:country_code":"NO",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":826346,
+    "gn:latitude":70.50313,
+    "gn:longitude":24.06169,
+    "gn:modification_date":"2024-01-27",
+    "gn:name":"Slettelv",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971095 (Hammerfest), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 826346: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/826346"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050614,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Slettelv",
     "wof:parent_id":1527971095,
     "wof:placetype":"locality",

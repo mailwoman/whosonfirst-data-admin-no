@@ -9,6 +9,19 @@
     "geom:bbox":"29.34555,69.86817,29.34555,69.86817",
     "geom:latitude":69.86817,
     "geom:longitude":29.34555,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"5605",
+    "gn:asciiname":"Bugoyfjord",
+    "gn:country_code":"NO",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":780554,
+    "gn:latitude":69.86817,
+    "gn:longitude":29.34555,
+    "gn:modification_date":"2025-10-02",
+    "gn:name":"Bug\u00f8yfjord",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159296947 (S\u00f8r-Varanger), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 780554: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/780554"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050612,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Bug\u00f8yfjord",
     "wof:parent_id":1159296947,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"10.59603,59.77619,10.59603,59.77619",
     "geom:latitude":59.77619,
     "geom:longitude":10.59603,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Hella",
+    "gn:country_code":"NO",
+    "gn:dem":44,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12177382,
+    "gn:latitude":59.77619,
+    "gn:longitude":10.59603,
+    "gn:modification_date":"2024-01-28",
+    "gn:name":"Hella",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297221 (Nesodden), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12177382: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12177382"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895052117,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Hella",
     "wof:parent_id":1159297221,
     "wof:placetype":"locality",

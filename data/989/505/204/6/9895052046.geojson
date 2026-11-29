@@ -9,6 +9,18 @@
     "geom:bbox":"10.40043,59.26304,10.40043,59.26304",
     "geom:latitude":59.26304,
     "geom:longitude":10.40043,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Kaldnes",
+    "gn:country_code":"NO",
+    "gn:dem":18,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12176909,
+    "gn:latitude":59.26304,
+    "gn:longitude":10.40043,
+    "gn:modification_date":"2024-01-28",
+    "gn:name":"Kaldnes",
+    "gn:timezone":"Europe/Oslo",
     "iso:country":"NO",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1527971073 (T\u00f8nsberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12176909: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12176909"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895052046,
-    "wof:lastmodified":1795734993,
+    "wof:lastmodified":1795933007,
     "wof:name":"Kaldnes",
     "wof:parent_id":1527971073,
     "wof:placetype":"locality",
