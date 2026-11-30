@@ -27,6 +27,12 @@
     "lbl:bbox":"7.43512,58.24824,7.47512,58.28824",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8025539491219: \"bd621a39-ada8-43b0-88e0-1a61b379bdaa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3148112,
+        "ovtr:id":"bd621a39-ada8-43b0-88e0-1a61b379bdaa",
         "wk:page":"Laudal"
     },
     "wof:country":"NO",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1326992611,
-    "wof:lastmodified":1581019449,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laudal ovre",
     "wof:parent_id":1527971065,
     "wof:placetype":"locality",

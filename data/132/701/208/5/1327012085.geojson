@@ -27,6 +27,12 @@
     "lbl:bbox":"9.75762,62.61488,9.79762,62.65488",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8562618516931: \"1947e7ae-6c77-42b8-8b1e-02a6a028e052\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9536410
+        "gn:id":9536410,
+        "ovtr:id":"1947e7ae-6c77-42b8-8b1e-02a6a028e052"
     },
     "wof:country":"NO",
     "wof:geomhash":"e52db470b55a612323f905b266b673cc",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327012085,
-    "wof:lastmodified":1571393020,
+    "wof:lastmodified":1796066469,
     "wof:name":"Li-Gardan",
     "wof:parent_id":1159297021,
     "wof:placetype":"locality",

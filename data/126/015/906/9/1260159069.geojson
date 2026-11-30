@@ -27,6 +27,12 @@
     "lbl:bbox":"9.7512,61.11429,9.7912,61.15429",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8986156488691: \"436afda6-c365-4327-af40-204b9617d3ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9537223
+        "gn:id":9537223,
+        "ovtr:id":"436afda6-c365-4327-af40-204b9617d3ae"
     },
     "wof:country":"NO",
     "wof:geomhash":"22032e83d425ef7f401779a1c79e07c6",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260159069,
-    "wof:lastmodified":1581018888,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lundesaetrene",
     "wof:parent_id":1159297311,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"15.94667,68.81333,15.98667,68.85333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8072876606617: \"9c2700fc-73c4-4120-b227-229511bdce68\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -34,7 +40,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3156117
+        "gn:id":3156117,
+        "ovtr:id":"9c2700fc-73c4-4120-b227-229511bdce68"
     },
     "wof:country":"NO",
     "wof:geomhash":"8c675478bbbb3ed01f03ce6cc062b610",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1326693355,
-    "wof:lastmodified":1581021242,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gapoy",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

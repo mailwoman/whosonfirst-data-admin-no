@@ -27,6 +27,12 @@
     "lbl:bbox":"11.04178,62.42606,11.08178,62.46606",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8597949391771: \"b8343ebc-ae74-4bf6-a83f-e8a61ee25ffe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9536076
+        "gn:id":9536076,
+        "ovtr:id":"b8343ebc-ae74-4bf6-a83f-e8a61ee25ffe"
     },
     "wof:country":"NO",
     "wof:geomhash":"e92dc839ed7c4ff6fe3e94d096b8f541",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209312205,
-    "wof:lastmodified":1581019013,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bjonnkuvvollan",
     "wof:parent_id":1159297297,
     "wof:placetype":"locality",

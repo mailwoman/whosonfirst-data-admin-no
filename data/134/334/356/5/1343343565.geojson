@@ -28,6 +28,12 @@
     "lbl:bbox":"10.41333,64.26333,10.45333,64.30333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8610254919319: \"fb220967-a53f-49cc-a197-d5f7465e7288\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3160338
+        "gn:id":3160338,
+        "ovtr:id":"fb220967-a53f-49cc-a197-d5f7465e7288"
     },
     "wof:country":"NO",
     "wof:geomhash":"6169b464814c69443947e8d03eb87b00",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343343565,
-    "wof:lastmodified":1571392989,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brattjaer",
     "wof:parent_id":1159297275,
     "wof:placetype":"locality",

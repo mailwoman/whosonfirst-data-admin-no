@@ -27,6 +27,12 @@
     "lbl:bbox":"12.56781,65.68055,12.60781,65.72055",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8503346302634: \"04a7a241-4252-45c1-80a0-8998f1fe07cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9536803
+        "gn:id":9536803,
+        "ovtr:id":"04a7a241-4252-45c1-80a0-8998f1fe07cb"
     },
     "wof:country":"NO",
     "wof:geomhash":"2c38a0434371cd03b7d77582b3b1f32a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310194765,
-    "wof:lastmodified":1571679354,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kilvagjen",
     "wof:parent_id":1159297059,
     "wof:placetype":"locality",

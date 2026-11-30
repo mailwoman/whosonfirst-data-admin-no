@@ -27,6 +27,12 @@
     "lbl:bbox":"6.03,58.78,6.07,58.82",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8456121538785: \"101acbb7-0d0b-4f3c-97a2-c9623f3fae5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3131369
+        "gn:id":3131369,
+        "ovtr:id":"101acbb7-0d0b-4f3c-97a2-c9623f3fae5c"
     },
     "wof:country":"NO",
     "wof:geomhash":"299168a27125a4ca683a6e507c214e0a",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343340487,
-    "wof:lastmodified":1571679460,
+    "wof:lastmodified":1796066469,
     "wof:name":"Volstad",
     "wof:parent_id":1159297401,
     "wof:placetype":"locality",

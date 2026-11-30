@@ -28,6 +28,12 @@
     "lbl:bbox":"17.78207,68.87209,17.82207,68.91209",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8666106698719: \"3a2babc7-f387-424b-b673-da63227f649b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3138558
+        "gn:id":3138558,
+        "ovtr:id":"3a2babc7-f387-424b-b673-da63227f649b"
     },
     "wof:country":"NO",
     "wof:geomhash":"94056701da59c4c3312b944e2b035476",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242753811,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Skarvik",
     "wof:parent_id":1159297455,
     "wof:placetype":"locality",

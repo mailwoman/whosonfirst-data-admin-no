@@ -28,6 +28,12 @@
     "lbl:bbox":"5.11333,61.53,5.15333,61.57",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8142602328033: \"1283e374-c7af-4784-a36f-4d74bf56f4c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3137075
+        "gn:id":3137075,
+        "ovtr:id":"1283e374-c7af-4784-a36f-4d74bf56f4c9"
     },
     "wof:country":"NO",
     "wof:geomhash":"d9674be34af5243134f9d03bf4e33a1d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259456271,
-    "wof:lastmodified":1581018655,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stavoyna",
     "wof:parent_id":1527971009,
     "wof:placetype":"locality",

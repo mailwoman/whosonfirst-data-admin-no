@@ -27,6 +27,12 @@
     "lbl:bbox":"7.89766,59.56836,7.93766,59.60836",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8226517727529: \"4436fc9b-5350-4039-829c-bda91587bf70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3140737
+        "gn:id":3140737,
+        "ovtr:id":"4436fc9b-5350-4039-829c-bda91587bf70"
     },
     "wof:country":"NO",
     "wof:geomhash":"b7ac76f5fb9543459859d847466eee1c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1259346409,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saerendsgrend",
     "wof:parent_id":1159297225,
     "wof:placetype":"locality",

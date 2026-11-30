@@ -27,6 +27,12 @@
     "lbl:bbox":"10.06333,61.21333,10.10333,61.25333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8706013529835: \"204f9470-c70b-4f6e-bd40-faabbe5d3980\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3161391
+        "gn:id":3161391,
+        "ovtr:id":"204f9470-c70b-4f6e-bd40-faabbe5d3980"
     },
     "wof:country":"NO",
     "wof:geomhash":"e5a1e1b17805859bb7debb61a7b01970",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243532657,
-    "wof:lastmodified":1581018958,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bjorge",
     "wof:parent_id":1159297375,
     "wof:placetype":"locality",

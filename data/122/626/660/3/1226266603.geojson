@@ -27,6 +27,12 @@
     "lbl:bbox":"8.54667,60.28,8.58667,60.32",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8297711368438: \"fd80ca39-9fc5-48b9-834c-21d44eac037d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3137653
+        "gn:id":3137653,
+        "ovtr:id":"fd80ca39-9fc5-48b9-834c-21d44eac037d"
     },
     "wof:country":"NO",
     "wof:geomhash":"5479a1f5019d263b0bedd1c400671e80",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226266603,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sonstebo",
     "wof:parent_id":1159297507,
     "wof:placetype":"locality",

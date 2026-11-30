@@ -27,6 +27,12 @@
     "lbl:bbox":"6.48,58.46333,6.52,58.50333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8759760094802: \"4cdab6b6-0549-4eb7-80d2-0a4b0a93af80\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3138944
+        "gn:id":3138944,
+        "ovtr:id":"4cdab6b6-0549-4eb7-80d2-0a4b0a93af80"
     },
     "wof:country":"NO",
     "wof:geomhash":"2880bd4a3952e4d312dc7f02c8ade740",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1259757015,
-    "wof:lastmodified":1571679488,
+    "wof:lastmodified":1796066469,
     "wof:name":"Skjeggestad",
     "wof:parent_id":1159297063,
     "wof:placetype":"locality",

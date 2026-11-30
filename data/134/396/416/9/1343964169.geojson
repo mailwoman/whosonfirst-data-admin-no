@@ -27,6 +27,12 @@
     "lbl:bbox":"9.63,59.93,9.67,59.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847771280387: \"d27f47e9-38b1-4347-9dc1-00a03e1d8c07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3154826
+        "gn:id":3154826,
+        "ovtr:id":"d27f47e9-38b1-4347-9dc1-00a03e1d8c07"
     },
     "wof:country":"NO",
     "wof:geomhash":"3c1076e426e52c652f7425b16c38ae9d",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343964169,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gronset",
     "wof:parent_id":1159296793,
     "wof:placetype":"locality",

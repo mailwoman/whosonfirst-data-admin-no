@@ -18,6 +18,12 @@
     "lbl:longitude":10.4,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8064471303257: \"e159b48c-ca33-4b51-8fda-3f7f8d8f4533\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -205,6 +211,7 @@
     "wof:concordances":{
         "gn:id":3144071,
         "gp:id":29305119,
+        "ovtr:id":"e159b48c-ca33-4b51-8fda-3f7f8d8f4533",
         "qs_pg:id":352280,
         "wd:id":"Q206469"
     },
@@ -221,7 +228,7 @@
         }
     ],
     "wof:id":1125857179,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"N\u00f8tter\u00f8y",
     "wof:parent_id":1159297071,
     "wof:placetype":"locality",

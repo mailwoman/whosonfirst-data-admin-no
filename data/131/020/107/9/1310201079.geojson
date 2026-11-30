@@ -27,6 +27,12 @@
     "lbl:bbox":"15.61333,68.29667,15.65333,68.33667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8488820936104: \"822861db-f5da-4823-a9ab-adb7a703def6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3143798
+        "gn:id":3143798,
+        "ovtr:id":"822861db-f5da-4823-a9ab-adb7a703def6"
     },
     "wof:country":"NO",
     "wof:geomhash":"1b3039cbd56c27861197d86fc07c0684",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1310201079,
-    "wof:lastmodified":1571679343,
+    "wof:lastmodified":1796066469,
     "wof:name":"Offersoy",
     "wof:parent_id":1159297361,
     "wof:placetype":"locality",

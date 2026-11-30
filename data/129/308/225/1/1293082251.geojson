@@ -27,6 +27,12 @@
     "lbl:bbox":"9.20384,60.99514,9.24384,61.03514",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8294120557293: \"19c7a908-986e-43f7-9f17-d8f479c06a3f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -138,7 +144,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3159050
+        "gn:id":3159050,
+        "ovtr:id":"19c7a908-986e-43f7-9f17-d8f479c06a3f"
     },
     "wof:country":"NO",
     "wof:geomhash":"35a542c4f147f538075431ec59c1e9c5",
@@ -152,7 +159,7 @@
         }
     ],
     "wof:id":1293082251,
-    "wof:lastmodified":1581018858,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dovre",
     "wof:parent_id":1159297391,
     "wof:placetype":"locality",

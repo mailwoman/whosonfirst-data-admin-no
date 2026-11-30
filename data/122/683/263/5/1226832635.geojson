@@ -27,6 +27,12 @@
     "lbl:bbox":"5.38889,59.36528,5.42889,59.40528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8189850532590: \"2de2a7a6-48d5-4651-b7f9-b1015872255d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3137383
+        "gn:id":3137383,
+        "ovtr:id":"2de2a7a6-48d5-4651-b7f9-b1015872255d"
     },
     "wof:country":"NO",
     "wof:geomhash":"b222c2cce57281284e9b3359c353b0bc",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226832635,
-    "wof:lastmodified":1571679452,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sorvag",
     "wof:parent_id":1159297113,
     "wof:placetype":"locality",

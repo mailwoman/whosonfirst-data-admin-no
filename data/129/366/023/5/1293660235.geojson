@@ -27,6 +27,12 @@
     "lbl:bbox":"6.01333,59.23,6.05333,59.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8682963643481: \"1769b938-dc65-49c4-a3ad-12c5538b8087\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3132022
+        "gn:id":3132022,
+        "ovtr:id":"1769b938-dc65-49c4-a3ad-12c5538b8087"
     },
     "wof:country":"NO",
     "wof:geomhash":"a104816fa58f8bc84589469678eda99b",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293660235,
-    "wof:lastmodified":1581021972,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vestersjo",
     "wof:parent_id":1527971137,
     "wof:placetype":"locality",

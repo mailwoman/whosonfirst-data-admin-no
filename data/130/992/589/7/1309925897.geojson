@@ -28,6 +28,12 @@
     "lbl:bbox":"7.78,63.26333,7.82,63.30333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8732231861787: \"7a447fd7-7ce8-4813-bb1e-3a8a6c1fc245\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3154193
+        "gn:id":3154193,
+        "ovtr:id":"7a447fd7-7ce8-4813-bb1e-3a8a6c1fc245"
     },
     "wof:country":"NO",
     "wof:geomhash":"1742eda9a752f14b12d6902b9ce20477",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309925897,
-    "wof:lastmodified":1571386576,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hallaroy",
     "wof:parent_id":1159297121,
     "wof:placetype":"locality",

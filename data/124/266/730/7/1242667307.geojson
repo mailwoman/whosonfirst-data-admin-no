@@ -27,6 +27,12 @@
     "lbl:bbox":"12.14667,65.34667,12.18667,65.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8059085371858: \"97cdb42a-5b39-4e21-bcc0-da7384157dcd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3137699
+        "gn:id":3137699,
+        "ovtr:id":"97cdb42a-5b39-4e21-bcc0-da7384157dcd"
     },
     "wof:country":"NO",
     "wof:geomhash":"4d696cf5134cc050cd73df0ac3806c77",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242667307,
-    "wof:lastmodified":1571679266,
+    "wof:lastmodified":1796066469,
     "wof:name":"Somnes",
     "wof:parent_id":1159297181,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"14.54667,66.99667,14.58667,67.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8013917718637: \"fa6dd5c1-5d71-49fa-9dc4-87981dc05067\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3137773
+        "gn:id":3137773,
+        "ovtr:id":"fa6dd5c1-5d71-49fa-9dc4-87981dc05067"
     },
     "wof:country":"NO",
     "wof:geomhash":"9040379b59cedbc2bb3c3f2b45b56934",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209399317,
-    "wof:lastmodified":1571679242,
+    "wof:lastmodified":1796066469,
     "wof:name":"Soloy",
     "wof:parent_id":1159297265,
     "wof:placetype":"locality",

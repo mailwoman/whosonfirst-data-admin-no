@@ -27,6 +27,12 @@
     "lbl:bbox":"6.09667,61.39667,6.13667,61.43667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8835345687021: \"f06f3619-dc16-4959-9322-9491f5216305\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3144013
+        "gn:id":3144013,
+        "ovtr:id":"f06f3619-dc16-4959-9322-9491f5216305"
     },
     "wof:country":"NO",
     "wof:geomhash":"d75da307d51b93a6003e1b24c45b7027",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326500511,
-    "wof:lastmodified":1581018669,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nydalen",
     "wof:parent_id":1527971023,
     "wof:placetype":"locality",

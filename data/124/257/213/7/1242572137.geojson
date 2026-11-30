@@ -27,6 +27,12 @@
     "lbl:bbox":"5.83,60.41333,5.87,60.45333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8928189853640: \"3c72f6c8-54ab-4337-b390-4c13f70f0f20\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3154831
+        "gn:id":3154831,
+        "ovtr:id":"3c72f6c8-54ab-4337-b390-4c13f70f0f20"
     },
     "wof:country":"NO",
     "wof:geomhash":"7795b596213b680cf660094d54898bdf",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242572137,
-    "wof:lastmodified":1581018528,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gronsdal",
     "wof:parent_id":1159297503,
     "wof:placetype":"locality",

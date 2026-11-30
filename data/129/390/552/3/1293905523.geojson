@@ -28,6 +28,12 @@
     "lbl:bbox":"9.99459,62.01415,10.03459,62.05415",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8892544396640: \"89f8610f-20ff-4d9d-82e3-e6e3e19dd3c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3136745
+        "gn:id":3136745,
+        "ovtr:id":"89f8610f-20ff-4d9d-82e3-e6e3e19dd3c7"
     },
     "wof:country":"NO",
     "wof:geomhash":"e9025d272ef306c476023e63eb36b48c",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293905523,
-    "wof:lastmodified":1581019016,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stodsbuoye",
     "wof:parent_id":1159297579,
     "wof:placetype":"locality",

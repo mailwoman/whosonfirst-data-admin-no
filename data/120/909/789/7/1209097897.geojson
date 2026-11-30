@@ -27,6 +27,12 @@
     "lbl:bbox":"5.15249,60.72553,5.19249,60.76553",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8883201837880: \"aad4f59b-2657-4c05-b803-bd62229e5677\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9403949
+        "gn:id":9403949,
+        "ovtr:id":"aad4f59b-2657-4c05-b803-bd62229e5677"
     },
     "wof:country":"NO",
     "wof:geomhash":"ceb42b902a9602b5dd270eb64c906f53",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209097897,
-    "wof:lastmodified":1581018683,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fonnebust",
     "wof:parent_id":1527971033,
     "wof:placetype":"locality",

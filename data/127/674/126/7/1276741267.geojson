@@ -27,6 +27,12 @@
     "lbl:bbox":"9.80834,61.23855,9.84834,61.27855",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8044035838646: \"722488d3-c545-4e54-bd78-0c501f51d082\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9535915
+        "gn:id":9535915,
+        "ovtr:id":"722488d3-c545-4e54-bd78-0c501f51d082"
     },
     "wof:country":"NO",
     "wof:geomhash":"b8acb4114c048f4c7f63c5b185eb54b2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276741267,
-    "wof:lastmodified":1581018856,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hornsjosaetra",
     "wof:parent_id":1159297375,
     "wof:placetype":"locality",

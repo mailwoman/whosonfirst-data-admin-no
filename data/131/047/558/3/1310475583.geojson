@@ -28,6 +28,12 @@
     "lbl:bbox":"6.01066,59.05836,6.05066,59.09836",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8575530103490: \"bbc67939-07a0-4c34-a778-64cf0ce34c07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3161377
+        "gn:id":3161377,
+        "ovtr:id":"bbc67939-07a0-4c34-a778-64cf0ce34c07"
     },
     "wof:country":"NO",
     "wof:geomhash":"7ae22b83efb5a6409b24fac79a2d1f0a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310475583,
-    "wof:lastmodified":1581021952,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bjorheimsbygda",
     "wof:parent_id":1527971115,
     "wof:placetype":"locality",

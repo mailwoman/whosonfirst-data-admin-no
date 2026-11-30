@@ -27,6 +27,12 @@
     "lbl:bbox":"13.23,66.64667,13.27,66.68667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8062609346396: \"87e88edf-d9f7-410d-8716-dd530810cd0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3144145
+        "gn:id":3144145,
+        "ovtr:id":"87e88edf-d9f7-410d-8716-dd530810cd0a"
     },
     "wof:country":"NO",
     "wof:geomhash":"d0890dd46f60d70cf1b7775def8f6a0a",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1310294701,
-    "wof:lastmodified":1571679357,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nordvaernes",
     "wof:parent_id":1159296809,
     "wof:placetype":"locality",

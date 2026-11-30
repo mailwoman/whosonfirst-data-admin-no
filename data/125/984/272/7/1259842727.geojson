@@ -27,6 +27,12 @@
     "lbl:bbox":"19.08,69.71333,19.12,69.75333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8275149132255: \"133758c0-e94d-4870-82fd-604ae58ccc17\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3134328
+        "gn:id":3134328,
+        "ovtr:id":"133758c0-e94d-4870-82fd-604ae58ccc17"
     },
     "wof:country":"NO",
     "wof:geomhash":"ae67be772712b4f6ba7b5a338bf70341",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1259842727,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tonsnes",
     "wof:parent_id":1159297187,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":6.03333,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506391349285: \"cece4897-ce37-4f8f-9df4-ec1e0e209570\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:concordances":{
         "gn:id":3152786,
         "gp:id":859761,
+        "ovtr:id":"cece4897-ce37-4f8f-9df4-ec1e0e209570",
         "qs_pg:id":1167474
     },
     "wof:country":"NO",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1125817889,
-    "wof:lastmodified":1581020948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hestenes",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

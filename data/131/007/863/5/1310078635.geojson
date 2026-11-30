@@ -27,6 +27,12 @@
     "lbl:bbox":"5.36333,61.44667,5.40333,61.48667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862302021103: \"cc4e1f67-0839-4dd7-8922-b849e8b22ad5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3155759
+        "gn:id":3155759,
+        "ovtr:id":"cc4e1f67-0839-4dd7-8922-b849e8b22ad5"
     },
     "wof:country":"NO",
     "wof:geomhash":"fcc5b60279d5d255ca73792eb4e8eafe",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1310078635,
-    "wof:lastmodified":1581018551,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gjelsvik",
     "wof:parent_id":1527971039,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"6.90395,58.09849,6.94395,58.13849",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8343299995310: \"3ea16e0d-1f29-47dd-99c6-81c8601dd289\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3159304
+        "gn:id":3159304,
+        "ovtr:id":"3ea16e0d-1f29-47dd-99c6-81c8601dd289"
     },
     "wof:country":"NO",
     "wof:geomhash":"33400b9f9b0482fbf3107549947ce0c9",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360250425,
-    "wof:lastmodified":1581019492,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daroy",
     "wof:parent_id":1159297123,
     "wof:placetype":"locality",

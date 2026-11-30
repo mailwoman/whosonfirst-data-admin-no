@@ -28,6 +28,12 @@
     "lbl:bbox":"24.68778,71.06139,24.72778,71.10139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8159797710813: \"07173332-88fa-411f-bb53-8ab401715a8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -107,7 +113,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":777872
+        "gn:id":777872,
+        "ovtr:id":"07173332-88fa-411f-bb53-8ab401715a8e"
     },
     "wof:country":"NO",
     "wof:geomhash":"5a282fd3e6e06949ec2be5ca90d50cc3",
@@ -120,7 +127,7 @@
         }
     ],
     "wof:id":1343260877,
-    "wof:lastmodified":1581021362,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sandvika",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

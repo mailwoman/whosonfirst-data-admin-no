@@ -27,6 +27,12 @@
     "lbl:bbox":"6.28,60.14667,6.32,60.18667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8814819516485: \"5755419b-5068-4c13-b36b-86444d8d6940\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3142773
+        "gn:id":3142773,
+        "ovtr:id":"5755419b-5068-4c13-b36b-86444d8d6940"
     },
     "wof:country":"NO",
     "wof:geomhash":"a6290cb87d0223cae0cb0a58e5ea09e0",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276218579,
-    "wof:lastmodified":1581018701,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oyre",
     "wof:parent_id":1159296949,
     "wof:placetype":"locality",

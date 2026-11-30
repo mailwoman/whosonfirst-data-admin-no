@@ -27,6 +27,12 @@
     "lbl:bbox":"10.66333,59.29667,10.70333,59.33667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8656728497236: \"ac82a0d5-415f-4f3b-b968-713a2b1cbf0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3141312
+        "gn:id":3141312,
+        "ovtr:id":"ac82a0d5-415f-4f3b-b968-713a2b1cbf0f"
     },
     "wof:country":"NO",
     "wof:geomhash":"963bc99327b55af07606e37c4eaa3109",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1326516483,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rorvik",
     "wof:parent_id":1527971111,
     "wof:placetype":"locality",

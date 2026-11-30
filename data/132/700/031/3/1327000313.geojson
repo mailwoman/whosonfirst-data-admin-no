@@ -27,6 +27,12 @@
     "lbl:bbox":"5.19667,61.21333,5.23667,61.25333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8284751176737: \"177f54ee-7ed1-41d4-a99b-41ba000c58d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3143545
+        "gn:id":3143545,
+        "ovtr:id":"177f54ee-7ed1-41d4-a99b-41ba000c58d2"
     },
     "wof:country":"NO",
     "wof:geomhash":"f90d6f68e1a3a0fd76ab807329e5fc14",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327000313,
-    "wof:lastmodified":1581018628,
+    "wof:lastmodified":1796066469,
     "wof:name":"On",
     "wof:parent_id":1159297157,
     "wof:placetype":"locality",

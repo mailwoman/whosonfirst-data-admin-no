@@ -18,6 +18,12 @@
     "lbl:longitude":6.3,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361566863607: \"0b5d582d-1d61-4ddf-98bd-8b6adec0d826\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":11.0,
@@ -68,6 +74,7 @@
     "wof:concordances":{
         "gn:id":3145215,
         "gp:id":861995,
+        "ovtr:id":"0b5d582d-1d61-4ddf-98bd-8b6adec0d826",
         "qs_pg:id":987809
     },
     "wof:country":"NO",
@@ -83,7 +90,7 @@
         }
     ],
     "wof:id":1125950435,
-    "wof:lastmodified":1581022576,
+    "wof:lastmodified":1796066469,
     "wof:name":"Myklebost",
     "wof:parent_id":1527971091,
     "wof:placetype":"locality",

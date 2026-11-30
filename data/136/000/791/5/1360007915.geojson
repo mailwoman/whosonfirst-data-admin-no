@@ -27,6 +27,12 @@
     "lbl:bbox":"12.01333,60.24667,12.05333,60.28667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8549615932762: \"aba77cde-273b-431a-8be9-09f4acfec707\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3155609
+        "gn:id":3155609,
+        "ovtr:id":"aba77cde-273b-431a-8be9-09f4acfec707"
     },
     "wof:country":"NO",
     "wof:geomhash":"89a361e7f283156d7b844476e5d62ae7",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1360007915,
-    "wof:lastmodified":1581018858,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gjolstad",
     "wof:parent_id":1159296807,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"6.71333,58.58,6.75333,58.62",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8427299383641: \"0188c092-b8df-4160-9ad7-79c88751c07b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3131282
+        "gn:id":3131282,
+        "ovtr:id":"0188c092-b8df-4160-9ad7-79c88751c07b"
     },
     "wof:country":"NO",
     "wof:geomhash":"a50175941f502b649f32adf409d6ba4a",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293355983,
-    "wof:lastmodified":1581019433,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yksnedal",
     "wof:parent_id":1527971059,
     "wof:placetype":"locality",

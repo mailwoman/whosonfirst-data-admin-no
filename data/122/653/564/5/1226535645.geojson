@@ -27,6 +27,12 @@
     "lbl:bbox":"5.43,62.14667,5.47,62.18667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8949223866209: \"6f56c679-dd4f-40d8-af7f-acde28b9034b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -81,7 +87,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3140141
+        "gn:id":3140141,
+        "ovtr:id":"6f56c679-dd4f-40d8-af7f-acde28b9034b"
     },
     "wof:country":"NO",
     "wof:geomhash":"8f58e542cdfef26802955dc53e32ecff",
@@ -95,7 +102,7 @@
         }
     ],
     "wof:id":1226535645,
-    "wof:lastmodified":1571392739,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sandvik",
     "wof:parent_id":1159297537,
     "wof:placetype":"locality",

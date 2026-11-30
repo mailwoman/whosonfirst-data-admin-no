@@ -27,6 +27,12 @@
     "lbl:bbox":"11.7912,59.7297,11.8312,59.7697",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465220355166: \"6dd3d0f3-1470-4f3f-9ace-9d32e72db87f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7626135
+        "gn:id":7626135,
+        "ovtr:id":"6dd3d0f3-1470-4f3f-9ace-9d32e72db87f"
     },
     "wof:country":"NO",
     "wof:geomhash":"5f830d47cb5bc59e80168afdc3adb2cd",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1327305413,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Romskog",
     "wof:parent_id":1528041085,
     "wof:placetype":"locality",

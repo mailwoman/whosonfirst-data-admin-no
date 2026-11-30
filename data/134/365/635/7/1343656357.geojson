@@ -27,6 +27,12 @@
     "lbl:bbox":"5.28024,59.84188,5.32024,59.88188",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8162179206020: \"37e7e763-b48b-454f-9e9a-1a110c853994\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3206327
+        "gn:id":3206327,
+        "ovtr:id":"37e7e763-b48b-454f-9e9a-1a110c853994"
     },
     "wof:country":"NO",
     "wof:geomhash":"75853e3c64d82f037097c8fe157b10a5",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343656357,
-    "wof:lastmodified":1581018521,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koloyhamn",
     "wof:parent_id":1159297481,
     "wof:placetype":"locality",

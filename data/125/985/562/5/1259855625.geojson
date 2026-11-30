@@ -27,6 +27,12 @@
     "lbl:bbox":"8.63,59.48,8.67,59.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8695182971793: \"deee88ec-d51e-43e2-b847-11f17c107f4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -72,7 +78,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3143053
+        "gn:id":3143053,
+        "ovtr:id":"deee88ec-d51e-43e2-b847-11f17c107f4e"
     },
     "wof:country":"NO",
     "wof:geomhash":"9d906663c4b64444e6f26cda7eb5efc8",
@@ -86,7 +93,7 @@
         }
     ],
     "wof:id":1259855625,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Overland",
     "wof:parent_id":1159296965,
     "wof:placetype":"locality",

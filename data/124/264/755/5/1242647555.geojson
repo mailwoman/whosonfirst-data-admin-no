@@ -27,6 +27,12 @@
     "lbl:bbox":"5.41333,61.31333,5.45333,61.35333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8018127177854: \"a86473c9-4221-41e7-9860-9db892e5d768\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3146922
+        "gn:id":3146922,
+        "ovtr:id":"a86473c9-4221-41e7-9860-9db892e5d768"
     },
     "wof:country":"NO",
     "wof:geomhash":"26172b825a331cc4f470d2cdff40c632",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242647555,
-    "wof:lastmodified":1581018673,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loset",
     "wof:parent_id":1159297051,
     "wof:placetype":"locality",

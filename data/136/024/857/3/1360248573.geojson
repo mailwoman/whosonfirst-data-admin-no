@@ -27,6 +27,12 @@
     "lbl:bbox":"8.33212,59.62817,8.37212,59.66817",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011011513098: \"0e46ba64-bdb8-4a04-856d-3d2f71c115dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9537771
+        "gn:id":9537771,
+        "ovtr:id":"0e46ba64-bdb8-4a04-856d-3d2f71c115dc"
     },
     "wof:country":"NO",
     "wof:geomhash":"0a10fa83adaa48eaf9db4c70c0e3175d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360248573,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Skoregrendi",
     "wof:parent_id":1159296965,
     "wof:placetype":"locality",

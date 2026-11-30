@@ -28,6 +28,12 @@
     "lbl:bbox":"5.89667,61.04667,5.93667,61.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8096652630016: \"657f092d-6843-435d-8a21-bbefde9e17cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3131254
+        "gn:id":3131254,
+        "ovtr:id":"657f092d-6843-435d-8a21-bbefde9e17cb"
     },
     "wof:country":"NO",
     "wof:geomhash":"3452433ab42759e40235b8c3aee3837a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242760607,
-    "wof:lastmodified":1581018628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ystrebo",
     "wof:parent_id":1527971025,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"11.33,62.76333,11.37,62.80333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8161920427446: \"170e6941-c27d-47ed-91a2-c5ca081efa11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3131359
+        "gn:id":3131359,
+        "ovtr:id":"170e6941-c27d-47ed-91a2-c5ca081efa11"
     },
     "wof:country":"NO",
     "wof:geomhash":"20932300881bee034be7176eca0a979b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209078751,
-    "wof:lastmodified":1571392946,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vonngrova",
     "wof:parent_id":1159296983,
     "wof:placetype":"locality",

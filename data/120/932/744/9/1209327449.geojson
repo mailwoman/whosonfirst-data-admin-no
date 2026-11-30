@@ -28,6 +28,12 @@
     "lbl:bbox":"8.89667,58.83,8.93667,58.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8000915373741: \"4be7c15e-d67b-43a6-8116-7422435bfd59\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3132356,
+        "ovtr:id":"4be7c15e-d67b-43a6-8116-7422435bfd59",
         "wk:page":"Vest%C3%B8l"
     },
     "wof:country":"NO",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209327449,
-    "wof:lastmodified":1581019432,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vedstol",
     "wof:parent_id":1159296731,
     "wof:placetype":"locality",

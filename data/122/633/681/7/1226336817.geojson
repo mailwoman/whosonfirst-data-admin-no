@@ -27,6 +27,12 @@
     "lbl:bbox":"4.91694,60.66806,4.95694,60.70806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601360947028: \"ff7e5fef-1935-444d-924b-a7d776f67356\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3243292
+        "gn:id":3243292,
+        "ovtr:id":"ff7e5fef-1935-444d-924b-a7d776f67356"
     },
     "wof:country":"NO",
     "wof:geomhash":"0fcdaffc4c09c8cf7b01f17cd68db388",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226336817,
-    "wof:lastmodified":1581018708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kvaleim",
     "wof:parent_id":1527971033,
     "wof:placetype":"locality",

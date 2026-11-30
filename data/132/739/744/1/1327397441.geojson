@@ -27,6 +27,12 @@
     "lbl:bbox":"9.58,58.93,9.62,58.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8163013282602: \"a4a3308a-30c8-4a9c-a8ec-6dd129dcd1fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3149988
+        "gn:id":3149988,
+        "ovtr:id":"a4a3308a-30c8-4a9c-a8ec-6dd129dcd1fa"
     },
     "wof:country":"NO",
     "wof:geomhash":"c981180ca9eac85d4c141faaa21d455c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1327397441,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kjorstad",
     "wof:parent_id":1159296837,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"4.99667,61.33,5.03667,61.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8901457878934: \"58512a0a-9107-457c-8ec5-c4aa8f89da76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3155707
+        "gn:id":3155707,
+        "ovtr:id":"58512a0a-9107-457c-8ec5-c4aa8f89da76"
     },
     "wof:country":"NO",
     "wof:geomhash":"dbc7a9ea5009c10141113e3ae2bd0422",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1276746281,
-    "wof:lastmodified":1581020981,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gjerdvik",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

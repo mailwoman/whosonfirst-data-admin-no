@@ -27,6 +27,12 @@
     "lbl:bbox":"17.71983,68.75408,17.75983,68.79408",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8891849582382: \"2b2cf328-665a-4a65-afaa-6d3c21a505f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3141508
+        "gn:id":3141508,
+        "ovtr:id":"2b2cf328-665a-4a65-afaa-6d3c21a505f7"
     },
     "wof:country":"NO",
     "wof:geomhash":"90c7ffeb569383a0ab8ffc5b78b26db1",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242741157,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rokenes",
     "wof:parent_id":1159297603,
     "wof:placetype":"locality",

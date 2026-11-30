@@ -27,6 +27,12 @@
     "lbl:bbox":"6.28,59.36333,6.32,59.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8240838643441: \"5b36c674-379b-4b95-81ec-76c99c17ff9e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3153570
+        "gn:id":3153570,
+        "ovtr:id":"5b36c674-379b-4b95-81ec-76c99c17ff9e"
     },
     "wof:country":"NO",
     "wof:geomhash":"5aa03e2c6b876d0f20c90a6a2f1dc214",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293275823,
-    "wof:lastmodified":1571679460,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haugsland",
     "wof:parent_id":1159297509,
     "wof:placetype":"locality",

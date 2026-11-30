@@ -28,6 +28,12 @@
     "lbl:bbox":"13.98,68.18,14.02,68.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8815042405948: \"9c99b56b-e3b9-4138-b8ea-c45bbbeb3a1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3138422
+        "gn:id":3138422,
+        "ovtr:id":"9c99b56b-e3b9-4138-b8ea-c45bbbeb3a1f"
     },
     "wof:country":"NO",
     "wof:geomhash":"5c575a7b129779ab949fb1ba178493c8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259767797,
-    "wof:lastmodified":1571679354,
+    "wof:lastmodified":1796066469,
     "wof:name":"Skukkelvik",
     "wof:parent_id":1159297039,
     "wof:placetype":"locality",

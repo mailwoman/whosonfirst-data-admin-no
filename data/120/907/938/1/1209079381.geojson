@@ -29,6 +29,12 @@
     "lbl:bbox":"6.44168,61.81833,6.48168,61.85833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8590908116098: \"441b54ac-a310-4e84-9041-9d0ea54e837f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3137909
+        "gn:id":3137909,
+        "ovtr:id":"441b54ac-a310-4e84-9041-9d0ea54e837f"
     },
     "wof:country":"NO",
     "wof:geomhash":"d69ab07379cf97465f875d7f003eb369",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209079381,
-    "wof:lastmodified":1581018702,
+    "wof:lastmodified":1796066469,
     "wof:name":"Solvberg",
     "wof:parent_id":1159296967,
     "wof:placetype":"locality",

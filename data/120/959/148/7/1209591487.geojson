@@ -27,6 +27,12 @@
     "lbl:bbox":"18.04667,69.11333,18.08667,69.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8131029184516: \"bfe20b99-67ac-480e-837f-c5acfe6952f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3162168
+        "gn:id":3162168,
+        "ovtr:id":"bfe20b99-67ac-480e-837f-c5acfe6952f8"
     },
     "wof:country":"NO",
     "wof:geomhash":"c9fa2efd897b49036650a30691bafdc2",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209591487,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakkejord",
     "wof:parent_id":1159297055,
     "wof:placetype":"locality",

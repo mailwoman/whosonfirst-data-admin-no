@@ -28,6 +28,12 @@
     "lbl:bbox":"12.56333,60.43,12.60333,60.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8460430504261: \"71c14888-525c-4973-b985-9536983d4283\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3148042
+        "gn:id":3148042,
+        "ovtr:id":"71c14888-525c-4973-b985-9536983d4283"
     },
     "wof:country":"NO",
     "wof:geomhash":"367b48c6f3822913fbe65d4046f96bd8",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310693883,
-    "wof:lastmodified":1581018880,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lauvhaugen",
     "wof:parent_id":1159297575,
     "wof:placetype":"locality",

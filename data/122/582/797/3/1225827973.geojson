@@ -27,6 +27,12 @@
     "lbl:bbox":"5.11333,60.86333,5.15333,60.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8072906967038: \"20b3137b-57c7-438a-986c-ff03bc49b0e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3151513
+        "gn:id":3151513,
+        "ovtr:id":"20b3137b-57c7-438a-986c-ff03bc49b0e7"
     },
     "wof:country":"NO",
     "wof:geomhash":"d043527de96c0e8774032b2cfd2bfade",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1225827973,
-    "wof:lastmodified":1581020921,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoyvik",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

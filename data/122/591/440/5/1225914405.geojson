@@ -27,6 +27,12 @@
     "lbl:bbox":"5.21333,60.94667,5.25333,60.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8976275090279: \"da9797fc-ef17-40fa-b21b-e5f6d602d5d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3143506
+        "gn:id":3143506,
+        "ovtr:id":"da9797fc-ef17-40fa-b21b-e5f6d602d5d2"
     },
     "wof:country":"NO",
     "wof:geomhash":"9ea928722210b14799f64da9a8ea7561",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1225914405,
-    "wof:lastmodified":1581021003,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oppdalsoyra",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

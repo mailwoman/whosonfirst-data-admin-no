@@ -27,6 +27,12 @@
     "lbl:bbox":"11.13399,62.38437,11.17399,62.42437",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8156291514418: \"02d39bc8-3470-4711-97d3-9f95cd434820\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9536084
+        "gn:id":9536084,
+        "ovtr:id":"02d39bc8-3470-4711-97d3-9f95cd434820"
     },
     "wof:country":"NO",
     "wof:geomhash":"44305a0575d721e1143c173642adb198",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344254573,
-    "wof:lastmodified":1581018869,
+    "wof:lastmodified":1796066469,
     "wof:name":"Knappasvollan",
     "wof:parent_id":1159297297,
     "wof:placetype":"locality",

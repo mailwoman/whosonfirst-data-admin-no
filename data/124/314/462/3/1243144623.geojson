@@ -27,6 +27,12 @@
     "lbl:bbox":"8.36333,63.66333,8.40333,63.70333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8258966047057: \"05a01e92-585b-4b08-9ec2-500f2347f5d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3159651
+        "gn:id":3159651,
+        "ovtr:id":"05a01e92-585b-4b08-9ec2-500f2347f5d3"
     },
     "wof:country":"NO",
     "wof:geomhash":"20b37896ea14b316f8a8240794a9da9b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243144623,
-    "wof:lastmodified":1571392982,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bustvik",
     "wof:parent_id":1159297521,
     "wof:placetype":"locality",

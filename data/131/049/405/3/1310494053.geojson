@@ -27,6 +27,12 @@
     "lbl:bbox":"11.89667,60.49667,11.93667,60.53667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8155213506640: \"e85b316b-fd52-4001-bcdd-3970f60556cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3139524
+        "gn:id":3139524,
+        "ovtr:id":"e85b316b-fd52-4001-bcdd-3970f60556cb"
     },
     "wof:country":"NO",
     "wof:geomhash":"02531ed889ff56bdac094350b1a2fc2c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1310494053,
-    "wof:lastmodified":1581018870,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sjorbotn",
     "wof:parent_id":1159297037,
     "wof:placetype":"locality",

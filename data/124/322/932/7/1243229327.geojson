@@ -27,6 +27,12 @@
     "lbl:bbox":"7.48962,58.26723,7.52962,58.30723",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8846815626155: \"622715cb-4f56-4abe-8719-8314ea7dfe35\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3142829
+        "gn:id":3142829,
+        "ovtr:id":"622715cb-4f56-4abe-8719-8314ea7dfe35"
     },
     "wof:country":"NO",
     "wof:geomhash":"3e4ccf8a9a8265a10e3f4618feb85e0f",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243229327,
-    "wof:lastmodified":1581019457,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oygarden",
     "wof:parent_id":1527971065,
     "wof:placetype":"locality",

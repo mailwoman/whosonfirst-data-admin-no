@@ -18,6 +18,12 @@
     "lbl:longitude":8.53333,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8772050302904: \"2c7a8389-5815-4883-9d76-81c227f44e22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:concordances":{
         "gn:id":3148617,
         "gp:id":861026,
+        "ovtr:id":"2c7a8389-5815-4883-9d76-81c227f44e22",
         "qs_pg:id":1204805
     },
     "wof:country":"NO",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1125879805,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyrkjebygdi",
     "wof:parent_id":1159297341,
     "wof:placetype":"locality",

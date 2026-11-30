@@ -27,6 +27,12 @@
     "lbl:bbox":"5.07018,59.41793,5.11018,59.45793",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8249622133545: \"2a8e1b46-6a60-447c-86b6-5418aa4be16c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3141130
+        "gn:id":3141130,
+        "ovtr:id":"2a8e1b46-6a60-447c-86b6-5418aa4be16c"
     },
     "wof:country":"NO",
     "wof:geomhash":"bf7af19ceb43475610254e244486c615",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1360068821,
-    "wof:lastmodified":1571679438,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rovaer",
     "wof:parent_id":1159296709,
     "wof:placetype":"locality",

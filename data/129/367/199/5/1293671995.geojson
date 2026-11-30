@@ -27,6 +27,12 @@
     "lbl:bbox":"6.43,61.61333,6.47,61.65333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516606578465: \"44995af9-46c8-400e-913f-8532f1cb2338\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3156803
+        "gn:id":3156803,
+        "ovtr:id":"44995af9-46c8-400e-913f-8532f1cb2338"
     },
     "wof:country":"NO",
     "wof:geomhash":"e207ff9a77888e5421441bb0ada93d9d",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1293671995,
-    "wof:lastmodified":1581018689,
+    "wof:lastmodified":1796066469,
     "wof:name":"Forde",
     "wof:parent_id":1527971023,
     "wof:placetype":"locality",

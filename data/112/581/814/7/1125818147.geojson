@@ -18,6 +18,12 @@
     "lbl:longitude":12.46667,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8037413737005: \"044fd951-d16b-4f3d-87cb-9cb25febf8ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -73,6 +79,7 @@
     "wof:concordances":{
         "gn:id":3137344,
         "gp:id":864270,
+        "ovtr:id":"044fd951-d16b-4f3d-87cb-9cb25febf8ca",
         "qs_pg:id":1167504
     },
     "wof:country":"NO",
@@ -88,7 +95,7 @@
         }
     ],
     "wof:id":1125818147,
-    "wof:lastmodified":1571679214,
+    "wof:lastmodified":1796066469,
     "wof:name":"S\u00f8vik",
     "wof:parent_id":1159297007,
     "wof:placetype":"locality",

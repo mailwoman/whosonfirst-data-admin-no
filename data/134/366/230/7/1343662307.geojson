@@ -27,6 +27,12 @@
     "lbl:bbox":"9.61333,60.14667,9.65333,60.18667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8160039041370: \"a5cc1e22-d194-4e27-88c3-85cdae8367b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3161408
+        "gn:id":3161408,
+        "ovtr:id":"a5cc1e22-d194-4e27-88c3-85cdae8367b0"
     },
     "wof:country":"NO",
     "wof:geomhash":"2aae0365ada250c383e8a82b48891c21",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343662307,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bjore",
     "wof:parent_id":1159297069,
     "wof:placetype":"locality",

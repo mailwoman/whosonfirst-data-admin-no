@@ -27,6 +27,12 @@
     "lbl:bbox":"10.02427,61.1255,10.06427,61.1655",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860710217313: \"bddd1865-9b56-46ce-bd1c-9e27a26ef874\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9535854
+        "gn:id":9535854,
+        "ovtr:id":"bddd1865-9b56-46ce-bd1c-9e27a26ef874"
     },
     "wof:country":"NO",
     "wof:geomhash":"0347e8e5459ca46339bed4eba95dfb68",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226523559,
-    "wof:lastmodified":1581018951,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nysaetra",
     "wof:parent_id":1159297375,
     "wof:placetype":"locality",

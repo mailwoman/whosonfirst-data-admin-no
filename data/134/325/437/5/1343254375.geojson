@@ -27,6 +27,12 @@
     "lbl:bbox":"11.8525,60.68846,11.8925,60.72846",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8385159690824: \"6878e050-de6b-4eeb-a07b-d1fb4526489f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3135862
+        "gn:id":3135862,
+        "ovtr:id":"6878e050-de6b-4eeb-a07b-d1fb4526489f"
     },
     "wof:country":"NO",
     "wof:geomhash":"cdd906df08eb53bacb88e42ce2790333",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343254375,
-    "wof:lastmodified":1581018999,
+    "wof:lastmodified":1796066469,
     "wof:name":"Straete",
     "wof:parent_id":1159297171,
     "wof:placetype":"locality",

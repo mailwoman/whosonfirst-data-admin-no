@@ -27,6 +27,12 @@
     "lbl:bbox":"6.29667,59.21333,6.33667,59.25333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8459311816301: \"1e46772c-80f2-4e6a-8b97-f99f2d233394\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3160266
+        "gn:id":3160266,
+        "ovtr:id":"1e46772c-80f2-4e6a-8b97-f99f2d233394"
     },
     "wof:country":"NO",
     "wof:geomhash":"17cc055dcec36b87da11b893fe2df77a",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209298015,
-    "wof:lastmodified":1571679486,
+    "wof:lastmodified":1796066469,
     "wof:name":"Breidland",
     "wof:parent_id":1159296961,
     "wof:placetype":"locality",

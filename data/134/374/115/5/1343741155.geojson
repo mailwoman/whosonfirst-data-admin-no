@@ -28,6 +28,12 @@
     "lbl:bbox":"5.7392,59.0183,5.7792,59.0583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8295657312518: \"992d52f2-6818-4091-8941-a8e14c373c6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3163182
+        "gn:id":3163182,
+        "ovtr:id":"992d52f2-6818-4091-8941-a8e14c373c6f"
     },
     "wof:country":"NO",
     "wof:geomhash":"8300a5116044c5ae81cfa24b418111cb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343741155,
-    "wof:lastmodified":1581021966,
+    "wof:lastmodified":1796066469,
     "wof:name":"Austre Amoy",
     "wof:parent_id":1527971137,
     "wof:placetype":"locality",

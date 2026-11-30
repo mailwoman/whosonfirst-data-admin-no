@@ -27,6 +27,12 @@
     "lbl:bbox":"11.41333,59.73,11.45333,59.77",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8266478256901: \"1379b7c6-8b97-40e2-909b-d7b61ed2042c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3143220
+        "gn:id":3143220,
+        "ovtr:id":"1379b7c6-8b97-40e2-909b-d7b61ed2042c"
     },
     "wof:country":"NO",
     "wof:geomhash":"4622bd108f0ca5c1b9642d484501c0a5",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276999193,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ostby",
     "wof:parent_id":1528041085,
     "wof:placetype":"locality",

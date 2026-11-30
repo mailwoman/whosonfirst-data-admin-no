@@ -27,6 +27,12 @@
     "lbl:bbox":"7.21333,58.38,7.25333,58.42",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8859943692512: \"dba8233c-c6a4-4f3b-9024-bdb55f2e0dc0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3161454
+        "gn:id":3161454,
+        "ovtr:id":"dba8233c-c6a4-4f3b-9024-bdb55f2e0dc0"
     },
     "wof:country":"NO",
     "wof:geomhash":"e3b310263bbb7d016b5a6a5ac11e131e",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1259646101,
-    "wof:lastmodified":1581019471,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bjerom",
     "wof:parent_id":1159297205,
     "wof:placetype":"locality",

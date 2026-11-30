@@ -28,6 +28,12 @@
     "lbl:bbox":"9.51333,59.13,9.55333,59.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8468924446463: \"71ba62d9-6c5d-4096-8f63-a70a8a75d479\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3137398
+        "gn:id":3137398,
+        "ovtr:id":"71ba62d9-6c5d-4096-8f63-a70a8a75d479"
     },
     "wof:country":"NO",
     "wof:geomhash":"a0c800fc7bced1524c77251a10b8587c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327305489,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sortveit",
     "wof:parent_id":1159297035,
     "wof:placetype":"locality",

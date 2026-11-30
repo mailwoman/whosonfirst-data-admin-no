@@ -27,6 +27,12 @@
     "lbl:bbox":"10.20293,61.07684,10.24293,61.11684",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8215915185883: \"5fb5439d-2b47-4563-9b98-92631486a966\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9537292
+        "gn:id":9537292,
+        "ovtr:id":"5fb5439d-2b47-4563-9b98-92631486a966"
     },
     "wof:country":"NO",
     "wof:geomhash":"e6fe97db10a50def3e25b230b81dc900",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327321921,
-    "wof:lastmodified":1581018950,
+    "wof:lastmodified":1796066469,
     "wof:name":"Svesetra",
     "wof:parent_id":1159297519,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"18.51979,69.75727,18.55979,69.79727",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8331916094714: \"20580da1-8ba2-4aa7-b5ff-2a6b50ddb092\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3154764
+        "gn:id":3154764,
+        "ovtr:id":"20580da1-8ba2-4aa7-b5ff-2a6b50ddb092"
     },
     "wof:country":"NO",
     "wof:geomhash":"6f36fdca77dd671b7b54a6af6429e2bc",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1310381285,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grotfjord",
     "wof:parent_id":1159297187,
     "wof:placetype":"locality",

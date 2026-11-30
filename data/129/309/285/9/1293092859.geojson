@@ -27,6 +27,12 @@
     "lbl:bbox":"5.19667,59.83,5.23667,59.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8169502363427: \"bea13403-feba-46d9-baba-61fa4b8b73ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3155591
+        "gn:id":3155591,
+        "ovtr:id":"bea13403-feba-46d9-baba-61fa4b8b73ed"
     },
     "wof:country":"NO",
     "wof:geomhash":"f0068e19b64e62998995f8d70263dbcc",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1293092859,
-    "wof:lastmodified":1581020670,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gjosaeter",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

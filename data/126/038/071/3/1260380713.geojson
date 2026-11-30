@@ -27,6 +27,12 @@
     "lbl:bbox":"13.08147,66.48224,13.12147,66.52224",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8290512662251: \"de842ac6-e446-48ea-a8ab-95ab3335c54c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9536931
+        "gn:id":9536931,
+        "ovtr:id":"de842ac6-e446-48ea-a8ab-95ab3335c54c"
     },
     "wof:country":"NO",
     "wof:geomhash":"74b7ab26b371da2b69769f7a972baf64",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260380713,
-    "wof:lastmodified":1571679353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kongsvik ovre",
     "wof:parent_id":1159297347,
     "wof:placetype":"locality",

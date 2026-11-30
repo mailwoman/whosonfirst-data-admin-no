@@ -27,6 +27,12 @@
     "lbl:bbox":"12.04935,60.64158,12.08935,60.68158",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015428342095: \"07bc58a2-3f42-45fb-ad3a-9b343931cea1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3137648
+        "gn:id":3137648,
+        "ovtr:id":"07bc58a2-3f42-45fb-ad3a-9b343931cea1"
     },
     "wof:country":"NO",
     "wof:geomhash":"def88f7978994a8cb754c88b40a8e048",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1326852699,
-    "wof:lastmodified":1581018986,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sonsterud",
     "wof:parent_id":1159297037,
     "wof:placetype":"locality",

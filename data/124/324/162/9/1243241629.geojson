@@ -28,6 +28,12 @@
     "lbl:bbox":"8.91333,61.11333,8.95333,61.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8714898806966: \"434fc13e-e899-4eb5-bf25-5819082f8855\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3147060
+        "gn:id":3147060,
+        "ovtr:id":"434fc13e-e899-4eb5-bf25-5819082f8855"
     },
     "wof:country":"NO",
     "wof:geomhash":"86896bca254899eae0b0a83abb9a2945",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243241629,
-    "wof:lastmodified":1581019007,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loken",
     "wof:parent_id":1159297129,
     "wof:placetype":"locality",

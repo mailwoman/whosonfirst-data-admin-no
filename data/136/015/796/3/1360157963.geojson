@@ -27,6 +27,12 @@
     "lbl:bbox":"5.13,61.48,5.17,61.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8170452579971: \"765c7362-4c09-43cf-a02f-21d8d59139c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -34,7 +40,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3135293
+        "gn:id":3135293,
+        "ovtr:id":"765c7362-4c09-43cf-a02f-21d8d59139c0"
     },
     "wof:country":"NO",
     "wof:geomhash":"1c9f072ac1ac2b99a2e95439229d29b6",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1360157963,
-    "wof:lastmodified":1581020968,
+    "wof:lastmodified":1796066469,
     "wof:name":"Svanoy",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

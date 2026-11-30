@@ -27,6 +27,12 @@
     "lbl:bbox":"10.17257,60.03713,10.21257,60.07713",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408664816352: \"f9c36721-919d-4fda-b072-c5f23f6553de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3160710
+        "gn:id":3160710,
+        "ovtr:id":"f9c36721-919d-4fda-b072-c5f23f6553de"
     },
     "wof:country":"NO",
     "wof:geomhash":"24559de8f927531a43c3b99a203de33d",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209215039,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bonsnes",
     "wof:parent_id":1159296811,
     "wof:placetype":"locality",

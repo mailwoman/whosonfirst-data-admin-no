@@ -28,6 +28,12 @@
     "lbl:bbox":"4.88139,60.74306,4.92139,60.78306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8038142112111: \"5865407e-eabe-4246-b52d-9830d794b254\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3161632
+        "gn:id":3161632,
+        "ovtr:id":"5865407e-eabe-4246-b52d-9830d794b254"
     },
     "wof:country":"NO",
     "wof:geomhash":"34eee21cc99858acd71de15b7a9eecba",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276331145,
-    "wof:lastmodified":1581018696,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bergsviki",
     "wof:parent_id":1527971029,
     "wof:placetype":"locality",

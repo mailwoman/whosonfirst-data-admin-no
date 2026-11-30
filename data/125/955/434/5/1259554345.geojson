@@ -28,6 +28,12 @@
     "lbl:bbox":"6.18,58.53,6.22,58.57",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8827328904245: \"e9185ecc-10a5-475a-aec3-cf77edcb9e3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3143352
+        "gn:id":3143352,
+        "ovtr:id":"e9185ecc-10a5-475a-aec3-cf77edcb9e3b"
     },
     "wof:country":"NO",
     "wof:geomhash":"4057a840f9ae294081e71d3c5bd736bb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259554345,
-    "wof:lastmodified":1571679477,
+    "wof:lastmodified":1796066469,
     "wof:name":"Orrestad",
     "wof:parent_id":1159297629,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"5.13139,60.74917,5.17139,60.78917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8211377511471: \"8d1d27b0-8888-4a50-8645-dd36d9f6c669\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3135416
+        "gn:id":3135416,
+        "ovtr:id":"8d1d27b0-8888-4a50-8645-dd36d9f6c669"
     },
     "wof:country":"NO",
     "wof:geomhash":"5471e73c29f5106da6dc0c91463e28df",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226436799,
-    "wof:lastmodified":1581018712,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sundsbo",
     "wof:parent_id":1527971033,
     "wof:placetype":"locality",

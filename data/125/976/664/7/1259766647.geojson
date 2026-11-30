@@ -27,6 +27,12 @@
     "lbl:bbox":"5.68,59.46333,5.72,59.50333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8030352895976: \"61223c6d-ff7d-4194-a8b3-a10643f0afdf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -138,7 +144,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3156457
+        "gn:id":3156457,
+        "ovtr:id":"61223c6d-ff7d-4194-a8b3-a10643f0afdf"
     },
     "wof:country":"NO",
     "wof:geomhash":"8f8f345c4f273b63f53435664e32c715",
@@ -152,7 +159,7 @@
         }
     ],
     "wof:id":1259766647,
-    "wof:lastmodified":1571679468,
+    "wof:lastmodified":1796066469,
     "wof:name":"Froland",
     "wof:parent_id":1159296919,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"10.49139,59.70361,10.53139,59.74361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8283246495181: \"bb0ad465-0352-4c56-a91e-3e6a849b0857\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3258792
+        "gn:id":3258792,
+        "ovtr:id":"bb0ad465-0352-4c56-a91e-3e6a849b0857"
     },
     "wof:country":"NO",
     "wof:geomhash":"37bd99a6ad2449878e7c00e7c0ea7c70",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1310406353,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hovik",
     "wof:parent_id":1527971021,
     "wof:placetype":"locality",

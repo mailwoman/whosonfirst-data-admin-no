@@ -27,6 +27,12 @@
     "lbl:bbox":"7.65881,58.26834,7.69881,58.30834",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8989367195512: \"80e840de-48c8-4f9c-b860-119e1e550016\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9537806
+        "gn:id":9537806,
+        "ovtr:id":"80e840de-48c8-4f9c-b860-119e1e550016"
     },
     "wof:country":"NO",
     "wof:geomhash":"0ff28972467a511156de8e637b2b90fb",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209377489,
-    "wof:lastmodified":1581019435,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oveland",
     "wof:parent_id":1527971063,
     "wof:placetype":"locality",

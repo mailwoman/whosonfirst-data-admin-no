@@ -27,6 +27,12 @@
     "lbl:bbox":"5.78,61.88,5.82,61.92",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271199555761: \"7e762362-a838-46a4-972b-da730b691ab4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3137470
+        "gn:id":3137470,
+        "ovtr:id":"7e762362-a838-46a4-972b-da730b691ab4"
     },
     "wof:country":"NO",
     "wof:geomhash":"3a2653bc9b118501c065bc18735bec6b",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1327304215,
-    "wof:lastmodified":1581020984,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sorland",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

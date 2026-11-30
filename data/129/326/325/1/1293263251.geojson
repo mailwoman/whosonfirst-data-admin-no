@@ -27,6 +27,12 @@
     "lbl:bbox":"6.56333,58.36333,6.60333,58.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8941765424192: \"2f85ec53-2ffc-405c-8739-5bc4eaf2dd04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3153071
+        "gn:id":3153071,
+        "ovtr:id":"2f85ec53-2ffc-405c-8739-5bc4eaf2dd04"
     },
     "wof:country":"NO",
     "wof:geomhash":"442273185db316727d9b9bea9ff591d5",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293263251,
-    "wof:lastmodified":1571679461,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hellesmork",
     "wof:parent_id":1159297063,
     "wof:placetype":"locality",

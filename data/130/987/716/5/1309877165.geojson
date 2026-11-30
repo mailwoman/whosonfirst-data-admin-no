@@ -27,6 +27,12 @@
     "lbl:bbox":"9.3077,59.388,9.3477,59.428",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8801381320736: \"b3d25795-00b5-4f47-bb35-a6d780643eca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9536887
+        "gn:id":9536887,
+        "ovtr:id":"b3d25795-00b5-4f47-bb35-a6d780643eca"
     },
     "wof:country":"NO",
     "wof:geomhash":"a438760340b3d78ab459d7e8e174ed0d",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309877165,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lavell",
     "wof:parent_id":1527971069,
     "wof:placetype":"locality",

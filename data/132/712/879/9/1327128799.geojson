@@ -27,6 +27,12 @@
     "lbl:bbox":"15.01701,67.94169,15.05701,67.98169",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8637164220453: \"ab5ef64e-2655-42dd-b7a4-f490525d3729\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3160900
+        "gn:id":3160900,
+        "ovtr:id":"ab5ef64e-2655-42dd-b7a4-f490525d3729"
     },
     "wof:country":"NO",
     "wof:geomhash":"2cf54fb06d71a6a9d5b429a9b7ec0731",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1327128799,
-    "wof:lastmodified":1636494762,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bo",
     "wof:parent_id":1159297343,
     "wof:placetype":"locality",

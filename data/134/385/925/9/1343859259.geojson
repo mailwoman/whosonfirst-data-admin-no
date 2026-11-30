@@ -27,6 +27,12 @@
     "lbl:bbox":"8.48,60.29667,8.52,60.33667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620875831346: \"4b44c30b-de52-473b-af7c-760bf00e5a6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3144171
+        "gn:id":3144171,
+        "ovtr:id":"4b44c30b-de52-473b-af7c-760bf00e5a6b"
     },
     "wof:country":"NO",
     "wof:geomhash":"b391c66e591e388f2a81d0b3ab93cc0d",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343859259,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nordstebo",
     "wof:parent_id":1159297507,
     "wof:placetype":"locality",

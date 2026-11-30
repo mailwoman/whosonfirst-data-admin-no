@@ -27,6 +27,12 @@
     "lbl:bbox":"9.44667,61.68,9.48667,61.72",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8037582806868: \"7bb0874e-ad54-4766-a039-a7113011ac19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3161562
+        "gn:id":3161562,
+        "ovtr:id":"7bb0874e-ad54-4766-a039-a7113011ac19"
     },
     "wof:country":"NO",
     "wof:geomhash":"76560cec04eb8a43c9e68f4dde9ba82c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276418755,
-    "wof:lastmodified":1581018881,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bilbon",
     "wof:parent_id":1159297291,
     "wof:placetype":"locality",

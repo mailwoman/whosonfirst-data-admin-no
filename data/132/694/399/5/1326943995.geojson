@@ -27,6 +27,12 @@
     "lbl:bbox":"11.32536,60.11103,11.36536,60.15103",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8135717784245: \"1f518db8-849b-4622-a36b-eed2c988314f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -90,7 +96,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6545368
+        "gn:id":6545368,
+        "ovtr:id":"1f518db8-849b-4622-a36b-eed2c988314f"
     },
     "wof:country":"NO",
     "wof:geomhash":"fd61006fed2115a4df698977d3869032",
@@ -104,7 +111,7 @@
         }
     ],
     "wof:id":1326943995,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rod",
     "wof:parent_id":1159297349,
     "wof:placetype":"locality",

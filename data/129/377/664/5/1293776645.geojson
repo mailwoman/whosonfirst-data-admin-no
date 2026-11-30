@@ -27,6 +27,12 @@
     "lbl:bbox":"11.72005,60.58192,11.76005,60.62192",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483285698914: \"38e363f8-20fe-46ba-a6b4-c647b736d9eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9535721
+        "gn:id":9535721,
+        "ovtr:id":"38e363f8-20fe-46ba-a6b4-c647b736d9eb"
     },
     "wof:country":"NO",
     "wof:geomhash":"f53f1bddca1974acef513712be2c37fc",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293776645,
-    "wof:lastmodified":1581018868,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tornebysaetra",
     "wof:parent_id":1159297171,
     "wof:placetype":"locality",

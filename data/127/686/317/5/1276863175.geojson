@@ -27,6 +27,12 @@
     "lbl:bbox":"5.19667,60.84667,5.23667,60.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8885517627142: \"812958c4-7ac4-4dd1-9e00-939801ee01cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3156412
+        "gn:id":3156412,
+        "ovtr:id":"812958c4-7ac4-4dd1-9e00-939801ee01cf"
     },
     "wof:country":"NO",
     "wof:geomhash":"b54fdf477a65871d99cce17d2fcd0a75",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276863175,
-    "wof:lastmodified":1581018636,
+    "wof:lastmodified":1796066469,
     "wof:name":"Froyset",
     "wof:parent_id":1159297135,
     "wof:placetype":"locality",

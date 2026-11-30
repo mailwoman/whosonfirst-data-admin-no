@@ -27,6 +27,12 @@
     "lbl:bbox":"18.44667,69.16333,18.48667,69.20333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8992843329138: \"a4cd63ad-c6d7-45b4-b4b4-7dab53a3a612\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3145538
+        "gn:id":3145538,
+        "ovtr:id":"a4cd63ad-c6d7-45b4-b4b4-7dab53a3a612"
     },
     "wof:country":"NO",
     "wof:geomhash":"8eaaa9b4d0a346e038fd119afe5d4d2c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242840561,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Molnarhaug",
     "wof:parent_id":1159296775,
     "wof:placetype":"locality",

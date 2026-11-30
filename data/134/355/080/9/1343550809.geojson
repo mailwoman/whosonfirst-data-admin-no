@@ -28,6 +28,12 @@
     "lbl:bbox":"14.31333,68.28,14.35333,68.32",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8549853215341: \"d68108a4-70b9-469a-9b1e-6feac4202506\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3155170
+        "gn:id":3155170,
+        "ovtr:id":"d68108a4-70b9-469a-9b1e-6feac4202506"
     },
     "wof:country":"NO",
     "wof:geomhash":"7e120cd1eabc80e0a389f75816c3698d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343550809,
-    "wof:lastmodified":1571679318,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gravarmarka",
     "wof:parent_id":1159296883,
     "wof:placetype":"locality",

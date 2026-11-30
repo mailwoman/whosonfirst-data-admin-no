@@ -27,6 +27,12 @@
     "lbl:bbox":"7.06131,58.1382,7.10131,58.1782",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8305709984325: \"5d051370-4801-48ea-9219-26833bc84dd2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3159985
+        "gn:id":3159985,
+        "ovtr:id":"5d051370-4801-48ea-9219-26833bc84dd2"
     },
     "wof:country":"NO",
     "wof:geomhash":"03767de7327af05a16f1c101cdb44ce9",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276727717,
-    "wof:lastmodified":1581019412,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ostre Bringsjord",
     "wof:parent_id":1527971061,
     "wof:placetype":"locality",

@@ -12,6 +12,13 @@
     "iso:country":"NO",
     "lbl:latitude":59.7452,
     "lbl:longitude":10.172831,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3159016: \"Drammen\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3159016"
+        }
+    ],
     "mps:latitude":59.7452,
     "mps:longitude":10.172831,
     "mz:hierarchy_label":1,
@@ -35,6 +42,9 @@
     "wof:capital_of":[
         1527947269
     ],
+    "wof:concordances":{
+        "gn:id":3159016
+    },
     "wof:country":"NO",
     "wof:created":1570830018,
     "wof:geomhash":"f67d1339e026d4a17b9ac327765ce0c0",
@@ -48,7 +58,7 @@
         }
     ],
     "wof:id":1495123973,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Drammen",
     "wof:parent_id":1527971109,
     "wof:placetype":"locality",

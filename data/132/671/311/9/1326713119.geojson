@@ -27,6 +27,12 @@
     "lbl:bbox":"5.34667,61.33,5.38667,61.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8304776126739: \"d7d77072-8864-48ec-817c-c02fcf3d7e9a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3160575
+        "gn:id":3160575,
+        "ovtr:id":"d7d77072-8864-48ec-817c-c02fcf3d7e9a"
     },
     "wof:country":"NO",
     "wof:geomhash":"49cde9a8037029bcf01f4414bf54bd33",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1326713119,
-    "wof:lastmodified":1581018690,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bortheim",
     "wof:parent_id":1159297051,
     "wof:placetype":"locality",

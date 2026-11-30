@@ -27,6 +27,12 @@
     "lbl:bbox":"18.71333,69.01333,18.75333,69.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8599417264527: \"56023be2-68ca-4818-978c-8751378e5e90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3154738
+        "gn:id":3154738,
+        "ovtr:id":"56023be2-68ca-4818-978c-8751378e5e90"
     },
     "wof:country":"NO",
     "wof:geomhash":"263f92bfc6251ff4419888f8c6a2bed3",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1309972281,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grotte",
     "wof:parent_id":1159296775,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"11.71333,62.66333,11.75333,62.70333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8109132473121: \"8443a63f-f603-490f-bd41-b660572b2a46\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3149655
+        "gn:id":3149655,
+        "ovtr:id":"8443a63f-f603-490f-bd41-b660572b2a46"
     },
     "wof:country":"NO",
     "wof:geomhash":"a4b2fa4662b36909973053076f9eb9a3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293261933,
-    "wof:lastmodified":1571392988,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kokvollen",
     "wof:parent_id":1159297133,
     "wof:placetype":"locality",

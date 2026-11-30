@@ -27,6 +27,12 @@
     "lbl:bbox":"7.31333,58.34667,7.35333,58.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8966058518428: \"71a00c6d-1d13-481d-b971-4402d039dc77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -60,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3151539
+        "gn:id":3151539,
+        "ovtr:id":"71a00c6d-1d13-481d-b971-4402d039dc77"
     },
     "wof:country":"NO",
     "wof:geomhash":"354588ca6d2116bf1faca321f5e1a257",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1226712495,
-    "wof:lastmodified":1581019497,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoyland",
     "wof:parent_id":1527971061,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"9.81333,59.78,9.85333,59.82",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8733109064775: \"56ab094f-ca8a-41ee-b741-8ab5c2ab5ad3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3136913
+        "gn:id":3136913,
+        "ovtr:id":"56ab094f-ca8a-41ee-b741-8ab5c2ab5ad3"
     },
     "wof:country":"NO",
     "wof:geomhash":"cf689b9b5f7a489a837e22841159974e",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1310012093,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Steinset",
     "wof:parent_id":1159297345,
     "wof:placetype":"locality",

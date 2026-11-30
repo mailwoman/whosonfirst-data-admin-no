@@ -27,6 +27,12 @@
     "lbl:bbox":"8.81333,62.96333,8.85333,63.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8464500996942: \"a0f2c916-43d1-4dbb-bed6-7320ff1cb1a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3151902
+        "gn:id":3151902,
+        "ovtr:id":"a0f2c916-43d1-4dbb-bed6-7320ff1cb1a1"
     },
     "wof:country":"NO",
     "wof:geomhash":"d0ec8c390f18c9735bcdc8b771bc7100",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226030459,
-    "wof:lastmodified":1571392204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Honstad",
     "wof:parent_id":1159297613,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":5.4,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8954450561441: \"668742ea-61aa-4cd8-94e2-80a40c49c62b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:concordances":{
         "gn:id":3137472,
         "gp:id":864260,
+        "ovtr:id":"668742ea-61aa-4cd8-94e2-80a40c49c62b",
         "qs_pg:id":964689
     },
     "wof:country":"NO",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1126035165,
-    "wof:lastmodified":1581020752,
+    "wof:lastmodified":1796066469,
     "wof:name":"S\u00f8rvingo",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

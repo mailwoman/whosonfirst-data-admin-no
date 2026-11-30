@@ -28,6 +28,12 @@
     "lbl:bbox":"8.76333,63.76333,8.80333,63.80333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8543006359464: \"7eac8803-29d3-41d0-8b1d-387a8e044362\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3135706
+        "gn:id":3135706,
+        "ovtr:id":"7eac8803-29d3-41d0-8b1d-387a8e044362"
     },
     "wof:country":"NO",
     "wof:geomhash":"84f9c62eadfa2b15f76eee152fed5309",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226114799,
-    "wof:lastmodified":1571392970,
+    "wof:lastmodified":1796066469,
     "wof:name":"Straumoy",
     "wof:parent_id":1159297521,
     "wof:placetype":"locality",

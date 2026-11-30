@@ -27,6 +27,12 @@
     "lbl:bbox":"18.84667,69.24667,18.88667,69.28667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8719071722683: \"1e08457c-4d08-4dff-8c52-82d5171b3560\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3161331
+        "gn:id":3161331,
+        "ovtr:id":"1e08457c-4d08-4dff-8c52-82d5171b3560"
     },
     "wof:country":"NO",
     "wof:geomhash":"e4c4b08645225db17010718260317298",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209478411,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bjorkli",
     "wof:parent_id":1159296799,
     "wof:placetype":"locality",

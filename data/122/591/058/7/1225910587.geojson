@@ -27,6 +27,12 @@
     "lbl:bbox":"18.17232,69.07593,18.21232,69.11593",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8680100457322: \"89a284ce-b8bc-4f9c-8d16-def720eac533\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3137521
+        "gn:id":3137521,
+        "ovtr:id":"89a284ce-b8bc-4f9c-8d16-def720eac533"
     },
     "wof:country":"NO",
     "wof:geomhash":"0e233222a22571682a682e47b947defd",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1225910587,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sorfossbogen",
     "wof:parent_id":1159297055,
     "wof:placetype":"locality",

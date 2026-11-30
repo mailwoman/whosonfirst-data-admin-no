@@ -27,6 +27,12 @@
     "lbl:bbox":"12.0511,64.94715,12.0911,64.98715",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8150014128967: \"0cb3dc68-19f0-47c2-9320-5bb675f81395\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3139541
+        "gn:id":3139541,
+        "ovtr:id":"0cb3dc68-19f0-47c2-9320-5bb675f81395"
     },
     "wof:country":"NO",
     "wof:geomhash":"94e73af238122882cc52f88dfc0c6090",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1277161007,
-    "wof:lastmodified":1581021613,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sjolstad",
     "wof:parent_id":1527971119,
     "wof:placetype":"locality",

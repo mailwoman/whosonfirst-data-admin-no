@@ -28,6 +28,12 @@
     "lbl:bbox":"7.48,58.04667,7.52,58.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8535146938082: \"c34bd8aa-ee3c-429e-99f3-76769092048d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3137359
+        "gn:id":3137359,
+        "ovtr:id":"c34bd8aa-ee3c-429e-99f3-76769092048d"
     },
     "wof:country":"NO",
     "wof:geomhash":"4b86bd467f1ed477dd68a6dbeaee8bd2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243033611,
-    "wof:lastmodified":1581019434,
+    "wof:lastmodified":1796066469,
     "wof:name":"Soteland",
     "wof:parent_id":1527971065,
     "wof:placetype":"locality",

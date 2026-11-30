@@ -27,6 +27,12 @@
     "lbl:bbox":"5.38,60.66333,5.42,60.70333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8546102067709: \"ee198116-d5ff-4797-bece-b8be74d92645\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3141599
+        "gn:id":3141599,
+        "ovtr:id":"ee198116-d5ff-4797-bece-b8be74d92645"
     },
     "wof:country":"NO",
     "wof:geomhash":"1e6cac5e3b6353cfa9c242fa4b97c87b",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1225935713,
-    "wof:lastmodified":1581018545,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rodland",
     "wof:parent_id":1527971033,
     "wof:placetype":"locality",

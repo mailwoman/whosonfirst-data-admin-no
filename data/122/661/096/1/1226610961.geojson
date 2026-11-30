@@ -27,6 +27,12 @@
     "lbl:bbox":"7.10337,58.06129,7.14337,58.10129",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8572084980231: \"c973525b-b1d4-4902-a180-e06afd97ef12\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9535713
+        "gn:id":9535713,
+        "ovtr:id":"c973525b-b1d4-4902-a180-e06afd97ef12"
     },
     "wof:country":"NO",
     "wof:geomhash":"5ddb78ed5c12a28c84758ab42449c2e4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226610961,
-    "wof:lastmodified":1581019397,
+    "wof:lastmodified":1796066469,
     "wof:name":"Flatstad",
     "wof:parent_id":1527971061,
     "wof:placetype":"locality",

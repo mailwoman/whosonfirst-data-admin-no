@@ -27,6 +27,12 @@
     "lbl:bbox":"9.41333,63.21333,9.45333,63.25333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8212480720923: \"7d447c1a-7bef-4609-bffe-09ca3e1e5b56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3137349
+        "gn:id":3137349,
+        "ovtr:id":"7d447c1a-7bef-4609-bffe-09ca3e1e5b56"
     },
     "wof:country":"NO",
     "wof:geomhash":"3afacb49ab142e41fab160ae708d5bac",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209986069,
-    "wof:lastmodified":1581021651,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sovassli",
     "wof:parent_id":1527971123,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"7.33,58.38,7.37,58.42",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8420293488620: \"8f14bfa4-1615-45fe-bf7d-56de27572800\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3142980
+        "gn:id":3142980,
+        "ovtr:id":"8f14bfa4-1615-45fe-bf7d-56de27572800"
     },
     "wof:country":"NO",
     "wof:geomhash":"40f0947f65852ce97ae73569da04ab9d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327396379,
-    "wof:lastmodified":1581019449,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ovre Oydna",
     "wof:parent_id":1527971061,
     "wof:placetype":"locality",

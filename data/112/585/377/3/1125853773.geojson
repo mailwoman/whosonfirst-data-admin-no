@@ -18,6 +18,12 @@
     "lbl:longitude":6.16667,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8151248836863: \"413b3285-bb68-4ca7-ba6f-c861a07592e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:concordances":{
         "gn:id":3133486,
         "gp:id":865279,
+        "ovtr:id":"413b3285-bb68-4ca7-ba6f-c861a07592e8",
         "qs_pg:id":918313
     },
     "wof:country":"NO",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1125853773,
-    "wof:lastmodified":1581018594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tyrvikbygd",
     "wof:parent_id":1159297429,
     "wof:placetype":"locality",

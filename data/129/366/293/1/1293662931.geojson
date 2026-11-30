@@ -27,6 +27,12 @@
     "lbl:bbox":"6.06333,58.91333,6.10333,58.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8057902464604: \"c2c4a7b9-06d4-4730-8f64-bb62da6b7f99\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3152200
+        "gn:id":3152200,
+        "ovtr:id":"c2c4a7b9-06d4-4730-8f64-bb62da6b7f99"
     },
     "wof:country":"NO",
     "wof:geomhash":"4a6633ae01862fadac44a1a82657650f",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293662931,
-    "wof:lastmodified":1581021950,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hollesli",
     "wof:parent_id":1527971115,
     "wof:placetype":"locality",

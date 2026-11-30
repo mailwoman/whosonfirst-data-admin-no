@@ -27,6 +27,12 @@
     "lbl:bbox":"11.09667,61.86333,11.13667,61.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8118961138634: \"283c1fff-a154-470b-9198-e39a2e243e97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3145523
+        "gn:id":3145523,
+        "ovtr:id":"283c1fff-a154-470b-9198-e39a2e243e97"
     },
     "wof:country":"NO",
     "wof:geomhash":"db2a49a7b50247f4e0aabb0f1fca7e8d",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1260174163,
-    "wof:lastmodified":1581018867,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mom",
     "wof:parent_id":1159297175,
     "wof:placetype":"locality",

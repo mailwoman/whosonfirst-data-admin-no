@@ -27,6 +27,12 @@
     "lbl:bbox":"8.38,62.66333,8.42,62.70333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8479710825134: \"bb4560e6-7ca2-42f7-976c-a9b9ed9abda8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3160593
+        "gn:id":3160593,
+        "ovtr:id":"bb4560e6-7ca2-42f7-976c-a9b9ed9abda8"
     },
     "wof:country":"NO",
     "wof:geomhash":"cb87f173cc0f8ab3d223d937a13a21a1",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1309697845,
-    "wof:lastmodified":1571386605,
+    "wof:lastmodified":1796066469,
     "wof:name":"Borset",
     "wof:parent_id":1159296805,
     "wof:placetype":"locality",

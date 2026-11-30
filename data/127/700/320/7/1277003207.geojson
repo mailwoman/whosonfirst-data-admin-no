@@ -27,6 +27,12 @@
     "lbl:bbox":"6.08,60.16333,6.12,60.20333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8272969093536: \"0e03ba43-362a-4ed7-abda-4a638a222a23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3155944
+        "gn:id":3155944,
+        "ovtr:id":"0e03ba43-362a-4ed7-abda-4a638a222a23"
     },
     "wof:country":"NO",
     "wof:geomhash":"a9f85bacc75a85ad768a525fb3e5c95f",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1277003207,
-    "wof:lastmodified":1581018543,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gausvik",
     "wof:parent_id":1527971043,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"10.87861,62.35268,10.91861,62.39268",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8396372497682: \"ed64a05e-66e0-4c85-a504-13b5c9c879ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9536085
+        "gn:id":9536085,
+        "ovtr:id":"ed64a05e-66e0-4c85-a504-13b5c9c879ee"
     },
     "wof:country":"NO",
     "wof:geomhash":"c8b411fc777d09281435a99c0e80d025",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360080329,
-    "wof:lastmodified":1581019015,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kvennan",
     "wof:parent_id":1159297297,
     "wof:placetype":"locality",

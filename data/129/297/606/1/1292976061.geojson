@@ -27,6 +27,12 @@
     "lbl:bbox":"7.08609,58.11053,7.12609,58.15053",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8507521302880: \"afa8919b-7cba-4452-96cf-35a1a6a94596\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9535665
+        "gn:id":9535665,
+        "ovtr:id":"afa8919b-7cba-4452-96cf-35a1a6a94596"
     },
     "wof:country":"NO",
     "wof:geomhash":"aa72219e2ba8e1ec794165c01e4fb8e1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1292976061,
-    "wof:lastmodified":1581019413,
+    "wof:lastmodified":1796066469,
     "wof:name":"Biktjonn",
     "wof:parent_id":1527971061,
     "wof:placetype":"locality",

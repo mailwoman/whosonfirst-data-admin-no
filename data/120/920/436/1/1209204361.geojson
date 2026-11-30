@@ -27,6 +27,12 @@
     "lbl:bbox":"15.26333,68.84667,15.30333,68.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804795475191: \"4d20dac0-f1f7-4bb9-90bc-2d8af98d638c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3136856
+        "gn:id":3136856,
+        "ovtr:id":"4d20dac0-f1f7-4bb9-90bc-2d8af98d638c"
     },
     "wof:country":"NO",
     "wof:geomhash":"1d672e72f9a9b218c18170f6f97fdec2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209204361,
-    "wof:lastmodified":1571679234,
+    "wof:lastmodified":1796066469,
     "wof:name":"Steinsvik",
     "wof:parent_id":1159296769,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"4.76333,60.79667,4.80333,60.83667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8725119139828: \"a6b4cec3-400e-48ec-9735-326bf3f20119\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3141377
+        "gn:id":3141377,
+        "ovtr:id":"a6b4cec3-400e-48ec-9735-326bf3f20119"
     },
     "wof:country":"NO",
     "wof:geomhash":"e133ad46c051207316eba1ace401ef11",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309709243,
-    "wof:lastmodified":1581020688,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rongevaer",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

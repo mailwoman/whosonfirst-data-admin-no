@@ -27,6 +27,12 @@
     "lbl:bbox":"5.04667,61.43,5.08667,61.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8440876409359: \"46c223db-532a-4d81-a441-ef97a3ee4ff4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -34,7 +40,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3155062
+        "gn:id":3155062,
+        "ovtr:id":"46c223db-532a-4d81-a441-ef97a3ee4ff4"
     },
     "wof:country":"NO",
     "wof:geomhash":"7baa4b21cbf8c68a4aca5210e7a1758d",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1226822271,
-    "wof:lastmodified":1581021050,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grimeli",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

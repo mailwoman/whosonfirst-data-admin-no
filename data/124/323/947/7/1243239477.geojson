@@ -27,6 +27,12 @@
     "lbl:bbox":"18.03626,69.12708,18.07626,69.16708",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768773849962: \"60d8be5c-1f93-428c-90a7-d3b7822d57e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3138094
+        "gn:id":3138094,
+        "ovtr:id":"60d8be5c-1f93-428c-90a7-d3b7822d57e2"
     },
     "wof:country":"NO",
     "wof:geomhash":"6d77236019e9d8f9ad2d91f1440cde76",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243239477,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Smorsgard",
     "wof:parent_id":1159297055,
     "wof:placetype":"locality",

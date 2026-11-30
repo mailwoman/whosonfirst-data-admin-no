@@ -27,6 +27,12 @@
     "lbl:bbox":"10.19378,61.2803,10.23378,61.3203",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8193597666884: \"350bdb71-f93d-4887-8a79-f98a637bd3eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9535925
+        "gn:id":9535925,
+        "ovtr:id":"350bdb71-f93d-4887-8a79-f98a637bd3eb"
     },
     "wof:country":"NO",
     "wof:geomhash":"e7dda9ee0b69640c2b031bf061184694",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344135061,
-    "wof:lastmodified":1581018850,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ingridskogen",
     "wof:parent_id":1159296701,
     "wof:placetype":"locality",

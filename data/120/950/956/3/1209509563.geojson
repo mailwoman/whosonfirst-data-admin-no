@@ -27,6 +27,12 @@
     "lbl:bbox":"5.88,60.13,5.92,60.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8933861734750: \"748cbfa9-a454-4636-b447-41729ea6c5d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3156316
+        "gn:id":3156316,
+        "ovtr:id":"748cbfa9-a454-4636-b447-41729ea6c5d6"
     },
     "wof:country":"NO",
     "wof:geomhash":"318d90614c886710106e561e3e4e77ba",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209509563,
-    "wof:lastmodified":1581018626,
+    "wof:lastmodified":1796066469,
     "wof:name":"Furhovde",
     "wof:parent_id":1159297429,
     "wof:placetype":"locality",

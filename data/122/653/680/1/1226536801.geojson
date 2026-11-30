@@ -27,6 +27,12 @@
     "lbl:bbox":"6.19667,60.46333,6.23667,60.50333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8404554875801: \"63a09f80-700a-4377-857e-5b03c1dd29aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3157175
+        "gn:id":3157175,
+        "ovtr:id":"63a09f80-700a-4377-857e-5b03c1dd29aa"
     },
     "wof:country":"NO",
     "wof:geomhash":"0d022a7c91952a19fc47789f495aeaaa",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226536801,
-    "wof:lastmodified":1581018715,
+    "wof:lastmodified":1796066469,
     "wof:name":"Flatabo",
     "wof:parent_id":1159297429,
     "wof:placetype":"locality",

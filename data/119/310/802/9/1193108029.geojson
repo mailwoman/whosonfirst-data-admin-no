@@ -27,6 +27,12 @@
     "lbl:bbox":"6.43,58.59667,6.47,58.63667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8471124908940: \"247188a7-e08e-4458-a06f-4a8ebce0759d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3158522
+        "gn:id":3158522,
+        "ovtr:id":"247188a7-e08e-4458-a06f-4a8ebce0759d"
     },
     "wof:country":"NO",
     "wof:geomhash":"4a8e42ee8ce4a7f1ff1d391e5c13fb5f",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1193108029,
-    "wof:lastmodified":1571679440,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eikjelandsdalen",
     "wof:parent_id":1159297629,
     "wof:placetype":"locality",

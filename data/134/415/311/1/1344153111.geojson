@@ -27,6 +27,12 @@
     "lbl:bbox":"17.05977,68.48294,17.09977,68.52294",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8480573899073: \"57860667-b5c4-4837-8345-e603c9d20ae1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3143190
+        "gn:id":3143190,
+        "ovtr:id":"57860667-b5c4-4837-8345-e603c9d20ae1"
     },
     "wof:country":"NO",
     "wof:geomhash":"a08853ce88f9d919d91150d49e03994e",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1344153111,
-    "wof:lastmodified":1571679326,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ostervik",
     "wof:parent_id":1159296951,
     "wof:placetype":"locality",

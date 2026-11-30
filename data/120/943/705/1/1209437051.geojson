@@ -27,6 +27,12 @@
     "lbl:bbox":"12.09667,61.48,12.13667,61.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8494063426818: \"fca80caa-4c6b-4348-aec1-6f85d37db7a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3141421
+        "gn:id":3141421,
+        "ovtr:id":"fca80caa-4c6b-4348-aec1-6f85d37db7a6"
     },
     "wof:country":"NO",
     "wof:geomhash":"0125fbcd4ef5c06f2b35c6c213c1357c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209437051,
-    "wof:lastmodified":1581018927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Romoen",
     "wof:parent_id":1159297339,
     "wof:placetype":"locality",

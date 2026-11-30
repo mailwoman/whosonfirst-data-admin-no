@@ -27,6 +27,12 @@
     "lbl:bbox":"9.03,59.39667,9.07,59.43667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8842939998340: \"735c00ba-b84f-471c-a303-dd4283f530b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3144450
+        "gn:id":3144450,
+        "ovtr:id":"735c00ba-b84f-471c-a303-dd4283f530b6"
     },
     "wof:country":"NO",
     "wof:geomhash":"9acbeada14a3dc5379d9cb7a799002c9",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209177825,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nordbo",
     "wof:parent_id":1527971069,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"6.63,60.29667,6.67,60.33667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8097837483284: \"e30ecc68-21d8-4c50-8659-9928d649f973\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3156421
+        "gn:id":3156421,
+        "ovtr:id":"e30ecc68-21d8-4c50-8659-9928d649f973"
     },
     "wof:country":"NO",
     "wof:geomhash":"fca00aec5291edd302d3248226c49545",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1343382613,
-    "wof:lastmodified":1581020724,
+    "wof:lastmodified":1796066469,
     "wof:name":"Froynes",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

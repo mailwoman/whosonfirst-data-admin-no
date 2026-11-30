@@ -27,6 +27,12 @@
     "lbl:bbox":"5.47173,60.61357,5.51173,60.65357",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8644923305840: \"8e648388-311e-4ef3-bfb7-cfe93af99f3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3161173
+        "gn:id":3161173,
+        "ovtr:id":"8e648388-311e-4ef3-bfb7-cfe93af99f3b"
     },
     "wof:country":"NO",
     "wof:geomhash":"e06ceda9d43b2a3adf453acb9035c549",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1225839367,
-    "wof:lastmodified":1581018523,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bjorsviki",
     "wof:parent_id":1527971033,
     "wof:placetype":"locality",

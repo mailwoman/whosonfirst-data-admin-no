@@ -28,6 +28,12 @@
     "lbl:bbox":"7.63,58.03,7.67,58.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8873360057032: \"9ada36c7-9fac-4bae-b952-07171ed3a3c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3134857
+        "gn:id":3134857,
+        "ovtr:id":"9ada36c7-9fac-4bae-b952-07171ed3a3c2"
     },
     "wof:country":"NO",
     "wof:geomhash":"442df084821b08a1212414bfa9ed23c1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209380429,
-    "wof:lastmodified":1581019435,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanevik",
     "wof:parent_id":1527971063,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"13.96196,64.08873,14.00196,64.12873",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8475447877466: \"e73a2587-af14-4ae2-ab04-1778fa27331e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3162351
+        "gn:id":3162351,
+        "ovtr:id":"e73a2587-af14-4ae2-ab04-1778fa27331e"
     },
     "wof:country":"NO",
     "wof:geomhash":"2b2126a6cb9cc40f6fcac0462e02bff2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209809167,
-    "wof:lastmodified":1571392962,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ostborg",
     "wof:parent_id":1159297309,
     "wof:placetype":"locality",

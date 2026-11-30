@@ -27,6 +27,12 @@
     "lbl:bbox":"9.16333,60.46333,9.20333,60.50333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8105409637057: \"e3cfcaf5-284d-4a8c-9bed-16fd5a2f3c76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3160571
+        "gn:id":3160571,
+        "ovtr:id":"e3cfcaf5-284d-4a8c-9bed-16fd5a2f3c76"
     },
     "wof:country":"NO",
     "wof:geomhash":"75863e90c64b7dc47a4ceb3c9a76f54e",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1326830467,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bortnes",
     "wof:parent_id":1159296697,
     "wof:placetype":"locality",

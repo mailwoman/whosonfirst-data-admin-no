@@ -18,6 +18,12 @@
     "lbl:longitude":4.78944,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8594916122744: \"f2430b6e-9ea6-479d-99ed-72a0bd2c411e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -67,6 +73,7 @@
     "wof:concordances":{
         "gn:id":3153070,
         "gp:id":859672,
+        "ovtr:id":"f2430b6e-9ea6-479d-99ed-72a0bd2c411e",
         "qs_pg:id":1159133
     },
     "wof:country":"NO",
@@ -82,7 +89,7 @@
         }
     ],
     "wof:id":1125772837,
-    "wof:lastmodified":1581018680,
+    "wof:lastmodified":1796066469,
     "wof:name":"Helles\u00f8y",
     "wof:parent_id":1527971047,
     "wof:placetype":"locality",

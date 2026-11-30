@@ -27,6 +27,12 @@
     "lbl:bbox":"5.91333,59.39667,5.95333,59.43667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8187454909277: \"c2e19f20-b315-49bd-81fc-ae83f825f81e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3143228
+        "gn:id":3143228,
+        "ovtr:id":"c2e19f20-b315-49bd-81fc-ae83f825f81e"
     },
     "wof:country":"NO",
     "wof:geomhash":"f4c63378a852ea4ff082d124e9b69b2c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242761155,
-    "wof:lastmodified":1571679483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ostabo",
     "wof:parent_id":1159297509,
     "wof:placetype":"locality",

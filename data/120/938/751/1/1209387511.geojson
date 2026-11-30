@@ -27,6 +27,12 @@
     "lbl:bbox":"10.06333,63.31333,10.10333,63.35333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8287494130289: \"93029960-b8ef-4e14-a622-524342ebe691\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3163561
+        "gn:id":3163561,
+        "ovtr:id":"93029960-b8ef-4e14-a622-524342ebe691"
     },
     "wof:country":"NO",
     "wof:geomhash":"d79e2b261c0ebae880cbd35389f6c8f5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209387511,
-    "wof:lastmodified":1571393070,
+    "wof:lastmodified":1796066469,
     "wof:name":"AEli",
     "wof:parent_id":1159297253,
     "wof:placetype":"locality",

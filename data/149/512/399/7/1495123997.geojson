@@ -11,8 +11,15 @@
     "geom:longitude":10.738491,
     "gn:population":580000,
     "iso:country":"NO",
-    "lbl:latitude":59.974453,
-    "lbl:longitude":10.735045,
+    "lbl:latitude":59.91273,
+    "lbl:longitude":10.74609,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3143244: \"59.91273\t10.74609\"",
+            "property":"lbl:latitude",
+            "url":"https://www.geonames.org/3143244"
+        }
+    ],
     "mps:latitude":59.974453,
     "mps:longitude":10.735045,
     "mz:hierarchy_label":1,
@@ -830,7 +837,7 @@
     "qs:type":"urban core",
     "src:geom":"no-geonorge",
     "src:geom_alt":[],
-    "src:lbl_centroid":"mapshaper",
+    "src:lbl_centroid":"geonames",
     "src:population":"geonames",
     "wof:belongsto":[
         102191581,
@@ -870,7 +877,7 @@
         }
     ],
     "wof:id":1495123997,
-    "wof:lastmodified":1690849656,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Oslo",
     "wof:parent_id":1159297167,

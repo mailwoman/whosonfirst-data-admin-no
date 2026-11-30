@@ -15,6 +15,12 @@
     "lbl:longitude":10.067212,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847195035653: \"be0ae28f-24fd-4036-a5c1-431e59b2c480\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":63.325637,
     "mps:longitude":10.067212,
     "mz:hierarchy_label":1,
@@ -60,6 +66,7 @@
     "wof:concordances":{
         "gn:id":3589896,
         "gp:id":857420,
+        "ovtr:id":"be0ae28f-24fd-4036-a5c1-431e59b2c480",
         "qs_pg:id":34770,
         "wk:page":"San Juan La Laguna"
     },
@@ -84,7 +91,7 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1582313602,
+    "wof:lastmodified":1796066469,
     "wof:name":"Borsora",
     "wof:parent_id":1159297253,
     "wof:placetype":"locality",

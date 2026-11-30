@@ -27,6 +27,12 @@
     "lbl:bbox":"5.66333,59.69667,5.70333,59.73667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734765251016: \"1a6b89f2-ccbf-41f5-970c-ba3fad496514\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3140764
+        "gn:id":3140764,
+        "ovtr:id":"1a6b89f2-ccbf-41f5-970c-ba3fad496514"
     },
     "wof:country":"NO",
     "wof:geomhash":"7183915569c26746b40cb2d9c4149d62",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209908057,
-    "wof:lastmodified":1581018615,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saebo",
     "wof:parent_id":1159296949,
     "wof:placetype":"locality",

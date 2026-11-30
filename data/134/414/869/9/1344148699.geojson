@@ -27,6 +27,12 @@
     "lbl:bbox":"5.05768,60.44509,5.09768,60.48509",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758523588111: \"0dca66a7-21a0-40fd-acff-9bf33c530c2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3160187
+        "gn:id":3160187,
+        "ovtr:id":"0dca66a7-21a0-40fd-acff-9bf33c530c2b"
     },
     "wof:country":"NO",
     "wof:geomhash":"7b63d139fcd9abc89abdcb632f3b1dcb",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1344148699,
-    "wof:lastmodified":1581018544,
+    "wof:lastmodified":1796066469,
     "wof:name":"Breidvik",
     "wof:parent_id":1159296789,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"7.97353,59.59913,8.01353,59.63913",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8180429524518: \"504dfae2-cd33-40dd-85bd-097822f39110\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3134511
+        "gn:id":3134511,
+        "ovtr:id":"504dfae2-cd33-40dd-85bd-097822f39110"
     },
     "wof:country":"NO",
     "wof:geomhash":"15e78176d5b89eea89eb872d9f5bcd29",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1360261333,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tjonnegrend",
     "wof:parent_id":1159297225,
     "wof:placetype":"locality",

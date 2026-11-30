@@ -27,6 +27,12 @@
     "lbl:bbox":"5.83,60.38,5.87,60.42",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070605241842: \"4377d345-f3c6-47f2-a8b6-cd5cb5f4ca29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3160705
+        "gn:id":3160705,
+        "ovtr:id":"4377d345-f3c6-47f2-a8b6-cd5cb5f4ca29"
     },
     "wof:country":"NO",
     "wof:geomhash":"53446fd243c8f643325897da02b7967c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1292997611,
-    "wof:lastmodified":1581018555,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bordal",
     "wof:parent_id":1159297503,
     "wof:placetype":"locality",

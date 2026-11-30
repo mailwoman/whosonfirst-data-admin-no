@@ -27,6 +27,12 @@
     "lbl:bbox":"10.71921,62.27365,10.75921,62.31365",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8909570198383: \"94bbd57b-875c-4132-85c6-bb58991737a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9536088
+        "gn:id":9536088,
+        "ovtr:id":"94bbd57b-875c-4132-85c6-bb58991737a0"
     },
     "wof:country":"NO",
     "wof:geomhash":"47ba766828df809204454cde104d3e74",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1309903545,
-    "wof:lastmodified":1581019024,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hansaelan",
     "wof:parent_id":1159297041,
     "wof:placetype":"locality",

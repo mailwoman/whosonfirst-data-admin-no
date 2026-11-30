@@ -47,6 +47,10 @@
             "citation":"GeoNames row 11873360: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/11873360"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8770787038929: \"c0b6778a-3660-4e66-8b58-71e66055a9d0\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11873360
+        "gn:id":11873360,
+        "ovtr:id":"c0b6778a-3660-4e66-8b58-71e66055a9d0"
     },
     "wof:country":"NO",
     "wof:geomhash":"525d6b4a19833a512c3816f100644bbc",
@@ -73,7 +78,7 @@
         }
     ],
     "wof:id":9895051266,
-    "wof:lastmodified":1795933007,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eikeberg",
     "wof:parent_id":1527971075,
     "wof:placetype":"locality",

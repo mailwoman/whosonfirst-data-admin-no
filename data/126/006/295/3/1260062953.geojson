@@ -27,6 +27,12 @@
     "lbl:bbox":"5.48,61.11333,5.52,61.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8258846503945: \"a62443a6-de0b-4147-9797-4fa83439fef7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3145531
+        "gn:id":3145531,
+        "ovtr:id":"a62443a6-de0b-4147-9797-4fa83439fef7"
     },
     "wof:country":"NO",
     "wof:geomhash":"b03b7bccac1da821fe3101aaf4b5d76c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1260062953,
-    "wof:lastmodified":1581018566,
+    "wof:lastmodified":1796066469,
     "wof:name":"Molsdalen",
     "wof:parent_id":1527971025,
     "wof:placetype":"locality",

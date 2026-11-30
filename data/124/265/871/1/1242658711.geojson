@@ -27,6 +27,12 @@
     "lbl:bbox":"9.64034,60.74275,9.68034,60.78275",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8153878165497: \"5c5678b7-1ca0-496d-8b8e-012134f789fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3152234
+        "gn:id":3152234,
+        "ovtr:id":"5c5678b7-1ca0-496d-8b8e-012134f789fe"
     },
     "wof:country":"NO",
     "wof:geomhash":"e62e465f6dd8b9a946df7912964d31af",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242658711,
-    "wof:lastmodified":1581018921,
+    "wof:lastmodified":1796066469,
     "wof:name":"Holera",
     "wof:parent_id":1159296855,
     "wof:placetype":"locality",

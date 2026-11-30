@@ -27,6 +27,12 @@
     "lbl:bbox":"10.41388,61.42495,10.45388,61.46495",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8543801689132: \"5b6dc93a-4e54-46f7-ab10-bf8916503b34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9535928
+        "gn:id":9535928,
+        "ovtr:id":"5b6dc93a-4e54-46f7-ab10-bf8916503b34"
     },
     "wof:country":"NO",
     "wof:geomhash":"c3e5e6233270dbfa03965369f51bdd66",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243150435,
-    "wof:lastmodified":1581018948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vesletann",
     "wof:parent_id":1159296971,
     "wof:placetype":"locality",

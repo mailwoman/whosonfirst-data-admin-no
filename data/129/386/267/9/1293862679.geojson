@@ -27,6 +27,12 @@
     "lbl:bbox":"6.33,59.38,6.37,59.42",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8077407349514: \"a3739255-a594-480e-a95f-a8e6679ee86c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3143195
+        "gn:id":3143195,
+        "ovtr:id":"a3739255-a594-480e-a95f-a8e6679ee86c"
     },
     "wof:country":"NO",
     "wof:geomhash":"d5a3b76936f3b5fbc667595697bcdcff",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293862679,
-    "wof:lastmodified":1571679470,
+    "wof:lastmodified":1796066469,
     "wof:name":"Osterhus",
     "wof:parent_id":1159297509,
     "wof:placetype":"locality",

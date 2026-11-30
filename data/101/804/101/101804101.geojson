@@ -14,6 +14,12 @@
     "lbl:longitude":6.128118,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8869132362383: \"5f185204-482d-4333-ba6b-359a5ebd9eba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":62.510854,
     "mps:longitude":6.128118,
     "mz:hierarchy_label":1,
@@ -86,6 +92,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":22660820,
+        "ovtr:id":"5f185204-482d-4333-ba6b-359a5ebd9eba",
         "qs_pg:id":6,
         "wd:id":"Q3364828"
     },
@@ -101,7 +108,7 @@
         }
     ],
     "wof:id":101804101,
-    "wof:lastmodified":1571385918,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nordstrand",
     "wof:parent_id":1159297399,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"7.78074,59.62206,7.82074,59.66206",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8953788653041: \"4f954e89-a1bb-4bfc-a759-617262096410\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3138102
+        "gn:id":3138102,
+        "ovtr:id":"4f954e89-a1bb-4bfc-a759-617262096410"
     },
     "wof:country":"NO",
     "wof:geomhash":"3c42f7fc82f7d71989a279fb9beefa5b",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276631569,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Smorklepp",
     "wof:parent_id":1159297225,
     "wof:placetype":"locality",

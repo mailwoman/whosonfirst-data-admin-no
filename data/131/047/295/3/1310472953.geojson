@@ -27,6 +27,12 @@
     "lbl:bbox":"6.09667,59.34667,6.13667,59.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8791419510916: \"7b47b9bc-a24e-43b3-9b98-35ec630ea8a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3143692
+        "gn:id":3143692,
+        "ovtr:id":"7b47b9bc-a24e-43b3-9b98-35ec630ea8a3"
     },
     "wof:country":"NO",
     "wof:geomhash":"d452156762cebf45ef483a42d5bee250",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1310472953,
-    "wof:lastmodified":1571679462,
+    "wof:lastmodified":1796066469,
     "wof:name":"Okstra",
     "wof:parent_id":1159297509,
     "wof:placetype":"locality",

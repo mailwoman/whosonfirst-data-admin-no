@@ -28,6 +28,12 @@
     "lbl:bbox":"15.74667,68.34667,15.78667,68.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8961551485564: \"86e4bdb8-1e34-49d3-a518-f67a5a424235\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3141808
+        "gn:id":3141808,
+        "ovtr:id":"86e4bdb8-1e34-49d3-a518-f67a5a424235"
     },
     "wof:country":"NO",
     "wof:geomhash":"243fef2ae50e5ff9622d46e86c7bc730",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226768615,
-    "wof:lastmodified":1571679260,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rinnoyhamn",
     "wof:parent_id":1159297361,
     "wof:placetype":"locality",

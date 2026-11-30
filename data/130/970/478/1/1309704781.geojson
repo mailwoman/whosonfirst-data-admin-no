@@ -27,6 +27,12 @@
     "lbl:bbox":"12.06533,60.21938,12.10533,60.25938",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8919913559089: \"af2c569e-d383-497d-84da-14761da14cf3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3159979
+        "gn:id":3159979,
+        "ovtr:id":"af2c569e-d383-497d-84da-14761da14cf3"
     },
     "wof:country":"NO",
     "wof:geomhash":"32dcf122be1b6088c2134c505525dff7",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1309704781,
-    "wof:lastmodified":1581018905,
+    "wof:lastmodified":1796066469,
     "wof:name":"Broderud",
     "wof:parent_id":1159296807,
     "wof:placetype":"locality",

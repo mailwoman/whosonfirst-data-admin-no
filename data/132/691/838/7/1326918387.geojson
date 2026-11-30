@@ -27,6 +27,12 @@
     "lbl:bbox":"9.09667,61.14667,9.13667,61.18667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8568150287672: \"c3051d43-b87e-4dee-8a24-1b987002e429\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3141648
+        "gn:id":3141648,
+        "ovtr:id":"c3051d43-b87e-4dee-8a24-1b987002e429"
     },
     "wof:country":"NO",
     "wof:geomhash":"2b6d69e60de338519a0e20d68a46ecbd",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1326918387,
-    "wof:lastmodified":1581018955,
+    "wof:lastmodified":1796066469,
     "wof:name":"Robole",
     "wof:parent_id":1159296737,
     "wof:placetype":"locality",

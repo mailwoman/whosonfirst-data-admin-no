@@ -27,6 +27,12 @@
     "lbl:bbox":"18.81333,69.63,18.85333,69.67",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8687944289999: \"d9326616-abe9-44bf-bdb5-36e2ae89f33c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -34,7 +40,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3154245
+        "gn:id":3154245,
+        "ovtr:id":"d9326616-abe9-44bf-bdb5-36e2ae89f33c"
     },
     "wof:country":"NO",
     "wof:geomhash":"bc1a58c8432d002f52a01e4c2be9188b",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1259358901,
-    "wof:lastmodified":1581021204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hakoy",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

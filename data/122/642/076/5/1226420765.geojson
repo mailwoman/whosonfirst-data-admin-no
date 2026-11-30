@@ -27,6 +27,12 @@
     "lbl:bbox":"9.00979,62.04186,9.04979,62.08186",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8871452856680: \"8d605873-02db-4e48-91ca-f5de97bc0293\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9536034
+        "gn:id":9536034,
+        "ovtr:id":"8d605873-02db-4e48-91ca-f5de97bc0293"
     },
     "wof:country":"NO",
     "wof:geomhash":"0d170c4c61fd777b38db894f966f2b67",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226420765,
-    "wof:lastmodified":1581018869,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hogsaetre",
     "wof:parent_id":1159297151,
     "wof:placetype":"locality",

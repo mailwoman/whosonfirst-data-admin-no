@@ -28,6 +28,12 @@
     "lbl:bbox":"9.38,60.84667,9.42,60.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8480911477628: \"7dd1da54-8b87-4257-9fe3-129d6e5d8d82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3147573
+        "gn:id":3147573,
+        "ovtr:id":"7dd1da54-8b87-4257-9fe3-129d6e5d8d82"
     },
     "wof:country":"NO",
     "wof:geomhash":"722915574eb55c6d398abf1742e368a6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310689489,
-    "wof:lastmodified":1581018886,
+    "wof:lastmodified":1796066469,
     "wof:name":"Liastolane",
     "wof:parent_id":1159296855,
     "wof:placetype":"locality",

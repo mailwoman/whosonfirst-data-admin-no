@@ -27,6 +27,12 @@
     "lbl:bbox":"4.98534,60.53427,5.02534,60.57427",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8192949881240: \"0d9915db-7495-451f-8a5c-417bd8985bae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9536927
+        "gn:id":9536927,
+        "ovtr:id":"0d9915db-7495-451f-8a5c-417bd8985bae"
     },
     "wof:country":"NO",
     "wof:geomhash":"3e63a124ea8984f5e08aabae63c1c95d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260204827,
-    "wof:lastmodified":1581018556,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ypso",
     "wof:parent_id":1527971033,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"9.81333,59.93,9.85333,59.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8178570983366: \"3a832fce-2d27-4f91-a6ed-d4509664cfae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3161277
+        "gn:id":3161277,
+        "ovtr:id":"3a832fce-2d27-4f91-a6ed-d4509664cfae"
     },
     "wof:country":"NO",
     "wof:geomhash":"961daef2ba399c07ac6022ced282545f",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343464925,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bjorndalen",
     "wof:parent_id":1159297329,
     "wof:placetype":"locality",

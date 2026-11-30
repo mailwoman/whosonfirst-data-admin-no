@@ -28,6 +28,12 @@
     "lbl:bbox":"6.58,58.28,6.62,58.32",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8573273505606: \"83bf8820-6c1b-44e2-90fe-36abf4713058\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3145889
+        "gn:id":3145889,
+        "ovtr:id":"83bf8820-6c1b-44e2-90fe-36abf4713058"
     },
     "wof:country":"NO",
     "wof:geomhash":"220af4a0ee7b98b92668c9d4c3d9732d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226712565,
-    "wof:lastmodified":1581019406,
+    "wof:lastmodified":1796066469,
     "wof:name":"Midtre Fjellsa",
     "wof:parent_id":1159296845,
     "wof:placetype":"locality",

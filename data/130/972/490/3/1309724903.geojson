@@ -27,6 +27,12 @@
     "lbl:bbox":"7.73492,58.9048,7.77492,58.9448",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8214904102273: \"7e49b169-3a4e-44f4-a4ab-9b2713d4d049\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9536094
+        "gn:id":9536094,
+        "ovtr:id":"7e49b169-3a4e-44f4-a4ab-9b2713d4d049"
     },
     "wof:country":"NO",
     "wof:geomhash":"30203e0cd7551dd22a797e94ee9c4154",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1309724903,
-    "wof:lastmodified":1581019403,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kleivagrend",
     "wof:parent_id":1159297545,
     "wof:placetype":"locality",

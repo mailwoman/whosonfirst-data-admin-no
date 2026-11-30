@@ -27,6 +27,12 @@
     "lbl:bbox":"13.09667,66.48,13.13667,66.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8336595330184: \"41deaad4-f36e-4df7-9722-b659eb0845e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3151896
+        "gn:id":3151896,
+        "ovtr:id":"41deaad4-f36e-4df7-9722-b659eb0845e1"
     },
     "wof:country":"NO",
     "wof:geomhash":"1cfba4282d605e55b2e279fea18fac06",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1310590939,
-    "wof:lastmodified":1571679300,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hopaenget",
     "wof:parent_id":1159297347,
     "wof:placetype":"locality",

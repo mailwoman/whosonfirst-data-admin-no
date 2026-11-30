@@ -27,6 +27,12 @@
     "lbl:bbox":"18.34667,69.36333,18.38667,69.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8925267669860: \"b1248d57-0995-4736-b862-e7859564609e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3142802
+        "gn:id":3142802,
+        "ovtr:id":"b1248d57-0995-4736-b862-e7859564609e"
     },
     "wof:country":"NO",
     "wof:geomhash":"d015fb84bec98686b4c007f6f4b98a94",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1225808363,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oyjord",
     "wof:parent_id":1527971089,
     "wof:placetype":"locality",

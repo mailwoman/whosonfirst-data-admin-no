@@ -18,6 +18,12 @@
     "lbl:longitude":5.14417,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8676928373045: \"493309fb-c427-46f1-a516-9c1d46918b0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:concordances":{
         "gn:id":3158814,
         "gp:id":857927,
+        "ovtr:id":"493309fb-c427-46f1-a516-9c1d46918b0f",
         "qs_pg:id":994405
     },
     "wof:country":"NO",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1125983885,
-    "wof:lastmodified":1581018668,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ebbesvik",
     "wof:parent_id":1527971047,
     "wof:placetype":"locality",

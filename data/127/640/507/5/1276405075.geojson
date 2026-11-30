@@ -27,6 +27,12 @@
     "lbl:bbox":"6.91333,58.36333,6.95333,58.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8779663102183: \"e13ca5a0-54b8-4dc7-b860-e56ed8fb448a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3141085
+        "gn:id":3141085,
+        "ovtr:id":"e13ca5a0-54b8-4dc7-b860-e56ed8fb448a"
     },
     "wof:country":"NO",
     "wof:geomhash":"527ba572b014276f856b38f0791f6ae1",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276405075,
-    "wof:lastmodified":1581019422,
+    "wof:lastmodified":1796066469,
     "wof:name":"Roynestad",
     "wof:parent_id":1159296929,
     "wof:placetype":"locality",

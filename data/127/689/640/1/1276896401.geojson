@@ -27,6 +27,12 @@
     "lbl:bbox":"11.48,61.23,11.52,61.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8541289098826: \"ec8582b6-8ecc-4927-8da3-1a721eb4f960\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3141583
+        "gn:id":3141583,
+        "ovtr:id":"ec8582b6-8ecc-4927-8da3-1a721eb4f960"
     },
     "wof:country":"NO",
     "wof:geomhash":"74fe0bb802eaee2a64c168c885a17d67",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276896401,
-    "wof:lastmodified":1581018865,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rodsbakken",
     "wof:parent_id":1159297061,
     "wof:placetype":"locality",

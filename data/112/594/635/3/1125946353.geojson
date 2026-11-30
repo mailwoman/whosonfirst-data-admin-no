@@ -18,6 +18,12 @@
     "lbl:longitude":5.46667,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8602897167315: \"c6e9e49f-a63e-4f78-99b1-48f9dcbf51c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:concordances":{
         "gn:id":3145200,
         "gp:id":22660777,
+        "ovtr:id":"c6e9e49f-a63e-4f78-99b1-48f9dcbf51c2",
         "qs_pg:id":55384
     },
     "wof:country":"NO",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1125946353,
-    "wof:lastmodified":1581018676,
+    "wof:lastmodified":1796066469,
     "wof:name":"Myklebust\u00e5sen",
     "wof:parent_id":1159297051,
     "wof:placetype":"locality",

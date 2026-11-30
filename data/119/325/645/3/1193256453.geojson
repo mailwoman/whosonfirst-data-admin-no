@@ -27,6 +27,12 @@
     "lbl:bbox":"9.20053,60.86723,9.24053,60.90723",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8859062247293: \"39888793-8cc3-48b9-addc-4581768bdcd2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3143594
+        "gn:id":3143594,
+        "ovtr:id":"39888793-8cc3-48b9-addc-4581768bdcd2"
     },
     "wof:country":"NO",
     "wof:geomhash":"bb4601493cccbd7e440b65225dcccc04",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1193256453,
-    "wof:lastmodified":1581018940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olsjobakkadn",
     "wof:parent_id":1159297391,
     "wof:placetype":"locality",

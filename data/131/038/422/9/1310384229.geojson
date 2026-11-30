@@ -28,6 +28,12 @@
     "lbl:bbox":"6.13,59.26333,6.17,59.30333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403538257905: \"56359013-3ea2-4b9c-a054-b9a66af27024\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3149685
+        "gn:id":3149685,
+        "ovtr:id":"56359013-3ea2-4b9c-a054-b9a66af27024"
     },
     "wof:country":"NO",
     "wof:geomhash":"67f798d1c8a180469ea2d80eec86333c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310384229,
-    "wof:lastmodified":1571679466,
+    "wof:lastmodified":1796066469,
     "wof:name":"Knutsvik",
     "wof:parent_id":1159296961,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"10.94667,63.86333,10.98667,63.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8482664482560: \"c46f2f46-ce14-4aad-8537-8d6973c09b20\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3131940
+        "gn:id":3131940,
+        "ovtr:id":"c46f2f46-ce14-4aad-8537-8d6973c09b20"
     },
     "wof:country":"NO",
     "wof:geomhash":"e90139b86f4ae922401162526c9acd8b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243347313,
-    "wof:lastmodified":1571392965,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vestvik",
     "wof:parent_id":1159296757,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":10.655,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8876048673072: \"1b0e1bdc-6c17-48c6-8320-4c3f2ed382da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":11.0,
@@ -81,6 +87,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3156369,
+        "ovtr:id":"1b0e1bdc-6c17-48c6-8320-4c3f2ed382da",
         "qs_pg:id":581137,
         "wd:id":"Q2512337"
     },
@@ -97,7 +104,7 @@
         }
     ],
     "wof:id":1125882725,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fuglevik",
     "wof:parent_id":1527971111,
     "wof:placetype":"locality",

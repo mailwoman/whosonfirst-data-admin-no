@@ -15,6 +15,12 @@
     "lbl:longitude":8.554709,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8544408811589: \"ec4aadd7-07a7-4445-93b5-94962c86d87b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":60.864152,
     "mps:longitude":8.554709,
     "mz:hierarchy_label":1,
@@ -200,6 +206,7 @@
         "fct:id":"01fce646-8f76-11e1-848f-cfd5bf3ef515",
         "gn:id":3152989,
         "gp:id":859699,
+        "ovtr:id":"ec4aadd7-07a7-4445-93b5-94962c86d87b",
         "qs_pg:id":3083,
         "wd:id":"Q497248"
     },
@@ -221,7 +228,7 @@
     "wof:lang":[
         "nor"
     ],
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hemsedal",
     "wof:parent_id":1159297473,
     "wof:placetype":"locality",

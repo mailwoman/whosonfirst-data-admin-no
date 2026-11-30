@@ -27,6 +27,12 @@
     "lbl:bbox":"8.80659,59.71416,8.84659,59.75416",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8982983384529: \"ebee78a7-8e30-4401-8dbb-03de9d50cc1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9537776
+        "gn:id":9537776,
+        "ovtr:id":"ebee78a7-8e30-4401-8dbb-03de9d50cc1f"
     },
     "wof:country":"NO",
     "wof:geomhash":"8ce7c7afe2fd0fc394ab40dfe6192dd2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293560583,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tjornegrendi",
     "wof:parent_id":1159297529,
     "wof:placetype":"locality",

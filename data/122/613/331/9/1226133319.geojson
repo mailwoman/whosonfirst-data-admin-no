@@ -28,6 +28,12 @@
     "lbl:bbox":"8.71333,63.39667,8.75333,63.43667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8120091152442: \"ed3e27ac-c1e3-4a14-93dd-8f70ef70c16c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3149983
+        "gn:id":3149983,
+        "ovtr:id":"ed3e27ac-c1e3-4a14-93dd-8f70ef70c16c"
     },
     "wof:country":"NO",
     "wof:geomhash":"572a16b0268df4dc4d18305bee1fe623",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226133319,
-    "wof:lastmodified":1571392353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kjorsvik",
     "wof:parent_id":1159297491,
     "wof:placetype":"locality",

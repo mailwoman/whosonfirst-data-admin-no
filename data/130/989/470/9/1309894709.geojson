@@ -28,6 +28,12 @@
     "lbl:bbox":"11.61333,65.09667,11.65333,65.13667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8720029379287: \"6b063f54-e6ce-4323-ac1b-3723e3b1d944\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3149059
+        "gn:id":3149059,
+        "ovtr:id":"6b063f54-e6ce-4323-ac1b-3723e3b1d944"
     },
     "wof:country":"NO",
     "wof:geomhash":"2f8cbeef11f1051fcc7289207a9b696f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309894709,
-    "wof:lastmodified":1571393041,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kvaloy",
     "wof:parent_id":1159297431,
     "wof:placetype":"locality",

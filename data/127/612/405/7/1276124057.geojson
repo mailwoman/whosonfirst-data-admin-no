@@ -27,6 +27,12 @@
     "lbl:bbox":"9.94667,60.03,9.98667,60.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204456905063: \"35caf1ce-d019-43c9-8ae8-cd60158e0f76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3155169
+        "gn:id":3155169,
+        "ovtr:id":"35caf1ce-d019-43c9-8ae8-cd60158e0f76"
     },
     "wof:country":"NO",
     "wof:geomhash":"ab78a3688be067d04636d2cd3bd001e1",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276124057,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gravarmoen",
     "wof:parent_id":1159297329,
     "wof:placetype":"locality",

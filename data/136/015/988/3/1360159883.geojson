@@ -27,6 +27,12 @@
     "lbl:bbox":"6.85493,58.55691,6.89493,58.59691",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8214603121552: \"eca93c35-50ca-4657-8d01-a90943c5456b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3147427
+        "gn:id":3147427,
+        "ovtr:id":"eca93c35-50ca-4657-8d01-a90943c5456b"
     },
     "wof:country":"NO",
     "wof:geomhash":"0432e5de8632b57a45fa394d891de829",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1360159883,
-    "wof:lastmodified":1581019438,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lindefjell",
     "wof:parent_id":1159296929,
     "wof:placetype":"locality",

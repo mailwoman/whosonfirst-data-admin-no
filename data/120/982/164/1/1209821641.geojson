@@ -28,6 +28,12 @@
     "lbl:bbox":"10.38667,59.75584,10.42667,59.79584",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8283544671754: \"a337b4f3-dfc8-4dc3-8897-f3b831843049\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7534540
+        "gn:id":7534540,
+        "ovtr:id":"a337b4f3-dfc8-4dc3-8897-f3b831843049"
     },
     "wof:country":"NO",
     "wof:geomhash":"99d57e3ba95139633047caa44713f9b3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209821641,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ovre Hallenskog",
     "wof:parent_id":1527971021,
     "wof:placetype":"locality",

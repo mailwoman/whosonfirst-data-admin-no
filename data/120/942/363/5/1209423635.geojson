@@ -27,6 +27,12 @@
     "lbl:bbox":"9.24667,58.76333,9.28667,58.80333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8285131899411: \"784e4388-1f5d-4b03-864b-7caa7b5c9975\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3151905
+        "gn:id":3151905,
+        "ovtr:id":"784e4388-1f5d-4b03-864b-7caa7b5c9975"
     },
     "wof:country":"NO",
     "wof:geomhash":"097d450ef73c51b11d9f31ad6309b01f",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209423635,
-    "wof:lastmodified":1581019439,
+    "wof:lastmodified":1796066469,
     "wof:name":"Honnebo",
     "wof:parent_id":1159296923,
     "wof:placetype":"locality",

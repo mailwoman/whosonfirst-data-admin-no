@@ -28,6 +28,12 @@
     "lbl:bbox":"11.24667,64.44667,11.28667,64.48667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8760871157424: \"3df30750-7f8d-4914-bc90-56e4ad0d22d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3151133
+        "gn:id":3151133,
+        "ovtr:id":"3df30750-7f8d-4914-bc90-56e4ad0d22d5"
     },
     "wof:country":"NO",
     "wof:geomhash":"22df4583354a9ec2f58bd790d38eaccd",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1309989723,
-    "wof:lastmodified":1581021716,
+    "wof:lastmodified":1796066469,
     "wof:name":"Indre Hoddoy",
     "wof:parent_id":1527971015,
     "wof:placetype":"locality",

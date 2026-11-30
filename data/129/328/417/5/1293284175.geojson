@@ -27,6 +27,12 @@
     "lbl:bbox":"5.84667,60.76333,5.88667,60.80333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8452285923442: \"67a02a23-6bce-43b2-a52d-3b1dc57aeda5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3152728
+        "gn:id":3152728,
+        "ovtr:id":"67a02a23-6bce-43b2-a52d-3b1dc57aeda5"
     },
     "wof:country":"NO",
     "wof:geomhash":"00ad265e8f83e8028a44075369fa5309",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293284175,
-    "wof:lastmodified":1581018654,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hevik",
     "wof:parent_id":1159297437,
     "wof:placetype":"locality",

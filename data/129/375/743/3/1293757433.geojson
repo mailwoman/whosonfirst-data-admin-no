@@ -27,6 +27,12 @@
     "lbl:bbox":"6.08,59.21333,6.12,59.25333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8378938159282: \"5436a7dd-992e-4a9e-b91f-b8850796b934\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3142861
+        "gn:id":3142861,
+        "ovtr:id":"5436a7dd-992e-4a9e-b91f-b8850796b934"
     },
     "wof:country":"NO",
     "wof:geomhash":"0ced1583c947125a5c18865d6885b37d",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1293757433,
-    "wof:lastmodified":1571679470,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oye",
     "wof:parent_id":1159296961,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"7.5737,57.97075,7.6137,58.01075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8745169830329: \"01cf44d1-4a1c-44eb-82ea-cc38fe7c92ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3148469
+        "gn:id":3148469,
+        "ovtr:id":"01cf44d1-4a1c-44eb-82ea-cc38fe7c92ca"
     },
     "wof:country":"NO",
     "wof:geomhash":"d1fb43f60fafe902a700a73dca589f9a",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1259546009,
-    "wof:lastmodified":1581019431,
+    "wof:lastmodified":1796066469,
     "wof:name":"Landoy",
     "wof:parent_id":1527971065,
     "wof:placetype":"locality",

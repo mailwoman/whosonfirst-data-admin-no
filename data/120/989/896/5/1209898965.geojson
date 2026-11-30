@@ -27,6 +27,12 @@
     "lbl:bbox":"4.64667,61.28,4.68667,61.32",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563579190736: \"8832943e-5d6a-48b4-ad17-af07bdcc51ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3146040
+        "gn:id":3146040,
+        "ovtr:id":"8832943e-5d6a-48b4-ad17-af07bdcc51ae"
     },
     "wof:country":"NO",
     "wof:geomhash":"08d445ce645163b24cfb2504b591dddd",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209898965,
-    "wof:lastmodified":1581018574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Melvaer",
     "wof:parent_id":1527971039,
     "wof:placetype":"locality",

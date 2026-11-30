@@ -27,6 +27,12 @@
     "lbl:bbox":"5.03889,60.66667,5.07889,60.70667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8681948320283: \"fd5f4816-90dd-4a83-927f-f79de6cef2cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3243425
+        "gn:id":3243425,
+        "ovtr:id":"fd5f4816-90dd-4a83-927f-f79de6cef2cf"
     },
     "wof:country":"NO",
     "wof:geomhash":"158ced406b776bbbf21b0796f8b89068",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242799045,
-    "wof:lastmodified":1581018622,
+    "wof:lastmodified":1796066469,
     "wof:name":"Instebo",
     "wof:parent_id":1527971033,
     "wof:placetype":"locality",

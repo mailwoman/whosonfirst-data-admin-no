@@ -27,6 +27,12 @@
     "lbl:bbox":"7.54789,58.22033,7.58789,58.26033",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8603139405109: \"61d4c1e9-aa43-4f24-afa0-f91680da743b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3157571
+        "gn:id":3157571,
+        "ovtr:id":"61d4c1e9-aa43-4f24-afa0-f91680da743b"
     },
     "wof:country":"NO",
     "wof:geomhash":"aa5791d1420b4dfbb97d5c6473c7c449",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1327199449,
-    "wof:lastmodified":1581019485,
+    "wof:lastmodified":1796066469,
     "wof:name":"Finnsadal",
     "wof:parent_id":1527971065,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"6.51333,61.03,6.55333,61.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8983493512229: \"1c124b30-a6a4-4f77-8509-370741ac4ee0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3158032
+        "gn:id":3158032,
+        "ovtr:id":"1c124b30-a6a4-4f77-8509-370741ac4ee0"
     },
     "wof:country":"NO",
     "wof:geomhash":"e93fb85aff2a50f90d51afae7a1322ae",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293459995,
-    "wof:lastmodified":1581018536,
+    "wof:lastmodified":1796066469,
     "wof:name":"Espeset",
     "wof:parent_id":1159297277,
     "wof:placetype":"locality",

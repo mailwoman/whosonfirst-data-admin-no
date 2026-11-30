@@ -27,6 +27,12 @@
     "lbl:bbox":"16.91098,68.48946,16.95098,68.52946",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8044228926946: \"a03a0f61-c737-4cd5-a413-8993880183f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9537654
+        "gn:id":9537654,
+        "ovtr:id":"a03a0f61-c737-4cd5-a413-8993880183f5"
     },
     "wof:country":"NO",
     "wof:geomhash":"46ede88b4f465d9e9c2de57f08427275",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344251621,
-    "wof:lastmodified":1571679333,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dragvika",
     "wof:parent_id":1159296951,
     "wof:placetype":"locality",

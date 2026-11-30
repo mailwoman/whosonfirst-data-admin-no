@@ -27,6 +27,12 @@
     "lbl:bbox":"10.94006,63.23552,10.98006,63.27552",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8500516540234: \"6d05f9c2-1ee7-4459-addd-033ae3d573c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3154735
+        "gn:id":3154735,
+        "ovtr:id":"6d05f9c2-1ee7-4459-addd-033ae3d573c8"
     },
     "wof:country":"NO",
     "wof:geomhash":"d6b0b804cb595132e2b6d6b97d9ae703",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1259952427,
-    "wof:lastmodified":1571393020,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grottem",
     "wof:parent_id":1159296977,
     "wof:placetype":"locality",

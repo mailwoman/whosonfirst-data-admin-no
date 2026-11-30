@@ -28,6 +28,12 @@
     "lbl:bbox":"8.54667,63.13,8.58667,63.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8409981881076: \"898ee00a-b89b-452e-82ba-a6155f827918\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -92,7 +98,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3147818
+        "gn:id":3147818,
+        "ovtr:id":"898ee00a-b89b-452e-82ba-a6155f827918"
     },
     "wof:country":"NO",
     "wof:geomhash":"3b668a9076299b745eaf25850ca7da97",
@@ -106,7 +113,7 @@
         }
     ],
     "wof:id":1276641559,
-    "wof:lastmodified":1581021635,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leirvik",
     "wof:parent_id":1527971127,
     "wof:placetype":"locality",

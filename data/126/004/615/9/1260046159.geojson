@@ -28,6 +28,12 @@
     "lbl:bbox":"16.65448,68.92329,16.69448,68.96329",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8370140911345: \"dfb7e2b3-7ec6-494c-b6d8-683213f3e94e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3163279
+        "gn:id":3163279,
+        "ovtr:id":"dfb7e2b3-7ec6-494c-b6d8-683213f3e94e"
     },
     "wof:country":"NO",
     "wof:geomhash":"e44acc2601a93c841e7daf5858c4e1d2",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260046159,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Altevik",
     "wof:parent_id":1159297451,
     "wof:placetype":"locality",

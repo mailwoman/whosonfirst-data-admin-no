@@ -27,6 +27,12 @@
     "lbl:bbox":"5.01333,60.34667,5.05333,60.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8685556504076: \"16a1fc5d-599b-476e-9de3-d3a5b5bfa64b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3157418
+        "gn:id":3157418,
+        "ovtr:id":"16a1fc5d-599b-476e-9de3-d3a5b5bfa64b"
     },
     "wof:country":"NO",
     "wof:geomhash":"bf811fa3e37d445fc1c4979fe5c83db4",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343949747,
-    "wof:lastmodified":1581018566,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fjaereid",
     "wof:parent_id":1527971047,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"15.47444,68.05833,15.51444,68.09833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8895127618155: \"9d09a70c-61f8-47d8-bbec-999707cb2034\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3147103
+        "gn:id":3147103,
+        "ovtr:id":"9d09a70c-61f8-47d8-bbec-999707cb2034"
     },
     "wof:country":"NO",
     "wof:geomhash":"7b7936d8bae437da8616ab7847eda50b",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343479883,
-    "wof:lastmodified":1581028634,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loding",
     "wof:parent_id":1527971107,
     "wof:placetype":"locality",

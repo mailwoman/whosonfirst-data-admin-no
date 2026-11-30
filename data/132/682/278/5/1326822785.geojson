@@ -27,6 +27,12 @@
     "lbl:bbox":"11.46333,60.38,11.50333,60.42",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8736805472772: \"08c0267c-dca8-44fc-b849-8ea39dc23ec5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3147046
+        "gn:id":3147046,
+        "ovtr:id":"08c0267c-dca8-44fc-b849-8ea39dc23ec5"
     },
     "wof:country":"NO",
     "wof:geomhash":"85cfc766d6830c2f6684c8b7898319eb",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1326822785,
-    "wof:lastmodified":1581018940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lokker",
     "wof:parent_id":1159297485,
     "wof:placetype":"locality",

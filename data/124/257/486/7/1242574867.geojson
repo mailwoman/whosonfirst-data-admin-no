@@ -28,6 +28,12 @@
     "lbl:bbox":"6.83,62.83,6.87,62.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8388722020649: \"62281cd3-11dc-42cf-a359-05ff75ad5a36\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3147127
+        "gn:id":3147127,
+        "ovtr:id":"62281cd3-11dc-42cf-a359-05ff75ad5a36"
     },
     "wof:country":"NO",
     "wof:geomhash":"40e93055f7accaf0222ffde7ae5127de",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242574867,
-    "wof:lastmodified":1571390218,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ljovik",
     "wof:parent_id":1159297201,
     "wof:placetype":"locality",

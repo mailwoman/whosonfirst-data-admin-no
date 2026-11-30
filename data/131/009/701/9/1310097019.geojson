@@ -27,6 +27,12 @@
     "lbl:bbox":"6.63,59.88,6.67,59.92",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8067389794037: \"9354ed2f-969e-4481-8507-87930517c0d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3146866
+        "gn:id":3146866,
+        "ovtr:id":"9354ed2f-969e-4481-8507-87930517c0d6"
     },
     "wof:country":"NO",
     "wof:geomhash":"d25daeda114c0393b7bf4aae826cb09c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1310097019,
-    "wof:lastmodified":1581018538,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loyning",
     "wof:parent_id":1527971043,
     "wof:placetype":"locality",

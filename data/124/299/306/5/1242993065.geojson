@@ -27,6 +27,12 @@
     "lbl:bbox":"6.73,62.43,6.77,62.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8155266835111: \"a76ef3f8-2e50-45c1-9b99-6e0325aff0b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3137345
+        "gn:id":3137345,
+        "ovtr:id":"a76ef3f8-2e50-45c1-9b99-6e0325aff0b1"
     },
     "wof:country":"NO",
     "wof:geomhash":"eb69b42b9b539b4786dbcf3780aa179e",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242993065,
-    "wof:lastmodified":1571390876,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sovik",
     "wof:parent_id":1159296739,
     "wof:placetype":"locality",

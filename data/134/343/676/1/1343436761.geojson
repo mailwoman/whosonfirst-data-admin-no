@@ -27,6 +27,12 @@
     "lbl:bbox":"18.26422,69.57429,18.30422,69.61429",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8606364590132: \"260fb9fc-8d89-4b35-830e-e516ad50c250\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3139518
+        "gn:id":3139518,
+        "ovtr:id":"260fb9fc-8d89-4b35-830e-e516ad50c250"
     },
     "wof:country":"NO",
     "wof:geomhash":"3b5fa7edb76215d36949d0d70c5cca20",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343436761,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sjotun",
     "wof:parent_id":1159297187,
     "wof:placetype":"locality",

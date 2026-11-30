@@ -18,6 +18,12 @@
     "lbl:longitude":12.73333,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8252277484962: \"3cdf56fa-58a7-42bd-92c5-0013b33b9497\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:concordances":{
         "gn:id":3134376,
         "gp:id":865017,
+        "ovtr:id":"3cdf56fa-58a7-42bd-92c5-0013b33b9497",
         "qs_pg:id":217382
     },
     "wof:country":"NO",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1125833603,
-    "wof:lastmodified":1571679209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tommeide",
     "wof:parent_id":1159297235,
     "wof:placetype":"locality",

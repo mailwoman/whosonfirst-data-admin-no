@@ -28,6 +28,12 @@
     "lbl:bbox":"13.93964,66.22649,13.97964,66.26649",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8191207877986: \"8905ae7f-bcac-4f7b-a89a-9b398e9bc797\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3156713
+        "gn:id":3156713,
+        "ovtr:id":"8905ae7f-bcac-4f7b-a89a-9b398e9bc797"
     },
     "wof:country":"NO",
     "wof:geomhash":"573747da678347af0f8ab5df822b7d93",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226426723,
-    "wof:lastmodified":1571679257,
+    "wof:lastmodified":1796066469,
     "wof:name":"Forneset",
     "wof:parent_id":1159296963,
     "wof:placetype":"locality",

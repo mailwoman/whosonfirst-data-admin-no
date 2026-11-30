@@ -28,6 +28,12 @@
     "lbl:bbox":"12.93,66.46333,12.97,66.50333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601986108194: \"ae9e764f-31fb-4409-bd61-84386b398dcc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3151120
+        "gn:id":3151120,
+        "ovtr:id":"ae9e764f-31fb-4409-bd61-84386b398dcc"
     },
     "wof:country":"NO",
     "wof:geomhash":"e46b63eae971f3e16674b6859fb77deb",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327423611,
-    "wof:lastmodified":1571679318,
+    "wof:lastmodified":1796066469,
     "wof:name":"Indre Kvaroya",
     "wof:parent_id":1159297347,
     "wof:placetype":"locality",

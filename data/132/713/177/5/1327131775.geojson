@@ -28,6 +28,12 @@
     "lbl:bbox":"10.78,62.11333,10.82,62.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8367654962111: \"6cc593a4-9b27-4d96-9cec-cea27c4ae43a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3133507
+        "gn:id":3133507,
+        "ovtr:id":"6cc593a4-9b27-4d96-9cec-cea27c4ae43a"
     },
     "wof:country":"NO",
     "wof:geomhash":"79ba2b4ab3b4a139aa8fe8ac5c070f1b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327131775,
-    "wof:lastmodified":1581019037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tyldal",
     "wof:parent_id":1159297041,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"8.93,59.38,8.97,59.42",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8249614262952: \"e7468e20-5e88-4439-901f-77addfdf912e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3133628
+        "gn:id":3133628,
+        "ovtr:id":"e7468e20-5e88-4439-901f-77addfdf912e"
     },
     "wof:country":"NO",
     "wof:geomhash":"a95b1b7242c4492f5a259603a6024e1f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326794177,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tveitane",
     "wof:parent_id":1527971069,
     "wof:placetype":"locality",

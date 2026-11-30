@@ -27,6 +27,12 @@
     "lbl:bbox":"9.77974,63.7394,9.81974,63.7794",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8991614442272: \"7afd2c26-926b-44d5-9a2b-c0ffa80e9d80\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9536638
+        "gn:id":9536638,
+        "ovtr:id":"7afd2c26-926b-44d5-9a2b-c0ffa80e9d80"
     },
     "wof:country":"NO",
     "wof:geomhash":"b30b6d8605a657e1e3106c1e197bbdde",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276198427,
-    "wof:lastmodified":1581021601,
+    "wof:lastmodified":1796066469,
     "wof:name":"Setergrenda",
     "wof:parent_id":1527971133,
     "wof:placetype":"locality",

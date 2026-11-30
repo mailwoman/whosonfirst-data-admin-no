@@ -28,6 +28,12 @@
     "lbl:bbox":"9.07578,58.59913,9.11578,58.63913",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8105540949457: \"9a1a93c8-9b17-486b-8537-e2a1eb2f6414\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3143178
+        "gn:id":3143178,
+        "ovtr:id":"9a1a93c8-9b17-486b-8537-e2a1eb2f6414"
     },
     "wof:country":"NO",
     "wof:geomhash":"cc7f492f3a8433fd35dcf830030afbb5",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293203861,
-    "wof:lastmodified":1581019473,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ostre Askeroy",
     "wof:parent_id":1159297531,
     "wof:placetype":"locality",

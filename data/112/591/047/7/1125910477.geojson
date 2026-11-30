@@ -18,6 +18,12 @@
     "lbl:longitude":5.34583,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8468216745032: \"50d51afd-b553-4074-ae30-0b9777174bd3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:concordances":{
         "gn:id":3141487,
         "gp:id":863072,
+        "ovtr:id":"50d51afd-b553-4074-ae30-0b9777174bd3",
         "qs_pg:id":57824
     },
     "wof:country":"NO",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1125910477,
-    "wof:lastmodified":1571679440,
+    "wof:lastmodified":1796066469,
     "wof:name":"R\u00f8ksund",
     "wof:parent_id":1159297005,
     "wof:placetype":"locality",

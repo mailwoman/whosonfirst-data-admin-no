@@ -27,6 +27,12 @@
     "lbl:bbox":"7.14667,58.04667,7.18667,58.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8685748145817: \"8e3dcd03-bcfc-43cf-a16a-12ae7d3ee991\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3145642
+        "gn:id":3145642,
+        "ovtr:id":"8e3dcd03-bcfc-43cf-a16a-12ae7d3ee991"
     },
     "wof:country":"NO",
     "wof:geomhash":"f5512e454fb5009f6ac134a04d6c7ca1",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1259445471,
-    "wof:lastmodified":1581019431,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mogedal",
     "wof:parent_id":1527971065,
     "wof:placetype":"locality",

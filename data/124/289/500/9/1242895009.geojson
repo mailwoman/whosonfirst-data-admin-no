@@ -27,6 +27,12 @@
     "lbl:bbox":"5.48,60.03,5.52,60.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8122880700531: \"1b1decfe-c426-40a3-8bdd-f9c37666340a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3134763
+        "gn:id":3134763,
+        "ovtr:id":"1b1decfe-c426-40a3-8bdd-f9c37666340a"
     },
     "wof:country":"NO",
     "wof:geomhash":"3d09f7ad2f4578b75723e69dcab19cdb",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242895009,
-    "wof:lastmodified":1581018611,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tegland",
     "wof:parent_id":1159297223,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"6.14666,62.61435,6.18666,62.65435",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8613227778578: \"fe497253-201d-40b0-832f-c406be753aa9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9536694
+        "gn:id":9536694,
+        "ovtr:id":"fe497253-201d-40b0-832f-c406be753aa9"
     },
     "wof:country":"NO",
     "wof:geomhash":"5108fdf32942e921df2e98723b67a9f4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242763283,
-    "wof:lastmodified":1581022592,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hellevik",
     "wof:parent_id":1527971091,
     "wof:placetype":"locality",

@@ -16,6 +16,12 @@
     "lbl:longitude":5.654954,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8781927867867: \"a0f0a3f5-c510-4ae4-857c-c3e39cb7a1be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -73,6 +79,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":860678,
+        "ovtr:id":"a0f0a3f5-c510-4ae4-857c-c3e39cb7a1be",
         "qs_pg:id":1089889
     },
     "wof:country":"NO",
@@ -88,7 +95,7 @@
         }
     ],
     "wof:id":1125828641,
-    "wof:lastmodified":1581018603,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kloster",
     "wof:parent_id":1159296949,
     "wof:placetype":"locality",

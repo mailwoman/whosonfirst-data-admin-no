@@ -28,6 +28,12 @@
     "lbl:bbox":"5.23,59.81333,5.27,59.85333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8038169790442: \"1afaeb86-f650-4f5d-b573-76871f317cbe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3136633
+        "gn:id":3136633,
+        "ovtr:id":"1afaeb86-f650-4f5d-b573-76871f317cbe"
     },
     "wof:country":"NO",
     "wof:geomhash":"9c32cd79fe3480d4af71f0056049ad59",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259577803,
-    "wof:lastmodified":1581018638,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stongarvag",
     "wof:parent_id":1159296859,
     "wof:placetype":"locality",

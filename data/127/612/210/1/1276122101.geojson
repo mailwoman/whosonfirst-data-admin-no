@@ -27,6 +27,12 @@
     "lbl:bbox":"11.03,60.09667,11.07,60.13667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179193360360: \"ba24d912-e784-48e4-a807-9ff8fadb3155\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3150230
+        "gn:id":3150230,
+        "ovtr:id":"ba24d912-e784-48e4-a807-9ff8fadb3155"
     },
     "wof:country":"NO",
     "wof:geomhash":"16c6cb8d80549cf7cee1d875ec3cf2fe",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276122101,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kjaerstad",
     "wof:parent_id":1159297073,
     "wof:placetype":"locality",

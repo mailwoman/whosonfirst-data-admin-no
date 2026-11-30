@@ -27,6 +27,12 @@
     "lbl:bbox":"11.58043,64.89524,11.62043,64.93524",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8288038956684: \"c29b9b8d-07df-4314-8d32-433a0dd7c369\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3157423
+        "gn:id":3157423,
+        "ovtr:id":"c29b9b8d-07df-4314-8d32-433a0dd7c369"
     },
     "wof:country":"NO",
     "wof:geomhash":"11e06a265ae8db399bce4e867742d035",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209090005,
-    "wof:lastmodified":1581021701,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fjaer",
     "wof:parent_id":1527971119,
     "wof:placetype":"locality",

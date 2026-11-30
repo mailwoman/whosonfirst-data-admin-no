@@ -27,6 +27,12 @@
     "lbl:bbox":"5.53972,60.24833,5.57972,60.28833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809527412049: \"24e0e7f2-621c-4bb5-8293-1477fd87fdc0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3146865
+        "gn:id":3146865,
+        "ovtr:id":"24e0e7f2-621c-4bb5-8293-1477fd87fdc0"
     },
     "wof:country":"NO",
     "wof:geomhash":"731d0772ab6bcab83ab06f9aaf935a27",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343582553,
-    "wof:lastmodified":1581018670,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loynningdal",
     "wof:parent_id":1527971045,
     "wof:placetype":"locality",

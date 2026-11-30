@@ -27,6 +27,12 @@
     "lbl:bbox":"7.69667,58.56333,7.73667,58.60333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8666655673837: \"b122ec4e-08aa-4f13-bde4-b3656ec574ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3135867
+        "gn:id":3135867,
+        "ovtr:id":"b122ec4e-08aa-4f13-bde4-b3656ec574ca"
     },
     "wof:country":"NO",
     "wof:geomhash":"4ae2176853773178509574a06115a7ab",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343971163,
-    "wof:lastmodified":1581019467,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stoylen",
     "wof:parent_id":1527971051,
     "wof:placetype":"locality",

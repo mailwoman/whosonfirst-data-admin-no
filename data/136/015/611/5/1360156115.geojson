@@ -27,6 +27,12 @@
     "lbl:bbox":"11.49667,58.96333,11.53667,59.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847113048494: \"dfe84588-a84a-4881-8aa6-8f5cad1508a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -63,7 +69,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3152141
+        "gn:id":3152141,
+        "ovtr:id":"dfe84588-a84a-4881-8aa6-8f5cad1508a9"
     },
     "wof:country":"NO",
     "wof:geomhash":"f7bc868979b6fb5c4c736e2a3d188077",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1360156115,
-    "wof:lastmodified":1795728998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Holmen",
     "wof:parent_id":1159296713,
     "wof:placetype":"locality",

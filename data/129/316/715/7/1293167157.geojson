@@ -27,6 +27,12 @@
     "lbl:bbox":"19.18,70.09667,19.22,70.13667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8991717953067: \"b8881fa0-e921-4752-8889-5f88b11debab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -34,7 +40,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3141605
+        "gn:id":3141605,
+        "ovtr:id":"b8881fa0-e921-4752-8889-5f88b11debab"
     },
     "wof:country":"NO",
     "wof:geomhash":"2a9794092892269a1213fce100e8d122",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1293167157,
-    "wof:lastmodified":1581021206,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rodgammen",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"11.83,60.19667,11.87,60.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8464817202755: \"6db34b60-ad40-4167-868c-d2780148f4cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3152879
+        "gn:id":3152879,
+        "ovtr:id":"6db34b60-ad40-4167-868c-d2780148f4cb"
     },
     "wof:country":"NO",
     "wof:geomhash":"d0132379a14534466952ad5086d7e9d0",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1344154789,
-    "wof:lastmodified":1581018848,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hernes",
     "wof:parent_id":1159296729,
     "wof:placetype":"locality",
